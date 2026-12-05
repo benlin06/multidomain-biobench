@@ -1,4 +1,3 @@
-# scripts/run_tasks.py, scripts/run_grader.py and grader/grade.py need only Python 3.9+.
-pandas  # bioacoustics graders
+# Python 3.9+. scripts/run_tasks.py and grader/grade.py need nothing else.
+pandas  # bioacoustics graders, called by scripts/run_grader.py
 pytest  # grader/tests
-# scripts/run_bioacoustics.py also needs the SDK of the provider you call: anthropic, openai or google-genai
