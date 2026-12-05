@@ -17,8 +17,10 @@ profile (MetaPhlAn species and relative abundances) and returns exactly one clas
 - `profiles.jsonl.gz`: one profile per line, with only a `profile_id` and the abundances.
   Gzipped because the plain file (174 MB) is over GitHub's 100 MB limit.
 - `answer_key.tsv`: label, study, subject, sample and fold per profile. Never sent to the model.
-- `study_folds.tsv`, `class_counts_by_study.tsv`, `manifest.json`: folds for
-  leave-one-study-out evaluation, counts, and how the data was filtered.
+
+Source: processed MetaPhlAn species abundances from
+[curatedMetagenomicData](https://waldronlab.io/curatedMetagenomicData/articles/curatedMetagenomicData.html),
+stool samples only.
 
 ## Limits
 

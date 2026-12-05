@@ -1,0 +1,9 @@
+model,task,n,correct,unparsed,accuracy
+deepseek-v4.1-flash,cancer_dependency,100,85,0,0.85
+deepseek-v4.1-flash,epigenetics,85,62,0,0.7294
+glm-5.3-flash,cancer_dependency,100,81,17,0.81
+glm-5.3-flash,epigenetics,85,65,5,0.7647
+kimi-k3.1-pro,cancer_dependency,100,87,9,0.87
+kimi-k3.1-pro,epigenetics,85,65,9,0.7647
+qwen3.8-2.4t,cancer_dependency,100,81,15,0.81
+qwen3.8-2.4t,epigenetics,85,64,12,0.7529
