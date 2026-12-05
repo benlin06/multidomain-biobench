@@ -662,6 +662,7 @@
  },
  "combined": {
   "equal_weight_0_100": 55.8,
+  "n_tasks": 4,
   "tasks_0_100": {
    "cancer_dependency": 87.0,
    "epigenetics": 76.5,

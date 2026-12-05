@@ -12,8 +12,9 @@ and measure). An answer that cannot be parsed counts as wrong.
 - Two stored files per model are copied into both outputs and marked `stored`, because this
   script cannot rebuild them: microbiome_stored_summary.json (a run whose raw answers were not
   kept) and bioacoustics_stored_composite.json (the bioacoustics composite score).
-- Combined score (models with all four tasks): the mean of the four task scores on 0-100, each
-  weighted 1/4. A task's score is its accuracy x 100; for bioacoustics, its composite.
+- Combined score: the mean of a model's task scores on 0-100, each task weighted equally (1/4;
+  1/3 for a model run on only three tasks). A task's score is its accuracy x 100; for
+  bioacoustics, its composite.
 """
 import csv, importlib.util, io, json, sys
 from collections import defaultdict
@@ -148,9 +149,11 @@ def main():
             summary.setdefault("bioacoustics", {})["composite"] = {"stored": True, **c}
             rows.append([model, "bioacoustics", "composite", "composite_0_100", c["composite_0_100"], "", "", "", "stored"])
         parts = combined_parts(rows, model)
-        if len(parts) == 4:
-            summary["combined"] = {"equal_weight_0_100": round(sum(parts.values()) / 4, 1), "tasks_0_100": parts}
-            rows.append([model, "combined", "all", "equal_weight_0_100", summary["combined"]["equal_weight_0_100"], "", "", "", "derived"])
+        if parts:
+            summary["combined"] = {"equal_weight_0_100": round(sum(parts.values()) / len(parts), 1),
+                                   "n_tasks": len(parts), "tasks_0_100": parts}
+            rows.append([model, "combined", f"{len(parts)} of 4 tasks", "equal_weight_0_100",
+                         summary["combined"]["equal_weight_0_100"], len(parts), "", "", "derived"])
         (path.parent / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
     with open(ROOT / "results" / "comparison.csv", "w", newline="") as f:
         w = csv.writer(f)

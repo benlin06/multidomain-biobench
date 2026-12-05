@@ -15,20 +15,24 @@ How each task is graded is in [grader/rubric.md](grader/rubric.md).
 
 ## Combined score
 
-![Combined score by model: kimi-k3.1-pro 55.8, deepseek-v4.1-flash 51.1, glm 50.8; qwen3.8-2.4t has no combined score](results/combined_scores.png)
+![Combined score by model: qwen3.8-2.4t 56.4 (three tasks only), kimi-k3.1-pro 55.8, deepseek-v4.1-flash 51.1, glm 50.8](results/combined_scores.png)
 
-The combined score is the mean of the four task scores on a 0–100 scale, each task weighted 1/4.
-A task's score is its accuracy × 100; for bioacoustics it is the composite score. Each segment
-is that task's contribution (its score ÷ 4).
+The combined score is the mean of a model's task scores on a 0–100 scale, each task weighted
+equally: 1/4 each, or 1/3 each for qwen3.8-2.4t, which was run on three tasks. A task's score
+is its accuracy × 100; for bioacoustics it is the composite score. Each segment is that task's
+contribution (its score × its weight).
 
 | Model | Combined | Epigenetics | Cancer dependency | Microbiome | Bioacoustics |
 |---|---:|---:|---:|---:|---:|
+| qwen3.8-2.4t | 56.4 (3 tasks) | 75.3 | 81.0 | 12.8 | not run |
 | kimi-k3.1-pro | 55.8 | 76.5 | 87.0 | 27.6 | 32.2 |
 | deepseek-v4.1-flash | 51.1 | 72.9 | 85.0 | 23.2 | 23.4 |
 | glm | 50.8 | 76.5 | 81.0 | 18.4 | 27.3 |
-| qwen3.8-2.4t | – | 75.3 | 81.0 | 12.8 | not run |
 
-- qwen3.8-2.4t was not run on bioacoustics, so it has no combined score.
+- **qwen3.8-2.4t's score is not on the same basis as the others.** It was not run on
+  bioacoustics, the lowest-scoring task for every other model, so its three-task mean is
+  higher than a four-task score would be. On the same three tasks the others score 63.7
+  (kimi-k3.1-pro), 60.4 (deepseek-v4.1-flash) and 58.6 (glm).
 - Microbiome is the 250-profile run, and bioacoustics was run with a later model version for
   `glm` and `deepseek-v4.1-flash`; see [results/](results/README.md).
 - The tasks differ in difficulty and in what chance scores (20% on the first three), so the
