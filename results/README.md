@@ -10,14 +10,11 @@ Every model has one folder with the same files, and `comparison.csv` holds every
 | deepseek-v4.1-flash | 72.9% | 85.0% | 23.2% | 23.4 | 639 of 639 |
 | glm | 76.5% | 81.0% | 18.4% | 27.3 | 639 of 639 |
 | qwen3.8-2.4t | 75.3% | 81.0% | 12.8% | – | – |
-| inkling-2-small | – | – | – | – | 100 of 639 |
 
 – means the model was not run on that task. Chance is 20% on epigenetics, cancer dependency and
 microbiome. Answers that could not be read count as wrong.
 
-- **Not every model ran every task.** Bioacoustics was not run with Qwen. inkling-2-small
-  answered only a 100-case bioacoustics subset, so it has no composite; its like-for-like
-  comparison is in `bioacoustics_extra/trackb-v0_subset100_scores.csv`.
+- **Not every model ran every task.** Bioacoustics was not run with Qwen.
 - **Two rows combine model versions.** Bioacoustics was run with a different version than the
   other three tasks. Each answer in `raw_outputs.jsonl` records the exact model ID.
   - `glm`: `zai-org/GLM-5.3-Flash` (epigenetics, cancer dependency, microbiome) and
@@ -63,6 +60,6 @@ microbiome. Answers that could not be read count as wrong.
 - `<model>/summary.json`: that model's scores for every task. Written by `scripts/run_grader.py`.
 - `<model>/microbiome_stored_summary.json`: the stored microbiome scores, with per-class and
   per-study detail.
-- `bioacoustics_extra/`: two bioacoustics tables from the original run that `run_grader.py`
-  does not rebuild: the composite score and the 100-case subset comparison. They use the
-  original model labels (`deepseek-flash`, `glm54`, `kimi-k31-pro`).
+- `bioacoustics_extra/composite.csv`: the bioacoustics composite score per item, from the
+  original run. `run_grader.py` does not rebuild it. It uses the original model labels
+  (`deepseek-flash`, `glm54`, `kimi-k31-pro`).
