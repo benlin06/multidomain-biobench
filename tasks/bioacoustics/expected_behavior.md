@@ -33,7 +33,12 @@ only numbers) and replies in the JSON format the case asks for.
   default paths are from the original folder layout.
 - `methods.md`: data sources, how ground truth was built, grading rules and baselines.
 
-The spectrogram images are not in this repo (too large). `scripts/run_tasks.py` expects
-them in `<set>/images/`.
+## Spectrogram images
+
+The spectrogram images are not in this repo because they are too large for git. To get them,
+contact the authors: Sarvesh Prabhu, sp2572@cornell.edu. `scripts/run_tasks.py` expects them in
+`trackb_v0/images/` and `pilot_v0/images/`, under the file names listed in each `input.jsonl`.
+Without them, only the 50 `B1_numeric` cases (which have no image) can be run. The questions,
+answer keys, grader, and every model's answers and scores are in this repo.
 
 Graded by `grader/grade.py`; the rules are in `grader/rubric.md`.
