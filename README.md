@@ -35,9 +35,13 @@ How each task is graded is in [grader/rubric.md](grader/rubric.md).
 grades all four. By default it asks 50 microbiome profiles per class (250 total);
 `--microbiome-per-class 0` asks all 16,802.
 
-Bioacoustics: the spectrogram images are not in this repo, so only its 50 no-image cases run
-unless you put the images in `tasks/bioacoustics/<set>/images/`. Its scores are tables of
-several measures, not one accuracy: `results/comparison.csv` has one headline score per sub-task,
+**Bioacoustics spectrograms are not in this repo.** The images are too large for git. To get
+them, contact the authors: Sarvesh Prabhu, sp2572@cornell.edu. Put them in
+`tasks/bioacoustics/<set>/images/`; without them only the 50 bioacoustics cases that have no
+image will run. Everything else for the task (questions, answer keys, grader, model answers and
+scores) is here.
+
+Bioacoustics scores are tables of several measures, not one accuracy: `results/comparison.csv` has one headline score per sub-task,
 and `results/<model>/summary.json` has all of them.
 
 ## Limits
