@@ -7,17 +7,18 @@ Writes results/<model>/summary.json and results/comparison.csv (one row per mode
 and measure). An answer that cannot be parsed counts as wrong.
 
 - Epigenetics, cancer dependency, microbiome: accuracy, overall and per track or class.
-- Bioacoustics (needs pandas; skipped without it): the measures of its two graders.
-- A results/<model>/microbiome_stored_summary.json (scores of a run whose raw answers were not
-  kept) is copied into both outputs and marked `stored`.
+- Bioacoustics (needs pandas; skipped without it): one row per sub-task and measure.
+- Two stored files per model are copied into both outputs and marked `stored`, because this
+  script cannot rebuild them: microbiome_stored_summary.json (a run whose raw answers were not
+  kept) and bioacoustics_stored_composite.json (the bioacoustics composite score).
 """
-import csv, importlib.util, json, subprocess, sys, tempfile
+import csv, importlib.util, io, json, sys
 from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "grader"))
-from grade import grade  # noqa: E402
+from grade import grade, grade_bioacoustics_pilot, grade_bioacoustics_trackb  # noqa: E402
 
 TASKS = ROOT / "tasks"
 
@@ -58,7 +59,7 @@ def summarize(path, keys):
     return {task: dict(groups) for task, groups in stats.items()}
 
 
-BIO_SETS = {"trackb_v0": "grade_bioacoustics_trackb.py", "pilot_v0": "grade_bioacoustics_pilot.py"}
+BIO_SETS = {"trackb_v0": grade_bioacoustics_trackb, "pilot_v0": grade_bioacoustics_pilot}
 
 
 def bio_case_ids():
@@ -68,22 +69,16 @@ def bio_case_ids():
 
 
 def grade_bioacoustics(path, case_ids):
-    """{subset: {"n": cases, measure: value}} from the two bioacoustics graders."""
+    """{subset: {"n": cases, measure: value}} for the bioacoustics answers in one raw_outputs.jsonl."""
     rows = [r for r in map(json.loads, path.read_text(encoding="utf-8").splitlines()) if r["task"] == "bioacoustics"]
     out = {}
-    for name, script in BIO_SETS.items():
+    for name, grade_set in BIO_SETS.items():
         mine = [{"case_id": r["id"], "model": path.parent.name, "response": r["response"]}
                 for r in rows if r["id"] in case_ids[name]]
         if not mine:
             continue
-        with tempfile.TemporaryDirectory() as tmp:
-            responses, scores = Path(tmp) / "responses.jsonl", Path(tmp) / "scores.csv"
-            responses.write_text("".join(json.dumps(r) + "\n" for r in mine), encoding="utf-8")
-            subprocess.run([sys.executable, str(ROOT / "grader" / script), "--key",
-                            str(TASKS / "bioacoustics" / name / "answer_key.csv"), "--responses", str(responses),
-                            "--out", str(scores)], check=True, stdout=subprocess.DEVNULL)
-            with open(scores, encoding="utf-8") as f:
-                table = list(csv.DictReader(f))
+        scores = grade_set(TASKS / "bioacoustics" / name / "answer_key.csv", mine)
+        table = list(csv.DictReader(io.StringIO(scores.to_csv(index=False))))
         for r in table:
             subset = f"{r['task']}/{r['split']}" if "task" in r else f"pilot_{r['format']}"
             measures = {"n": int(r["n"])}
@@ -129,6 +124,13 @@ def main():
                 for measure, value in measures.items():
                     if measure != "n":
                         rows.append([model, "bioacoustics", subset, measure, value, measures["n"], "", "", "graded"])
+        stored = path.parent / "bioacoustics_stored_composite.json"
+        if stored.exists():
+            c = json.loads(stored.read_text(encoding="utf-8"))
+            summary.setdefault("bioacoustics", {})["composite"] = {"stored": True, **c}
+            rows.append([model, "bioacoustics", "composite", "composite_0_100", c["composite_0_100"], "", "", "", "stored"])
+            for it in c["items"]:
+                rows.append([model, "bioacoustics", "composite: " + it["item"], "skill", it["skill"], "", "", "", "stored"])
         (path.parent / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
     with open(ROOT / "results" / "comparison.csv", "w", newline="") as f:
         w = csv.writer(f)

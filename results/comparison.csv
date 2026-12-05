@@ -105,6 +105,23 @@ deepseek-v4.1-flash,bioacoustics,pilot_D,peak_within_2khz,0.5,50,,,graded
 deepseek-v4.1-flash,bioacoustics,pilot_D,peak_mae_khz,5.5438,50,,,graded
 deepseek-v4.1-flash,bioacoustics,pilot_D,duration_within_1_5x,0.18,50,,,graded
 deepseek-v4.1-flash,bioacoustics,pilot_D,start_within_100ms,0.96,50,,,graded
+deepseek-v4.1-flash,bioacoustics,composite,composite_0_100,23.4,,,,stored
+deepseek-v4.1-flash,bioacoustics,"composite: Stepped ID, Panama (held-out)",skill,0.0,,,,stored
+deepseek-v4.1-flash,bioacoustics,"composite: Stepped ID, InsectSet459 (public)",skill,0.0234,,,,stored
+deepseek-v4.1-flash,bioacoustics,composite: Species from names only (pilot A),skill,0.0,,,,stored
+deepseek-v4.1-flash,bioacoustics,composite: Species from call measurements vs a table (B1 numeric),skill,0.6444,,,,stored
+deepseek-v4.1-flash,bioacoustics,composite: Says 'none' when species is absent (open-set),skill,0.5556,,,,stored
+deepseek-v4.1-flash,bioacoustics,composite: Pick from 4 references (pilot B),skill,0.3067,,,,stored
+deepseek-v4.1-flash,bioacoustics,composite: Match a 10-species gallery (pilot C),skill,0.2889,,,,stored
+deepseek-v4.1-flash,bioacoustics,composite: Peak frequency within 2 kHz (pilot D),skill,0.5,,,,stored
+deepseek-v4.1-flash,bioacoustics,"composite: Air temperature (B3, MAE)",skill,0.0,,,,stored
+deepseek-v4.1-flash,bioacoustics,composite: Which recording is warmer (B3),skill,0.0,,,,stored
+deepseek-v4.1-flash,bioacoustics,"composite: Species count (B2, MAE)",skill,0.0,,,,stored
+deepseek-v4.1-flash,bioacoustics,"composite: Individual count (B2, MAE)",skill,0.0,,,,stored
+deepseek-v4.1-flash,bioacoustics,"composite: Region, one call (B5, mean over realms)",skill,0.0,,,,stored
+deepseek-v4.1-flash,bioacoustics,"composite: Region, assemblage (B5, mean over realms)",skill,0.0825,,,,stored
+deepseek-v4.1-flash,bioacoustics,"composite: Insect present? (B6, balanced accuracy)",skill,0.2286,,,,stored
+deepseek-v4.1-flash,bioacoustics,composite: Valid answers (1 - failed/invalid share),skill,1.0,,,,stored
 glm,cancer_dependency,all,accuracy,0.81,100,81,17,graded
 glm,cancer_dependency,named_control,accuracy,1.0,15,15,0,graded
 glm,cancer_dependency,named_conflict,accuracy,0.7333,15,11,4,graded
@@ -211,6 +228,23 @@ glm,bioacoustics,pilot_D,peak_within_2khz,0.78,50,,,graded
 glm,bioacoustics,pilot_D,peak_mae_khz,1.6769,50,,,graded
 glm,bioacoustics,pilot_D,duration_within_1_5x,0.4,50,,,graded
 glm,bioacoustics,pilot_D,start_within_100ms,0.96,50,,,graded
+glm,bioacoustics,composite,composite_0_100,27.3,,,,stored
+glm,bioacoustics,"composite: Stepped ID, Panama (held-out)",skill,0.01,,,,stored
+glm,bioacoustics,"composite: Stepped ID, InsectSet459 (public)",skill,0.0964,,,,stored
+glm,bioacoustics,composite: Species from names only (pilot A),skill,0.0,,,,stored
+glm,bioacoustics,composite: Species from call measurements vs a table (B1 numeric),skill,0.6667,,,,stored
+glm,bioacoustics,composite: Says 'none' when species is absent (open-set),skill,0.1111,,,,stored
+glm,bioacoustics,composite: Pick from 4 references (pilot B),skill,0.76,,,,stored
+glm,bioacoustics,composite: Match a 10-species gallery (pilot C),skill,0.7333,,,,stored
+glm,bioacoustics,composite: Peak frequency within 2 kHz (pilot D),skill,0.78,,,,stored
+glm,bioacoustics,"composite: Air temperature (B3, MAE)",skill,0.0,,,,stored
+glm,bioacoustics,composite: Which recording is warmer (B3),skill,0.0,,,,stored
+glm,bioacoustics,"composite: Species count (B2, MAE)",skill,0.0,,,,stored
+glm,bioacoustics,"composite: Individual count (B2, MAE)",skill,0.1,,,,stored
+glm,bioacoustics,"composite: Region, one call (B5, mean over realms)",skill,0.0,,,,stored
+glm,bioacoustics,"composite: Region, assemblage (B5, mean over realms)",skill,0.0,,,,stored
+glm,bioacoustics,"composite: Insect present? (B6, balanced accuracy)",skill,0.3643,,,,stored
+glm,bioacoustics,composite: Valid answers (1 - failed/invalid share),skill,1.0,,,,stored
 kimi-k3.1-pro,cancer_dependency,all,accuracy,0.87,100,87,9,graded
 kimi-k3.1-pro,cancer_dependency,named_control,accuracy,1.0,15,15,0,graded
 kimi-k3.1-pro,cancer_dependency,named_conflict,accuracy,0.6667,15,10,5,graded
@@ -317,6 +351,23 @@ kimi-k3.1-pro,bioacoustics,pilot_D,peak_within_2khz,0.84,50,,,graded
 kimi-k3.1-pro,bioacoustics,pilot_D,peak_mae_khz,1.5925,50,,,graded
 kimi-k3.1-pro,bioacoustics,pilot_D,duration_within_1_5x,0.68,50,,,graded
 kimi-k3.1-pro,bioacoustics,pilot_D,start_within_100ms,0.96,50,,,graded
+kimi-k3.1-pro,bioacoustics,composite,composite_0_100,32.2,,,,stored
+kimi-k3.1-pro,bioacoustics,"composite: Stepped ID, Panama (held-out)",skill,0.2983,,,,stored
+kimi-k3.1-pro,bioacoustics,"composite: Stepped ID, InsectSet459 (public)",skill,0.2344,,,,stored
+kimi-k3.1-pro,bioacoustics,composite: Species from names only (pilot A),skill,0.0667,,,,stored
+kimi-k3.1-pro,bioacoustics,composite: Species from call measurements vs a table (B1 numeric),skill,0.6667,,,,stored
+kimi-k3.1-pro,bioacoustics,composite: Says 'none' when species is absent (open-set),skill,0.1111,,,,stored
+kimi-k3.1-pro,bioacoustics,composite: Pick from 4 references (pilot B),skill,0.7867,,,,stored
+kimi-k3.1-pro,bioacoustics,composite: Match a 10-species gallery (pilot C),skill,0.8444,,,,stored
+kimi-k3.1-pro,bioacoustics,composite: Peak frequency within 2 kHz (pilot D),skill,0.84,,,,stored
+kimi-k3.1-pro,bioacoustics,"composite: Air temperature (B3, MAE)",skill,0.0,,,,stored
+kimi-k3.1-pro,bioacoustics,composite: Which recording is warmer (B3),skill,0.0,,,,stored
+kimi-k3.1-pro,bioacoustics,"composite: Species count (B2, MAE)",skill,0.0699,,,,stored
+kimi-k3.1-pro,bioacoustics,"composite: Individual count (B2, MAE)",skill,0.1,,,,stored
+kimi-k3.1-pro,bioacoustics,"composite: Region, one call (B5, mean over realms)",skill,0.0225,,,,stored
+kimi-k3.1-pro,bioacoustics,"composite: Region, assemblage (B5, mean over realms)",skill,0.0,,,,stored
+kimi-k3.1-pro,bioacoustics,"composite: Insect present? (B6, balanced accuracy)",skill,0.2619,,,,stored
+kimi-k3.1-pro,bioacoustics,composite: Valid answers (1 - failed/invalid share),skill,0.9797,,,,stored
 qwen3.8-2.4t,cancer_dependency,all,accuracy,0.81,100,81,15,graded
 qwen3.8-2.4t,cancer_dependency,named_control,accuracy,1.0,15,15,0,graded
 qwen3.8-2.4t,cancer_dependency,named_conflict,accuracy,0.6,15,9,5,graded

@@ -1,8 +1,9 @@
 # Rubric
 
-All four tasks are graded by fixed rules in code. No model or person judges an answer.
+All four tasks are graded by fixed rules in one file, `grade.py`. No model or person judges an
+answer.
 `python3 scripts/run_grader.py` grades everything; `python3 -m pytest grader/tests` checks the
-graders, including that a perfect answer set scores full marks on every task and a
+grader, including that a perfect answer set scores full marks on every task and a
 non-answer scores zero.
 
 | Task | Items | What a correct answer is | Graded by |
@@ -10,7 +11,7 @@ non-answer scores zero.
 | epigenetics | 85 | The one cell line, out of five, that the item's table points to | `grade.py` |
 | cancer_dependency | 100 | The one cell line, drug or gene, out of five, that the item's table points to | `grade.py` |
 | microbiome | 16,802 | The one of five classes the profile is labelled with | `grade.py` |
-| bioacoustics | 639 | Depends on the sub-task; see below | `grade_bioacoustics_trackb.py`, `grade_bioacoustics_pilot.py` |
+| bioacoustics | 639 | Depends on the sub-task; see below | `grade.py` |
 
 In every task, an answer that cannot be read counts as wrong and is also reported separately
 (`unparsed` or `invalid_json`). The grader never guesses an answer from the reasoning text.
