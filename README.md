@@ -10,7 +10,7 @@ data from one area. Every question is asked in a fresh conversation and graded b
 | [`microbiome`](tasks/microbiome/expected_behavior.md) | 16,802 | Classifies a stool microbiome profile as one of five health states |
 | [`bioacoustics`](tasks/bioacoustics/expected_behavior.md) | 0 | Not added yet |
 
-No results are in this repo yet.
+Results so far are in [results/](results/README.md).
 
 ## Layout
 

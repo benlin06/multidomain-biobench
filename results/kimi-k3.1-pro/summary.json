@@ -1,0 +1,78 @@
+{
+ "epigenetics": {
+  "all": {
+   "n": 85,
+   "correct": 65,
+   "unparsed": 9,
+   "accuracy": 0.7647
+  },
+  "conflict_control": {
+   "n": 17,
+   "correct": 17,
+   "unparsed": 0,
+   "accuracy": 1.0
+  },
+  "conflict_swapped": {
+   "n": 17,
+   "correct": 17,
+   "unparsed": 0,
+   "accuracy": 1.0
+  },
+  "hard_rna": {
+   "n": 20,
+   "correct": 12,
+   "unparsed": 4,
+   "accuracy": 0.6
+  },
+  "hard_wgbs": {
+   "n": 16,
+   "correct": 10,
+   "unparsed": 2,
+   "accuracy": 0.625
+  },
+  "hard_polr2a": {
+   "n": 15,
+   "correct": 9,
+   "unparsed": 3,
+   "accuracy": 0.6
+  }
+ },
+ "cancer_dependency": {
+  "all": {
+   "n": 100,
+   "correct": 87,
+   "unparsed": 9,
+   "accuracy": 0.87
+  },
+  "named_control": {
+   "n": 15,
+   "correct": 15,
+   "unparsed": 0,
+   "accuracy": 1.0
+  },
+  "named_conflict": {
+   "n": 15,
+   "correct": 10,
+   "unparsed": 5,
+   "accuracy": 0.6667
+  },
+  "synthetic_lethal": {
+   "n": 30,
+   "correct": 30,
+   "unparsed": 0,
+   "accuracy": 1.0
+  },
+  "drug_response": {
+   "n": 25,
+   "correct": 25,
+   "unparsed": 0,
+   "accuracy": 1.0
+  },
+  "which_gene": {
+   "n": 15,
+   "correct": 7,
+   "unparsed": 4,
+   "accuracy": 0.4667
+  }
+ }
+}
