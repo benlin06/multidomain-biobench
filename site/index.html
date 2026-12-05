@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MultiDomain BioBench</title>
+<meta name="description" content="Can a model read complex data across areas of biology? Four tasks (epigenetics, cancer dependency, microbiome, bioacoustics), every question asked in a fresh conversation and graded by code.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<nav class="nav"><div class="nav-in">
+  <a class="brand" href="#top">
+    <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" rx="4" fill="var(--theme)"/><rect x="5" y="11" width="3" height="6" fill="#bcd6e6"/><rect x="9.5" y="5" width="3" height="12" fill="#fff"/><rect x="14" y="9" width="3" height="8" fill="#7fb3d3"/></svg>
+    MultiDomain BioBench</a>
+  <div class="links">
+    <a href="#inspect">Inspect a sample</a>
+    <a href="#leaderboard">Leaderboard</a>
+    <a href="#subsets">By subset</a>
+    <a href="#memory">Data vs. memory</a>
+    <a href="#microbiome">Microbiome</a>
+    <a href="#bioacoustics">Bioacoustics</a>
+    <a href="#grid">All samples</a>
+    <a href="#method">Methodology</a>
+    <a href="https://github.com/benlin06/multidomain-biobench">GitHub</a>
+  </div>
+</div></nav>
+<div class="frame" aria-hidden="true"></div>
+
+<main class="page" id="top">
+<header class="hero col">
+  <div class="crumb">Benchmark · Four areas of biology · Pilot</div>
+  <h1>Can a model read complex data across areas of biology?</h1>
+  <p class="lede" id="lede"></p>
+  <div class="btns">
+    <a class="btn" href="https://github.com/benlin06/multidomain-biobench">Code and data</a>
+    <a class="btn" href="https://github.com/benlin06/multidomain-biobench/tree/main/tasks">Task folders</a>
+    <a class="btn" href="https://github.com/benlin06/multidomain-biobench/blob/main/grader/rubric.md">Grading rubric</a>
+    <a class="btn" href="https://github.com/benlin06/multidomain-biobench/tree/main/results">Raw answers</a>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section class="sec col" id="inspect">
+  <h2>Inspect a sample</h2>
+  <p>Pick a task and a sample to see exactly what the model was shown, the answer key it never saw, and what each model answered. Every sample is asked in a fresh conversation, with no tools.</p>
+</section>
+<section class="card">
+  <div class="toolbar">
+    <div class="seg" id="i-task"></div>
+  </div>
+  <div class="toolbar">
+    <div class="seg" id="i-group"></div>
+    <label class="chip"><span class="k">Sample</span><select id="i-sample"></select></label>
+    <div class="right"><div class="seg"><button id="i-prev" aria-label="Previous sample">Prev</button><button id="i-next" aria-label="Next sample">Next</button></div></div>
+  </div>
+  <div class="legend-row" id="i-legend"></div>
+  <div class="inspect">
+    <div class="i-left">
+      <div class="cap muted">What the model sees</div>
+      <div id="i-seen"></div>
+    </div>
+    <div class="i-right">
+      <div class="cap muted">Answer key (never shown to the model)</div>
+      <div id="i-key"></div>
+      <div class="cap muted" style="margin-top:22px">Answers</div>
+      <div id="i-answers"></div>
+    </div>
+  </div>
+  <div id="i-resp-wrap">
+    <div class="toolbar" style="border-top:1px solid var(--line)">
+      <span class="cap muted">Model's written answer</span>
+      <div class="seg" id="i-model"></div>
+    </div>
+    <pre class="response" id="i-response"></pre>
+  </div>
+</section>
+
+<section class="sec col" id="leaderboard">
+  <h2>Leaderboard</h2>
+  <ul class="defs">
+    <li><b>Combined</b>: the mean of a model's four task scores on a 0–100 scale, each task weighted equally. It ranks models; it is not a percent of questions answered correctly.</li>
+    <li><b>Epigenetics</b>, <b>Cancer dependency</b>, <b>Microbiome</b>: accuracy, the share of samples answered correctly. Chance is 20% on all three.</li>
+    <li><b>Bioacoustics</b>: a composite score (0–100) that weights four skill groups, each scored against its chance or naive baseline. See <a href="#bioacoustics">Bioacoustics</a>.</li>
+    <li><b>qwen3.8-2.4t</b> was not run on bioacoustics, so its combined score is the mean of three tasks and is not on the same basis as the others.</li>
+  </ul>
+</section>
+<section class="card"><div class="scroll" id="lb"></div>
+  <div class="card-f" id="lb-f"></div>
+</section>
+<section class="card">
+  <div class="legend-row" id="comb-legend"></div>
+  <div class="plot" id="comb-chart"></div>
+  <div class="card-f">Each segment is one task's contribution to the combined score: its score times its weight (1/4, or 1/3 for a model run on three tasks).</div>
+</section>
+
+<section class="sec col" id="subsets">
+  <h2>Where models fail</h2>
+  <p id="subsets-p"></p>
+</section>
+<section class="card">
+  <div class="toolbar"><div class="seg" id="s-task"></div></div>
+  <div class="legend-row" id="s-legend"></div>
+  <div class="plot" id="s-chart"></div>
+  <div class="card-f" id="s-foot"></div>
+</section>
+
+<section class="sec col" id="memory">
+  <h2>Does the model follow the data or the textbook?</h2>
+  <p id="memory-p"></p>
+</section>
+<section class="card">
+  <div class="toolbar"><div class="seg" id="m-task"></div></div>
+  <div class="legend-row">
+    <span class="k">Each pair: control | conflict</span>
+    <span><i class="sw" style="background:var(--ok)"></i>Correct</span>
+    <span><i class="sw" style="background:var(--bad)"></i>Wrong</span>
+    <span><i class="sw mem">M</i>Wrong, gave the textbook answer</span>
+    <span><i class="sw" style="background:var(--pending)"></i>No readable answer</span>
+  </div>
+  <div class="scroll"><div class="gridwrap" id="pairs"></div></div>
+  <div class="card-f">Click a tile to open that sample in the inspector.</div>
+</section>
+
+<section class="sec col" id="microbiome">
+  <h2>Microbiome: almost everything looks healthy</h2>
+  <p id="micro-p"></p>
+</section>
+<section class="card">
+  <div class="legend-row">
+    <span class="k">Rows: true class · columns: model's answer · 50 profiles per row</span>
+    <span><i class="sw ring"></i>Correct cell</span>
+    <span class="k" style="margin-left:auto">Shade = share of the row</span>
+  </div>
+  <div class="cm-wrap" id="cm"></div>
+  <div class="card-f">From a 250-profile run, 50 per class. The raw answers of that run were not kept, so these counts come from the stored summaries and cannot be regraded.</div>
+</section>
+
+<section class="sec col" id="bioacoustics">
+  <h2>Bioacoustics: matching beats naming</h2>
+  <p id="bio-p"></p>
+</section>
+<section class="card">
+  <div class="legend-row" id="bio-legend"></div>
+  <div class="plot" id="bio-chart"></div>
+  <div class="card-f">Skill rescales each measure against its baseline: 0 is no better than chance or a naive guess, 1 is perfect. Skills are averaged within a group, and the groups are weighted 35 / 20 / 30 / 15 to give the composite.</div>
+</section>
+
+<section class="sec col" id="grid">
+  <h2>Every sample</h2>
+  <p>One tile per sample, one row per model, grouped by subset. Click any tile to open it in the inspector.</p>
+</section>
+<section class="card">
+  <div class="toolbar"><div class="seg" id="g-task"></div></div>
+  <div class="legend-row" id="g-legend"></div>
+  <div class="scroll"><div class="gridwrap" id="tiles"></div></div>
+</section>
+
+<section class="prose" id="method"><div class="col">
+  <h2>Methodology</h2>
+  <p>MultiDomain BioBench asks one question: can a model read complex data from an area of biology and reach the answer the data support? Each task is a set of questions about data from one area. Every question is asked in a fresh conversation, through an OpenAI-compatible endpoint, with no tools, and graded by code.</p>
+  <h3>Tasks</h3>
+  <ul>
+    <li><b>Epigenetics</b> (85 samples, from <a href="https://www.encodeproject.org/">ENCODE</a>): a table of five histone marks and DNase at one gene across four or five human cell lines. The model names the cell line with the highest RNA-seq expression, the lowest promoter DNA methylation (WGBS) or the most Pol II (POLR2A ChIP-seq), all held out. Built from <a href="https://github.com/garrettnlee/encode-bio-bench">encode-bio-bench</a>.</li>
+    <li><b>Cancer dependency</b> (100 samples, from <a href="https://depmap.org/">DepMap</a>): mutations, expression and copy number for five cancer cell lines (or five genes in one line). The model names the line most dependent on a gene in CRISPR screens, the line most sensitive to a drug in PRISM, or the gene a line depends on most. Built from <a href="https://github.com/garrettnlee/depmap-bio-bench">depmap-bio-bench</a>.</li>
+    <li><b>Microbiome</b> (16,802 profiles from 76 studies, from <a href="https://waldronlab.io/curatedMetagenomicData/">curatedMetagenomicData</a>): a stool MetaPhlAn species profile. The model classifies it as healthy control, Crohn's disease, ulcerative colitis, colorectal cancer or type 2 diabetes. The scores here are from a 250-profile run, 50 per class.</li>
+    <li><b>Bioacoustics</b> (639 cases): insect sound spectrograms. The model names the caller (order to species), matches it to reference recordings, counts callers, estimates air temperature or region, and says whether an insect is present at all. 439 Track B cases across ten sub-tasks plus a 200-case katydid pilot.</li>
+  </ul>
+  <h3>Control and conflict</h3>
+  <p>In epigenetics and cancer dependency, well-known genes are shown by name twice: once with their real data (<b>control</b>) and once with the rows of two cell lines swapped (<b>conflict</b>), so textbook knowledge and the table disagree. A model that reads the table answers both correctly; one that answers from memory gives the textbook cell line on the conflict sample.</p>
+  <h3>Grading</h3>
+  <p>All four tasks are graded by fixed rules in one file, <code>grader/grade.py</code>. No model or person judges an answer, and the grader never guesses an answer from the reasoning text: an answer that cannot be read counts as wrong. Epigenetics and cancer dependency read the last <code>ANSWER: &lt;choice&gt;</code> line; microbiome reads the one class named; bioacoustics reads the last JSON object. The full rules are in <a href="https://github.com/benlin06/multidomain-biobench/blob/main/grader/rubric.md">rubric.md</a>.</p>
+  <h3>Combined score</h3>
+  <p>The mean of a model's task scores on a 0–100 scale, each task weighted equally. A task's score is its accuracy × 100; for bioacoustics it is the composite score. The tasks differ in difficulty and chance level, so the combined score ranks models; it is not a percent correct.</p>
+  <h3>Limits of this version</h3>
+  <ul>
+    <li>Pilot. Tasks differ in difficulty and design, so a gap between tasks is not by itself a gap between fields.</li>
+    <li>ENCODE, DepMap and curatedMetagenomicData are public, so models may have seen them.</li>
+    <li>Not every model ran every task: bioacoustics was not run with qwen3.8-2.4t.</li>
+    <li>Bioacoustics was run with a later model version for glm (GLM-5.4) and deepseek-v4.1-flash (V4.1-Flash-1017) than the other three tasks.</li>
+    <li>The bioacoustics spectrograms are too large for git and are not public; contact Sarvesh Prabhu (sp2572@cornell.edu). The inspector shows their file names in their place.</li>
+    <li>The answers have not been checked by a second person. AI (Devin) wrote the code.</li>
+  </ul>
+</div></section>
+
+<footer class="foot col">
+  <span>MultiDomain BioBench · code under the MIT License; data stays under the terms of ENCODE, DepMap, curatedMetagenomicData and the insect recordings' sources</span>
+  <span><a href="https://github.com/benlin06/multidomain-biobench">github.com/benlin06/multidomain-biobench</a></span>
+</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>
