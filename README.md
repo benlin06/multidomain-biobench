@@ -49,3 +49,9 @@ and `results/<model>/summary.json` has all of them.
 Pilot. Tasks differ in difficulty and design, so a gap between tasks is not by itself a gap
 between fields. ENCODE, DepMap and curatedMetagenomicData are public, so models may have seen
 them. The answers have not been checked by a second person. AI (Devin) wrote the code.
+
+## License
+
+The code is under the [MIT License](LICENSE). The data in `tasks/` comes from ENCODE, DepMap,
+curatedMetagenomicData and the insect recordings described in `tasks/bioacoustics/methods.md`,
+and stays under the terms of those sources.
