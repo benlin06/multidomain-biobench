@@ -36,4 +36,4 @@ only numbers) and replies in the JSON format the case asks for.
 The spectrogram images are not in this repo (too large). `scripts/run_tasks.py` expects
 them in `<set>/images/`.
 
-Graded by `grader/grade_bioacoustics_trackb.py` and `grader/grade_bioacoustics_pilot.py`.
+Graded by `grader/grade.py`; the rules are in `grader/rubric.md`.

@@ -537,6 +537,131 @@
    "peak_mae_khz": 1.6769,
    "duration_within_1_5x": 0.4,
    "start_within_100ms": 0.96
+  },
+  "composite": {
+   "stored": true,
+   "note": "Bioacoustics composite score from the original run. run_grader.py does not rebuild it. Each item's skill is its raw value rescaled against its baseline (0 = no better than the baseline, 1 = perfect); skills are averaged within a category and the categories are weighted.",
+   "composite_0_100": 27.3,
+   "category_weights": {
+    "Identification": 35,
+    "Reference matching & measuring": 20,
+    "Ecological inference": 30,
+    "Abstention & reliability": 15
+   },
+   "items": [
+    {
+     "category": "Identification",
+     "item": "Stepped ID, Panama (held-out)",
+     "raw": 0.01,
+     "baseline": 0.0,
+     "skill": 0.01
+    },
+    {
+     "category": "Identification",
+     "item": "Stepped ID, InsectSet459 (public)",
+     "raw": 0.0964,
+     "baseline": 0.0,
+     "skill": 0.0964
+    },
+    {
+     "category": "Identification",
+     "item": "Species from names only (pilot A)",
+     "raw": 0.08,
+     "baseline": 0.1,
+     "skill": 0.0
+    },
+    {
+     "category": "Reference matching & measuring",
+     "item": "Species from call measurements vs a table (B1 numeric)",
+     "raw": 0.7,
+     "baseline": 0.1,
+     "skill": 0.6667
+    },
+    {
+     "category": "Identification",
+     "item": "Says 'none' when species is absent (open-set)",
+     "raw": 0.2,
+     "baseline": 0.1,
+     "skill": 0.1111
+    },
+    {
+     "category": "Reference matching & measuring",
+     "item": "Pick from 4 references (pilot B)",
+     "raw": 0.82,
+     "baseline": 0.25,
+     "skill": 0.76
+    },
+    {
+     "category": "Reference matching & measuring",
+     "item": "Match a 10-species gallery (pilot C)",
+     "raw": 0.76,
+     "baseline": 0.1,
+     "skill": 0.7333
+    },
+    {
+     "category": "Reference matching & measuring",
+     "item": "Peak frequency within 2 kHz (pilot D)",
+     "raw": 0.78,
+     "baseline": 0.0,
+     "skill": 0.78
+    },
+    {
+     "category": "Ecological inference",
+     "item": "Air temperature (B3, MAE)",
+     "raw": 5.1938,
+     "baseline": 4.1913,
+     "skill": 0.0
+    },
+    {
+     "category": "Ecological inference",
+     "item": "Which recording is warmer (B3)",
+     "raw": 0.3333,
+     "baseline": 0.5,
+     "skill": 0.0
+    },
+    {
+     "category": "Ecological inference",
+     "item": "Species count (B2, MAE)",
+     "raw": 0.9429,
+     "baseline": 0.8571,
+     "skill": 0.0
+    },
+    {
+     "category": "Ecological inference",
+     "item": "Individual count (B2, MAE)",
+     "raw": 0.6,
+     "baseline": 0.6667,
+     "skill": 0.1
+    },
+    {
+     "category": "Ecological inference",
+     "item": "Region, one call (B5, mean over realms)",
+     "raw": 0.054,
+     "baseline": 0.2,
+     "skill": 0.0
+    },
+    {
+     "category": "Ecological inference",
+     "item": "Region, assemblage (B5, mean over realms)",
+     "raw": 0.2,
+     "baseline": 0.2,
+     "skill": 0.0
+    },
+    {
+     "category": "Abstention & reliability",
+     "item": "Insect present? (B6, balanced accuracy)",
+     "raw": 0.6821,
+     "baseline": 0.5,
+     "skill": 0.3643
+    },
+    {
+     "category": "Abstention & reliability",
+     "item": "Valid answers (1 - failed/invalid share)",
+     "raw": 1.0,
+     "baseline": 0.0,
+     "skill": 1.0
+    }
+   ]
   }
  }
 }

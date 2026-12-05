@@ -1,6 +1,7 @@
 # Results
 
-Every model has one folder with the same files, and `comparison.csv` holds every score.
+Every model has one folder with the same files, and `comparison.csv` compares them on all four
+tasks.
 
 ## Comparison
 
@@ -25,14 +26,16 @@ microbiome. Answers that could not be read count as wrong.
   kept. They are marked `stored` in `comparison.csv` and cannot be regraded.
 - **Bioacoustics composite** weights four skill groups (identification 35, reference matching
   20, ecological inference 30, abstention and reliability 15), each scored against its
-  chance or naive baseline. Per-item values are in `bioacoustics_extra/composite.csv`.
+  chance or naive baseline. Per-item values are in each model's
+  `bioacoustics_stored_composite.json`.
 - Epigenetics scores for kimi-k3.1-pro and qwen3.8-2.4t are lower here than in encode-bio-bench
   (77.6% and 78.8% there). That repo's grader guessed an answer from responses that were cut off
   before an `ANSWER:` line; this grader scores those as unparsed.
 
 ## Bioacoustics detail
 
-639 cases per model (439 Track B, 200 pilot). All measures are in `comparison.csv`.
+639 cases per model (439 Track B, 200 pilot). `comparison.csv` has one headline
+score per sub-task; every measure is in each model's `summary.json`.
 
 | Measure | kimi-k3.1-pro | glm | deepseek-v4.1-flash |
 |---|---:|---:|---:|
@@ -50,7 +53,8 @@ microbiome. Answers that could not be read count as wrong.
 
 ## Files
 
-- `comparison.csv`: every score, one row per model, task, subset and measure. Columns: `model`,
+- `comparison.csv`: one row per model, task and subset. Bioacoustics has one headline measure
+  per sub-task plus the composite. Columns: `model`,
   `task`, `subset`, `measure`, `value`, `n`, `correct`, `unparsed`, `source` (`graded` from the
   raw answers, or `stored`). Written by `scripts/run_grader.py`.
 - `<model>/raw_outputs.jsonl`: every answer the model gave, one per line: `task`, `id`, `model`,
@@ -60,6 +64,5 @@ microbiome. Answers that could not be read count as wrong.
 - `<model>/summary.json`: that model's scores for every task. Written by `scripts/run_grader.py`.
 - `<model>/microbiome_stored_summary.json`: the stored microbiome scores, with per-class and
   per-study detail.
-- `bioacoustics_extra/composite.csv`: the bioacoustics composite score per item, from the
-  original run. `run_grader.py` does not rebuild it. It uses the original model labels
-  (`deepseek-flash`, `glm54`, `kimi-k31-pro`).
+- `<model>/bioacoustics_stored_composite.json`: the bioacoustics composite score and its
+  per-item values, from the original run. `run_grader.py` does not rebuild it.

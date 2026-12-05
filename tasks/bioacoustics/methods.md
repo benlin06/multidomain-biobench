@@ -44,7 +44,7 @@ The BCI soundscape detections (14.2 M labels, 25 units, 2024–25) are human-ann
 | **B5_region_assemblage** | 15 | 2–3 species from the same realm calling together | Realm | Same as above |
 | **B6_abstain** | 30 non-insect, 18 insect, 10 insect mixed with noise | One clip | Insect present? If so, Orthoptera or Cicadidae | False-alarm rate (overall and on birds and frogs), miss rate (clean and noisy), group accuracy |
 
-**Baseline for B3_temperature.** The baseline predicts the mean logged temperature of all other recordings of the same species. Its MAE is printed by `grader/grade_bioacoustics_trackb.py`. A model that doesn't beat that isn't reading pulse rate.
+**Baseline for B3_temperature.** The baseline predicts the mean logged temperature of all other recordings of the same species. Its MAE is printed by `grader/grade.py`. A model that doesn't beat that isn't reading pulse rate.
 
 **B4 (time of day and season) is not built.** None of these clips has a timestamp that says anything ecological. The Panama training recordings were made in cages, and the InsectSet459 metadata has no time field. It becomes buildable from the BCI soundscapes, using Panama-local time from the filenames and the sunrise and sunset columns already in your environment table. Score it as night vs dawn/dusk vs day, plus wet vs dry season.
 
@@ -76,7 +76,7 @@ The BCI soundscape detections (14.2 M labels, 25 units, 2024–25) are human-ann
 | Baseline | Number | Where it comes from |
 |---|---|---|
 | Chance | B1_openset 10%, B3_warmer 50%, B5 20%, B6 50% | Design |
-| Constant guess | B2 "always 2": MAE 0.67 (Panama), 1.0 (InsectSet459). B3 species mean: MAE printed by the scorer | `grader/grade_bioacoustics_trackb.py` |
+| Constant guess | B2 "always 2": MAE 0.67 (Panama), 1.0 (InsectSet459). B3 species mean: MAE printed by the scorer | `grader/grade.py` |
 | Human expert | **To run.** 50 Panama images, 1–2 Symes-lab members | Ceiling |
 
 These baselines come from the answer key itself, not from any model. They are the floor: they show what score you get without reading the spectrogram, so a model's number means something. No classifier baseline is used.
