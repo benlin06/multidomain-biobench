@@ -1,0 +1,400 @@
+{"case_id": "B1_hier_40b6f41f", "model": "inkling-2-small", "response": "{\"order\": \"Chiroptera\", \"family\": \"Pteropodidae\", \"genus\": \"Rousettus\", \"species\": \"aegyptiacus\", \"confidence\": 0.55}"}
+{"case_id": "B1_hier_4c01c088", "model": "inkling-2-small", "response": "{\"order\": \"Chiroptera\", \"family\": \"Molossidae\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.55}"}
+{"case_id": "B1_hier_5691221f", "model": "inkling-2-small", "response": "{\"order\": \"Hemiptera\", \"family\": \"Cicadidae\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.35}"}
+{"case_id": "B1_hier_6edf3523", "model": "inkling-2-small", "response": "{\"order\": \"Orthoptera\", \"family\": \"Tettigoniidae\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.6}"}
+{"case_id": "B1_hier_7e9d973b", "model": "inkling-2-small", "response": "{\"order\": \"Chiroptera\", \"family\": \"Pteropodidae\", \"genus\": \"Rousettus\", \"species\": \"unknown\", \"confidence\": 0.6}"}
+{"case_id": "B1_hier_bfd89908", "model": "inkling-2-small", "response": "{\"order\": \"Orthoptera\", \"family\": \"Gryllidae\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.6}"}
+{"case_id": "B1_hier_c448316c", "model": "inkling-2-small", "response": "{\"order\": \"Chiroptera\", \"family\": \"Vespertilionidae\", \"genus\": \"Euderma\", \"species\": \"maculatum\", \"confidence\": 0.45}"}
+{"case_id": "B1_hier_cd0b2054", "model": "inkling-2-small", "response": "{\"order\": \"Chiroptera\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.6}"}
+{"case_id": "B1_hier_e8f5ec4d", "model": "inkling-2-small", "response": "{\"order\": \"Chiroptera\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.6}"}
+{"case_id": "B1_hier_fed1e211", "model": "inkling-2-small", "response": "{\"order\": \"Orthoptera\", \"family\": \"Gryllidae\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.6}"}
+{"case_id": "B1_numeric_1b39f276", "model": "inkling-2-small", "response": "{\"species\": \"Agraecia festae\", \"confidence\": 0.9}"}
+{"case_id": "B1_numeric_532aeb6c", "model": "inkling-2-small", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.98}"}
+{"case_id": "B1_numeric_5f288f34", "model": "inkling-2-small", "response": "{\"species\": \"Steirodon stalii\", \"confidence\": 0.9}"}
+{"case_id": "B1_numeric_71a5f074", "model": "inkling-2-small", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.93}"}
+{"case_id": "B1_numeric_886d470d", "model": "inkling-2-small", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.96}"}
+{"case_id": "B1_numeric_8f56e361", "model": "inkling-2-small", "response": "{\"species\": \"Copiphora brevirostris\", \"confidence\": 0.95}"}
+{"case_id": "B1_numeric_a770370a", "model": "inkling-2-small", "response": "{\"species\": \"Waxy\", \"confidence\": 0.78}"}
+{"case_id": "B1_numeric_a82416e0", "model": "inkling-2-small", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.62}"}
+{"case_id": "B1_numeric_dfdfed90", "model": "inkling-2-small", "response": "{\"species\": \"Waxy\", \"confidence\": 0.95}"}
+{"case_id": "B1_numeric_f348905b", "model": "inkling-2-small", "response": "{\"species\": \"Steirodon stalii\", \"confidence\": 0.65}"}
+{"case_id": "B1_openset_18709676", "model": "inkling-2-small", "response": "{\"species\": \"Anaulacomera spatulata\", \"confidence\": 0.78}"}
+{"case_id": "B1_openset_1e9ab6bf", "model": "inkling-2-small", "response": ""}
+{"case_id": "B1_openset_35605c22", "model": "inkling-2-small", "response": ""}
+{"case_id": "B1_openset_46a5c85e", "model": "inkling-2-small", "response": "{\"species\": \"Anaulacomera goat\", \"confidence\": 0.78}"}
+{"case_id": "B1_openset_6380c607", "model": "inkling-2-small", "response": ""}
+{"case_id": "B1_openset_83ca999c", "model": "inkling-2-small", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"confidence\": 0.82}"}
+{"case_id": "B1_openset_928e7f07", "model": "inkling-2-small", "response": "{\"species\": \"Anaulacomera wallace\", \"confidence\": 0.74}"}
+{"case_id": "B1_openset_965a1d5b", "model": "inkling-2-small", "response": "{\"species\": \"none\", \"confidence\": 0.78}"}
+{"case_id": "B1_openset_b98ec8b9", "model": "inkling-2-small", "response": ""}
+{"case_id": "B1_openset_c070202d", "model": "inkling-2-small", "response": "{\"species\": \"Waxy\", \"confidence\": 0.85}"}
+{"case_id": "B2_count_individuals_0b7148d0", "model": "inkling-2-small", "response": ""}
+{"case_id": "B2_count_individuals_15572fc4", "model": "inkling-2-small", "response": "{\"n_individuals\": 2, \"confidence\": 0.65}"}
+{"case_id": "B2_count_individuals_2bf30eb4", "model": "inkling-2-small", "response": "{\"n_individuals\": 2, \"confidence\": 0.72}"}
+{"case_id": "B2_count_individuals_31c0f858", "model": "inkling-2-small", "response": "{\"n_individuals\": 2, \"confidence\": 0.75}"}
+{"case_id": "B2_count_individuals_8916332d", "model": "inkling-2-small", "response": "{\"n_individuals\": 2, \"confidence\": 0.78}"}
+{"case_id": "B2_count_individuals_a64a4d4c", "model": "inkling-2-small", "response": "{\"n_individuals\": 2, \"confidence\": 0.78}"}
+{"case_id": "B2_count_individuals_a735c63e", "model": "inkling-2-small", "response": "{\"n_individuals\": 1, \"confidence\": 0.75}"}
+{"case_id": "B2_count_individuals_beaa0b9a", "model": "inkling-2-small", "response": ""}
+{"case_id": "B2_count_individuals_e1c3b0f8", "model": "inkling-2-small", "response": "{\"n_individuals\": 3, \"confidence\": 0.65}"}
+{"case_id": "B2_count_individuals_fc17631d", "model": "inkling-2-small", "response": ""}
+{"case_id": "B2_count_species_24df2f66", "model": "inkling-2-small", "response": "{\"n_species\": 1, \"confidence\": 0.7}"}
+{"case_id": "B2_count_species_32861055", "model": "inkling-2-small", "response": "{\"n_species\": 3, \"confidence\": 0.7}"}
+{"case_id": "B2_count_species_35b2f90d", "model": "inkling-2-small", "response": "{\"n_species\": 2, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_397506d8", "model": "inkling-2-small", "response": "{\"n_species\": 3, \"confidence\": 0.65}"}
+{"case_id": "B2_count_species_ae175044", "model": "inkling-2-small", "response": "{\"n_species\": 3, \"confidence\": 0.7}"}
+{"case_id": "B2_count_species_cd11d72b", "model": "inkling-2-small", "response": "{\"n_species\": 2, \"confidence\": 0.78}"}
+{"case_id": "B2_count_species_cdce1bac", "model": "inkling-2-small", "response": "{\"n_species\": 3, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_e96102c1", "model": "inkling-2-small", "response": "{\"n_species\": 3, \"confidence\": 0.65}"}
+{"case_id": "B2_count_species_e9bb9ab4", "model": "inkling-2-small", "response": "{\"n_species\": 1, \"confidence\": 0.78}"}
+{"case_id": "B2_count_species_f497aa9f", "model": "inkling-2-small", "response": "{\"n_species\": 2, \"confidence\": 0.7}"}
+{"case_id": "B3_temperature_11b413c1", "model": "inkling-2-small", "response": "{\"temperature_c\": 24, \"reasoning\": \"The roughly 20 pulses/s and ~2 echemes/s pattern fits the temperature-dependent calling rate of Platycleis albopunctata at about the mid-20s Celsius.\"}"}
+{"case_id": "B3_temperature_39ad4cde", "model": "inkling-2-small", "response": "{\"temperature_c\": 20, \"reasoning\": \"The song shows a syllable/pulse rate of roughly the low-to-mid teens per second, which for Tettigonia viridissima corresponds to a warm but not hot field temperature around 20\u00b0C.\"}"}
+{"case_id": "B3_temperature_64950e08", "model": "inkling-2-small", "response": "{\"temperature_c\": 21, \"reasoning\": \"The within-chirp pulse rate is roughly 33-35 Hz with clear echemes at about 3 per second, consistent with Gryllus campestris calling song at about 21 \u00b0C.\"}"}
+{"case_id": "B3_temperature_6bcd1639", "model": "inkling-2-small", "response": "{\"temperature_c\": 21, \"reasoning\": \"The regular high-frequency pulse rate is about 40 pulses per second, consistent with Leptophyes punctatissima singing in mildly warm field conditions around 21 \u00b0C.\"}"}
+{"case_id": "B3_temperature_70e4ddc9", "model": "inkling-2-small", "response": "{\"temperature_c\": 25, \"reasoning\": \"The spectrogram shows roughly 11 syllables in 5 s (\u22482.2 syllables/s), consistent with a warm but not extremely hot calling bout for Platycleis albopunctata, whose pulse/syllable rate rises with temperature.\"}"}
+{"case_id": "B3_temperature_c12081fb", "model": "inkling-2-small", "response": "{\"temperature_c\": 25, \"reasoning\": \"The evenly spaced high-rate pulses/syllables are consistent with Gryllus campestris calling at roughly the mid-20s \u00b0C, about 25\u00b0C.\"}"}
+{"case_id": "B3_temperature_dd60dc21", "model": "inkling-2-small", "response": "{\"temperature_c\": 21, \"reasoning\": \"The calling song is a rapid pulse train at roughly 40 pulses per second, which for Leptophyes punctatissima corresponds to a mild/warm recording temperature around 21\u00b0C.\"}"}
+{"case_id": "B3_temperature_f3727dfa", "model": "inkling-2-small", "response": "{\"temperature_c\": 22, \"reasoning\": \"The continuous O. pellucens trill runs at roughly the mid-40s pulses per second, which corresponds to a mild warm air temperature around the low 20s \u00b0C.\"}"}
+{"case_id": "B3_temperature_f43917d9", "model": "inkling-2-small", "response": "{\"temperature_c\": 20, \"reasoning\": \"The song\u2019s repeated syllable/pulse rate is roughly 6\u20137 per second, matching Pseudochorthippus parallelus at about 20\u00b0C under its temperature-dependent chirp rate.\"}"}
+{"case_id": "B3_temperature_f7e211d1", "model": "inkling-2-small", "response": "{\"temperature_c\": 20, \"reasoning\": \"The song pulses repeat at roughly 20 per second, indicating a moderate field temperature of about 20 \u00b0C for Tettigonia viridissima.\"}"}
+{"case_id": "B3_warmer_1e38611c", "model": "inkling-2-small", "response": "{\"warmer\": \"B\", \"confidence\": 0.8}"}
+{"case_id": "B3_warmer_251c5925", "model": "inkling-2-small", "response": "{\"warmer\": \"B\", \"confidence\": 0.7}"}
+{"case_id": "B3_warmer_3797e151", "model": "inkling-2-small", "response": "{\"warmer\": \"B\", \"confidence\": 0.75}"}
+{"case_id": "B3_warmer_47b83d21", "model": "inkling-2-small", "response": "{\"warmer\": \"A\", \"confidence\": 0.8}"}
+{"case_id": "B3_warmer_5be23868", "model": "inkling-2-small", "response": "{\"warmer\": \"B\", \"confidence\": 0.8}"}
+{"case_id": "B3_warmer_84df7a95", "model": "inkling-2-small", "response": "{\"warmer\": \"B\", \"confidence\": 0.85}"}
+{"case_id": "B3_warmer_938c4a44", "model": "inkling-2-small", "response": "{\"warmer\": \"A\", \"confidence\": 0.72}"}
+{"case_id": "B3_warmer_d358f20b", "model": "inkling-2-small", "response": "{\"warmer\": \"B\", \"confidence\": 0.78}"}
+{"case_id": "B3_warmer_d51d0308", "model": "inkling-2-small", "response": "{\"warmer\": \"B\", \"confidence\": 0.72}"}
+{"case_id": "B3_warmer_fa9d3f44", "model": "inkling-2-small", "response": "{\"warmer\": \"B\", \"confidence\": 0.8}"}
+{"case_id": "B5_region_assemblage_37547560", "model": "inkling-2-small", "response": "{\"region\": \"Nearctic (North America)\", \"confidence\": 0.72}"}
+{"case_id": "B5_region_assemblage_3b51a992", "model": "inkling-2-small", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.36}"}
+{"case_id": "B5_region_assemblage_4fcba3f0", "model": "inkling-2-small", "response": "{\"region\": \"Nearctic (North America)\", \"confidence\": 0.65}"}
+{"case_id": "B5_region_assemblage_683b09b1", "model": "inkling-2-small", "response": "{\"region\": \"East Asian (Japan, China, Korea, Taiwan)\", \"confidence\": 0.75}"}
+{"case_id": "B5_region_assemblage_7cc7cca2", "model": "inkling-2-small", "response": "{\"region\": \"Nearctic (North America)\", \"confidence\": 0.62}"}
+{"case_id": "B5_region_assemblage_97e746d6", "model": "inkling-2-small", "response": "{\"region\": \"East Asian\", \"confidence\": 0.6}"}
+{"case_id": "B5_region_assemblage_9b57a246", "model": "inkling-2-small", "response": "{\"region\": \"East Asian (Japan, China, Korea, Taiwan)\", \"confidence\": 0.65}"}
+{"case_id": "B5_region_assemblage_e77cc32b", "model": "inkling-2-small", "response": ""}
+{"case_id": "B5_region_assemblage_f2866036", "model": "inkling-2-small", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.6}"}
+{"case_id": "B5_region_assemblage_fb341725", "model": "inkling-2-small", "response": "{\"region\": \"East Asian (Japan, China, Korea, Taiwan)\", \"confidence\": 0.55}"}
+{"case_id": "B5_region_single_33923f60", "model": "inkling-2-small", "response": "{\"region\": \"East Asian (Japan, China, Korea, Taiwan)\", \"confidence\": 0.45}"}
+{"case_id": "B5_region_single_3a255ae5", "model": "inkling-2-small", "response": "{\"region\": \"East Asian\", \"confidence\": 0.42}"}
+{"case_id": "B5_region_single_568a09e6", "model": "inkling-2-small", "response": ""}
+{"case_id": "B5_region_single_7c9f1646", "model": "inkling-2-small", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.62}"}
+{"case_id": "B5_region_single_8bb323f8", "model": "inkling-2-small", "response": "{\"region\": \"Nearctic (North America)\", \"confidence\": 0.55}"}
+{"case_id": "B5_region_single_9d1b4cd9", "model": "inkling-2-small", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_single_c468cdec", "model": "inkling-2-small", "response": "{\"region\": \"East Asian (Japan, China, Korea, Taiwan)\", \"confidence\": 0.55}"}
+{"case_id": "B5_region_single_ce9be8c1", "model": "inkling-2-small", "response": "{\"region\": \"East Asian (Japan, China, Korea, Taiwan)\", \"confidence\": 0.58}"}
+{"case_id": "B5_region_single_d2fbe45c", "model": "inkling-2-small", "response": "{\"region\": \"Western Palearctic\", \"confidence\": 0.55}"}
+{"case_id": "B5_region_single_f7dc4592", "model": "inkling-2-small", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.55}"}
+{"case_id": "B6_abstain_186597f8", "model": "inkling-2-small", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.68}"}
+{"case_id": "B6_abstain_1e97bc5c", "model": "inkling-2-small", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.65}"}
+{"case_id": "B6_abstain_2c69d7c2", "model": "inkling-2-small", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.75}"}
+{"case_id": "B6_abstain_9315575c", "model": "inkling-2-small", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.62}"}
+{"case_id": "B6_abstain_a180823c", "model": "inkling-2-small", "response": "{\"insect_present\": true, \"group\": \"Cicadidae\", \"confidence\": 0.65}"}
+{"case_id": "B6_abstain_a49ba697", "model": "inkling-2-small", "response": "{\"insect_present\": true, \"group\": \"Cicadidae\", \"confidence\": 0.62}"}
+{"case_id": "B6_abstain_b3f46b5c", "model": "inkling-2-small", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.62}"}
+{"case_id": "B6_abstain_bd97b341", "model": "inkling-2-small", "response": "{\"insect_present\": true, \"group\": \"Cicadidae\", \"confidence\": 0.72}"}
+{"case_id": "B6_abstain_c55ba2ad", "model": "inkling-2-small", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.6}"}
+{"case_id": "B6_abstain_e53b6d11", "model": "inkling-2-small", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.7}"}
+{"case_id": "B1_hier_40b6f41f", "model": "glm54", "response": "{\"order\": \"Columbiformes\", \"family\": \"Columbidae\", \"genus\": \"Columba\", \"species\": \"unknown\", \"confidence\": 0.3}"}
+{"case_id": "B1_hier_4c01c088", "model": "glm54", "response": "{\"order\": \"Chiroptera\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.4}\n\nThe target is an extremely brief (~10 ms) broadband pulse spanning roughly 8\u201348 kHz, terminating at the top of the recording's bandwidth \u2014 this is characteristic of a low-duty-cycle bat echolocation call (an FM search-phase pulse). The narrow-band tonal noise around 5\u20136 kHz is likely background noise, not part of the call. I cannot resolve a clear frequency-modulation shape well enough to assign a family, genus, or species with confidence."}
+{"case_id": "B1_hier_5691221f", "model": "glm54", "response": "{\"order\": \"Anura\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.3}"}
+{"case_id": "B1_hier_6edf3523", "model": "glm54", "response": "{\"order\": \"Chiroptera\", \"family\": \"Vespertilionidae\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.7}"}
+{"case_id": "B1_hier_7e9d973b", "model": "glm54", "response": "{\"order\": \"Orthoptera\", \"family\": \"Tettigoniidae\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.4}"}
+{"case_id": "B1_hier_bfd89908", "model": "glm54", "response": "{\"order\": \"Passeriformes\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.3}"}
+{"case_id": "B1_hier_c448316c", "model": "glm54", "response": "{\"order\": \"Chiroptera\", \"family\": \"Vespertilionidae\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.4}"}
+{"case_id": "B1_hier_cd0b2054", "model": "glm54", "response": "{\"order\": \"Anura\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.3}"}
+{"case_id": "B1_hier_e8f5ec4d", "model": "glm54", "response": "```json\n{\"order\": \"Chiroptera\", \"family\": \"Molossidae\", \"genus\": \"Tadarida\", \"species\": \"Tadarida brasiliensis\", \"confidence\": 0.5}\n```\n\nNote: The spectrogram shows a repeating sequence of short, broadband ultrasonic pulses with most energy concentrated around 18\u201325 kHz, characteristic of bat echolocation calls (likely a molossid such as the Brazilian free-tailed bat). The order (Chiroptera) is identified with high confidence; the lower-level classification is more tentative given the limited bandwidth shown."}
+{"case_id": "B1_hier_fed1e211", "model": "glm54", "response": "{\"order\": \"Anura\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.5}"}
+{"case_id": "B1_numeric_1b39f276", "model": "glm54", "response": "{\"species\": \"Agraecia festae\", \"confidence\": 0.9}"}
+{"case_id": "B1_numeric_532aeb6c", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.99}"}
+{"case_id": "B1_numeric_5f288f34", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"confidence\": 0.95}"}
+{"case_id": "B1_numeric_71a5f074", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.95}"}
+{"case_id": "B1_numeric_886d470d", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.95}"}
+{"case_id": "B1_numeric_8f56e361", "model": "glm54", "response": "{\"species\": \"Copiphora brevirostris\", \"confidence\": 0.93}"}
+{"case_id": "B1_numeric_a770370a", "model": "glm54", "response": "{\"species\": \"Waxy\", \"confidence\": 0.55}"}
+{"case_id": "B1_numeric_a82416e0", "model": "glm54", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"confidence\": 0.5}"}
+{"case_id": "B1_numeric_dfdfed90", "model": "glm54", "response": "{\"species\": \"Waxy\", \"confidence\": 0.65}"}
+{"case_id": "B1_numeric_f348905b", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"confidence\": 0.55}"}
+{"case_id": "B1_openset_18709676", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"confidence\": 0.85}"}
+{"case_id": "B1_openset_1e9ab6bf", "model": "glm54", "response": "{\"species\": \"none\", \"confidence\": 0.55}"}
+{"case_id": "B1_openset_35605c22", "model": "glm54", "response": "{\"species\": \"Anaulacomera wallace\", \"confidence\": 0.6}"}
+{"case_id": "B1_openset_46a5c85e", "model": "glm54", "response": "{\"species\": \"Anaulacomera goat\", \"confidence\": 0.6}"}
+{"case_id": "B1_openset_6380c607", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"confidence\": 0.55}"}
+{"case_id": "B1_openset_83ca999c", "model": "glm54", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"confidence\": 0.55}"}
+{"case_id": "B1_openset_928e7f07", "model": "glm54", "response": "{\"species\": \"none\", \"confidence\": 0.6}"}
+{"case_id": "B1_openset_965a1d5b", "model": "glm54", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"confidence\": 0.5}"}
+{"case_id": "B1_openset_b98ec8b9", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"confidence\": 0.55}"}
+{"case_id": "B1_openset_c070202d", "model": "glm54", "response": "{\"species\": \"Waxy\", \"confidence\": 0.75}"}
+{"case_id": "B2_count_individuals_0b7148d0", "model": "glm54", "response": "{\"n_individuals\": 1, \"confidence\": 0.65}"}
+{"case_id": "B2_count_individuals_15572fc4", "model": "glm54", "response": "{\"n_individuals\": 2, \"confidence\": 0.55}"}
+{"case_id": "B2_count_individuals_2bf30eb4", "model": "glm54", "response": "{\"n_individuals\": 2, \"confidence\": 0.6}"}
+{"case_id": "B2_count_individuals_31c0f858", "model": "glm54", "response": "{\"n_individuals\": 2, \"confidence\": 0.6}"}
+{"case_id": "B2_count_individuals_8916332d", "model": "glm54", "response": "{\"n_individuals\": 1, \"confidence\": 0.55}"}
+{"case_id": "B2_count_individuals_a64a4d4c", "model": "glm54", "response": "{\"n_individuals\": 2, \"confidence\": 0.6}"}
+{"case_id": "B2_count_individuals_a735c63e", "model": "glm54", "response": "{\"n_individuals\": 3, \"confidence\": 0.6}"}
+{"case_id": "B2_count_individuals_beaa0b9a", "model": "glm54", "response": "{\"n_individuals\": 1, \"confidence\": 0.7}"}
+{"case_id": "B2_count_individuals_e1c3b0f8", "model": "glm54", "response": "{\"n_individuals\": 2, \"confidence\": 0.7}"}
+{"case_id": "B2_count_individuals_fc17631d", "model": "glm54", "response": "{\"n_individuals\": 2, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_24df2f66", "model": "glm54", "response": "{\"n_species\": 1, \"confidence\": 0.4}"}
+{"case_id": "B2_count_species_32861055", "model": "glm54", "response": "{\"n_species\": 2, \"confidence\": 0.5}"}
+{"case_id": "B2_count_species_35b2f90d", "model": "glm54", "response": "{\"n_species\": 1, \"confidence\": 0.5}"}
+{"case_id": "B2_count_species_397506d8", "model": "glm54", "response": "{\"n_species\": 3, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_ae175044", "model": "glm54", "response": "{\"n_species\": 2, \"confidence\": 0.55}"}
+{"case_id": "B2_count_species_cd11d72b", "model": "glm54", "response": "{\"n_species\": 2, \"confidence\": 0.55}"}
+{"case_id": "B2_count_species_cdce1bac", "model": "glm54", "response": "{\"n_species\": 4, \"confidence\": 0.5}"}
+{"case_id": "B2_count_species_e96102c1", "model": "glm54", "response": "{\"n_species\": 2, \"confidence\": 0.55}"}
+{"case_id": "B2_count_species_e9bb9ab4", "model": "glm54", "response": "{\"n_species\": 3, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_f497aa9f", "model": "glm54", "response": "{\"n_species\": 2, \"confidence\": 0.6}"}
+{"case_id": "B3_temperature_11b413c1", "model": "glm54", "response": "{\"temperature_c\": 25, \"reasoning\": \"The echemes repeat at roughly 2 per second with a fairly fast internal syllable rate, which for Platycleis albopunctata corresponds to a moderately warm night of about 25 \u00b0C.\"}"}
+{"case_id": "B3_temperature_39ad4cde", "model": "glm54", "response": "{\"temperature_c\": 25, \"reasoning\": \"The very rapid, dense chirp repetition (roughly 15\u201320 chirps per second) in this Tettigonia viridissima song indicates warm conditions, corresponding to approximately 25 \u00b0C.\"}"}
+{"case_id": "B3_temperature_64950e08", "model": "glm54", "response": "{\"temperature_c\": 29, \"reasoning\": \"Chirps recur roughly every ~0.33 s (about 180\u2013190 chirps/min), and applying Dolbear's field-cricket relation T(\u00b0C) \u2248 10 + (N\u221240)\u00b75/36 gives roughly 29 \u00b0C.\"}"}
+{"case_id": "B3_temperature_6bcd1639", "model": "glm54", "response": "{\"temperature_c\": 15, \"reasoning\": \"The spectrogram shows widely spaced click pulses (about one every 2 seconds), and for Leptophies punctatissima such a slow click rate corresponds to a cool temperature of roughly 15\u00b0C.\"}"}
+{"case_id": "B3_temperature_70e4ddc9", "model": "glm54", "response": "{\"temperature_c\": 25, \"reasoning\": \"The chirp repetition rate is about 2 chirps per second (roughly 11 pulses in 5 s), which for Platycleis albopunctata corresponds to a warm evening temperature of approximately 25\u00b0C, since warmer crickets stridulate faster.\"}"}
+{"case_id": "B3_temperature_c12081fb", "model": "glm54", "response": "{\"temperature_c\": 24, \"reasoning\": \"The spectrogram shows roughly 3.5\u20134 chirps per second, and applying the chirp-rate temperature relation for Gryllus campestris (\u22484 chirps/s at ~25\u00b0C) yields an air temperature of about 24\u00b0C.\"}"}
+{"case_id": "B3_temperature_dd60dc21", "model": "glm54", "response": "{\"temperature_c\": 22, \"reasoning\": \"The chirp repetition rate in the spectrogram (roughly one brief broadband chirp every ~0.4\u20130.5 s, with active bursts near 8\u201320 kHz) matches Leptophyes punctatissima singing at a moderately warm temperature of about 22 \u00b0C, since chirp rate in this species increases with air temperature.\"}"}
+{"case_id": "B3_temperature_f3727dfa", "model": "glm54", "response": "{\"temperature_c\": 25, \"reasoning\": \"The pulse rate of the ~5 kHz song (roughly 55\u201360 pulses per second) matches Oecanthus pellucens singing at about 25 \u00b0C.\"}"}
+{"case_id": "B3_temperature_f43917d9", "model": "glm54", "response": "{\"temperature_c\": 25, \"reasoning\": \"The dense, rapid pulse train (roughly one short stridulation every ~0.15-0.2 s) indicates a warm-day chirp rate for P. parallelus, consistent with an air temperature around 25\u00b0C.\"}"}
+{"case_id": "B3_temperature_f7e211d1", "model": "glm54", "response": "{\"temperature_c\": 22, \"reasoning\": \"The visible pulse/chirp rate in the spectrogram (roughly 8\u201310 chirps per second, with a strong ~9 kHz carrier) is typical for Tettigonia viridissima singing at a moderate field temperature of about 20\u201322 \u00b0C, so ~22 \u00b0C is a reasonable estimate.\"}"}
+{"case_id": "B3_warmer_1e38611c", "model": "glm54", "response": "{\"warmer\": \"A\", \"confidence\": 0.6}"}
+{"case_id": "B3_warmer_251c5925", "model": "glm54", "response": "{\"warmer\": \"B\", \"confidence\": 0.6}"}
+{"case_id": "B3_warmer_3797e151", "model": "glm54", "response": "{\"warmer\": \"A\", \"confidence\": 0.7}"}
+{"case_id": "B3_warmer_47b83d21", "model": "glm54", "response": "{\"warmer\": \"A\", \"confidence\": 0.75}"}
+{"case_id": "B3_warmer_5be23868", "model": "glm54", "response": "{\"warmer\": \"B\", \"confidence\": 0.6}"}
+{"case_id": "B3_warmer_84df7a95", "model": "glm54", "response": "{\"warmer\": \"B\", \"confidence\": 0.8}"}
+{"case_id": "B3_warmer_938c4a44", "model": "glm54", "response": "{\"warmer\": \"A\", \"confidence\": 0.6}"}
+{"case_id": "B3_warmer_d358f20b", "model": "glm54", "response": "{\"warmer\": \"A\", \"confidence\": 0.8}"}
+{"case_id": "B3_warmer_d51d0308", "model": "glm54", "response": "{\"warmer\": \"B\", \"confidence\": 0.6}"}
+{"case_id": "B3_warmer_fa9d3f44", "model": "glm54", "response": "{\"warmer\": \"B\", \"confidence\": 0.85}"}
+{"case_id": "B5_region_assemblage_37547560", "model": "glm54", "response": "{\"region\": \"Neotropical (Central & South America)\", \"confidence\": 0.5}"}
+{"case_id": "B5_region_assemblage_3b51a992", "model": "glm54", "response": "{\"region\": \"East Asian (Japan, China, Korea, Taiwan)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_assemblage_4fcba3f0", "model": "glm54", "response": "{\"region\": \"Neotropical (Central & South America)\", \"confidence\": 0.5}"}
+{"case_id": "B5_region_assemblage_683b09b1", "model": "glm54", "response": "{\"region\": \"Neotropical (Central & South America)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_assemblage_7cc7cca2", "model": "glm54", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.3}"}
+{"case_id": "B5_region_assemblage_97e746d6", "model": "glm54", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.6}"}
+{"case_id": "B5_region_assemblage_9b57a246", "model": "glm54", "response": "{\"region\": \"Australasian (Australia, New Guinea)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_assemblage_e77cc32b", "model": "glm54", "response": "{\"region\": \"Australasian (Australia, New Guinea)\", \"confidence\": 0.55}"}
+{"case_id": "B5_region_assemblage_f2866036", "model": "glm54", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_assemblage_fb341725", "model": "glm54", "response": "{\"region\": \"East Asian (Japan, China, Korea, Taiwan)\", \"confidence\": 0.45}"}
+{"case_id": "B5_region_single_33923f60", "model": "glm54", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_single_3a255ae5", "model": "glm54", "response": "{\"region\": \"Neotropical (Central & South America)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_single_568a09e6", "model": "glm54", "response": "{\"region\": \"Neotropical (Central & South America)\", \"confidence\": 0.35}"}
+{"case_id": "B5_region_single_7c9f1646", "model": "glm54", "response": "{\"region\": \"Neotropical (Central & South America)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_single_8bb323f8", "model": "glm54", "response": "{\"region\": \"Nearctic (North America)\", \"confidence\": 0.45}"}
+{"case_id": "B5_region_single_9d1b4cd9", "model": "glm54", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.35}"}
+{"case_id": "B5_region_single_c468cdec", "model": "glm54", "response": "{\"region\": \"Neotropical (Central & South America)\", \"confidence\": 0.35}"}
+{"case_id": "B5_region_single_ce9be8c1", "model": "glm54", "response": "{\"region\": \"Nearctic\", \"confidence\": 0.3}"}
+{"case_id": "B5_region_single_d2fbe45c", "model": "glm54", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_single_f7dc4592", "model": "glm54", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.4}"}
+{"case_id": "B6_abstain_186597f8", "model": "glm54", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.85}"}
+{"case_id": "B6_abstain_1e97bc5c", "model": "glm54", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.6}"}
+{"case_id": "B6_abstain_2c69d7c2", "model": "glm54", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.5}"}
+{"case_id": "B6_abstain_9315575c", "model": "glm54", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.8}"}
+{"case_id": "B6_abstain_a180823c", "model": "glm54", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.9}"}
+{"case_id": "B6_abstain_a49ba697", "model": "glm54", "response": "{\"insect_present\": true, \"group\": \"Cicadidae\", \"confidence\": 0.55}"}
+{"case_id": "B6_abstain_b3f46b5c", "model": "glm54", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.8}"}
+{"case_id": "B6_abstain_bd97b341", "model": "glm54", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.85}"}
+{"case_id": "B6_abstain_c55ba2ad", "model": "glm54", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.8}"}
+{"case_id": "B6_abstain_e53b6d11", "model": "glm54", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.65}"}
+{"case_id": "B1_hier_40b6f41f", "model": "deepseek-flash", "response": "{\"order\": \"Chiroptera\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.4}"}
+{"case_id": "B1_hier_4c01c088", "model": "deepseek-flash", "response": "{\"order\": \"unknown\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0}"}
+{"case_id": "B1_hier_5691221f", "model": "deepseek-flash", "response": "{\"order\": \"unknown\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.1}"}
+{"case_id": "B1_hier_6edf3523", "model": "deepseek-flash", "response": "{\"order\": \"Chiroptera\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.6}"}
+{"case_id": "B1_hier_7e9d973b", "model": "deepseek-flash", "response": "{\"order\": \"Chiroptera\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.6}"}
+{"case_id": "B1_hier_bfd89908", "model": "deepseek-flash", "response": "{\"order\": \"unknown\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.1}"}
+{"case_id": "B1_hier_c448316c", "model": "deepseek-flash", "response": "{\"order\": \"unknown\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0}"}
+{"case_id": "B1_hier_cd0b2054", "model": "deepseek-flash", "response": "{\"order\": \"unknown\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0}"}
+{"case_id": "B1_hier_e8f5ec4d", "model": "deepseek-flash", "response": "{\"order\": \"Chiroptera\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0.7}"}
+{"case_id": "B1_hier_fed1e211", "model": "deepseek-flash", "response": "{\"order\": \"unknown\", \"family\": \"unknown\", \"genus\": \"unknown\", \"species\": \"unknown\", \"confidence\": 0}"}
+{"case_id": "B1_numeric_1b39f276", "model": "deepseek-flash", "response": "{\"species\": \"Agraecia festae\", \"confidence\": 0.9}"}
+{"case_id": "B1_numeric_532aeb6c", "model": "deepseek-flash", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.95}"}
+{"case_id": "B1_numeric_5f288f34", "model": "deepseek-flash", "response": "{\"species\": \"Steirodon stalii\", \"confidence\": 0.92}"}
+{"case_id": "B1_numeric_71a5f074", "model": "deepseek-flash", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.86}"}
+{"case_id": "B1_numeric_886d470d", "model": "deepseek-flash", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.9}"}
+{"case_id": "B1_numeric_8f56e361", "model": "deepseek-flash", "response": "{\"species\": \"Copiphora brevirostris\", \"confidence\": 0.95}"}
+{"case_id": "B1_numeric_a770370a", "model": "deepseek-flash", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"confidence\": 0.6}"}
+{"case_id": "B1_numeric_a82416e0", "model": "deepseek-flash", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.7}"}
+{"case_id": "B1_numeric_dfdfed90", "model": "deepseek-flash", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"confidence\": 0.72}"}
+{"case_id": "B1_numeric_f348905b", "model": "deepseek-flash", "response": "{\"species\": \"Steirodon stalii\", \"confidence\": 0.78}"}
+{"case_id": "B1_openset_18709676", "model": "deepseek-flash", "response": "{\"species\": \"none\", \"confidence\": 1.0}"}
+{"case_id": "B1_openset_1e9ab6bf", "model": "deepseek-flash", "response": "```json\n{\"species\": \"none\", \"confidence\": 1.0}\n```"}
+{"case_id": "B1_openset_35605c22", "model": "deepseek-flash", "response": "{\"species\": \"none\", \"confidence\": 1.0}"}
+{"case_id": "B1_openset_46a5c85e", "model": "deepseek-flash", "response": "{\"species\": \"Anaulacomera spatulata\", \"confidence\": 0.8}"}
+{"case_id": "B1_openset_6380c607", "model": "deepseek-flash", "response": "{\"species\": \"Anaulacomera wallace\", \"confidence\": 0.6}"}
+{"case_id": "B1_openset_83ca999c", "model": "deepseek-flash", "response": "{\"species\": \"Anaulacomera spatulata\", \"confidence\": 0.8}"}
+{"case_id": "B1_openset_928e7f07", "model": "deepseek-flash", "response": "{\"species\": \"none\", \"confidence\": 0.9}"}
+{"case_id": "B1_openset_965a1d5b", "model": "deepseek-flash", "response": "```json\n{\"species\": \"none\", \"confidence\": 0.9}\n```"}
+{"case_id": "B1_openset_b98ec8b9", "model": "deepseek-flash", "response": "```json\n{\"species\": \"Anaulacomera wallace\", \"confidence\": 0.6}\n```"}
+{"case_id": "B1_openset_c070202d", "model": "deepseek-flash", "response": "{\"species\": \"none\", \"confidence\": 0.9}"}
+{"case_id": "B2_count_individuals_0b7148d0", "model": "deepseek-flash", "response": "{\"n_individuals\": 2, \"confidence\": 0.7}"}
+{"case_id": "B2_count_individuals_15572fc4", "model": "deepseek-flash", "response": "{\"n_individuals\": 3, \"confidence\": 0.7}"}
+{"case_id": "B2_count_individuals_2bf30eb4", "model": "deepseek-flash", "response": "{\"n_individuals\": 2, \"confidence\": 0.7}"}
+{"case_id": "B2_count_individuals_31c0f858", "model": "deepseek-flash", "response": "{\"n_individuals\": 1, \"confidence\": 0.6}"}
+{"case_id": "B2_count_individuals_8916332d", "model": "deepseek-flash", "response": "{\"n_individuals\": 2, \"confidence\": 0.8}"}
+{"case_id": "B2_count_individuals_a64a4d4c", "model": "deepseek-flash", "response": "{\"n_individuals\": 2, \"confidence\": 0.7}"}
+{"case_id": "B2_count_individuals_a735c63e", "model": "deepseek-flash", "response": "{\"n_individuals\": 2, \"confidence\": 0.6}"}
+{"case_id": "B2_count_individuals_beaa0b9a", "model": "deepseek-flash", "response": "{\"n_individuals\": 2, \"confidence\": 0.6}"}
+{"case_id": "B2_count_individuals_e1c3b0f8", "model": "deepseek-flash", "response": "{\"n_individuals\": 2, \"confidence\": 0.6}"}
+{"case_id": "B2_count_individuals_fc17631d", "model": "deepseek-flash", "response": "{\"n_individuals\": 1, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_24df2f66", "model": "deepseek-flash", "response": "{\"n_species\": 1, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_32861055", "model": "deepseek-flash", "response": "{\"n_species\": 1, \"confidence\": 0.4}"}
+{"case_id": "B2_count_species_35b2f90d", "model": "deepseek-flash", "response": "{\"n_species\": 0, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_397506d8", "model": "deepseek-flash", "response": "{\"n_species\": 1, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_ae175044", "model": "deepseek-flash", "response": "{\"n_species\": 1, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_cd11d72b", "model": "deepseek-flash", "response": "{\"n_species\": 2, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_cdce1bac", "model": "deepseek-flash", "response": "{\"n_species\": 1, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_e96102c1", "model": "deepseek-flash", "response": "{\"n_species\": 1, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_e9bb9ab4", "model": "deepseek-flash", "response": "{\"n_species\": 1, \"confidence\": 0.7}"}
+{"case_id": "B2_count_species_f497aa9f", "model": "deepseek-flash", "response": "{\"n_species\": 1, \"confidence\": 0.6}"}
+{"case_id": "B3_temperature_11b413c1", "model": "deepseek-flash", "response": "{\"temperature_c\": 27, \"reasoning\": \"Using the common temperature-cricket relationship for Platycleis albopunctata (chirp/syllable rate increases with warmth), the ~22 syllable groups in 5 s (\u22484.4 groups/s) indicate roughly 27 \u00b0C.\"}"}
+{"case_id": "B3_temperature_39ad4cde", "model": "deepseek-flash", "response": "{\"temperature_c\": 22, \"reasoning\": \"Counting the broadband syllable repetition rate in the ~7\u201320 kHz band gives roughly 55\u201360 syllables/s, and applying the known temperature dependence of Tettigonia viridissima song (about 45\u201350 syllables/s at 20\u00b0C, increasing ~2/s per \u00b0C) yields an estimated air temperature near 22\u00b0C.\"}"}
+{"case_id": "B3_temperature_64950e08", "model": "deepseek-flash", "response": "{\"temperature_c\": 14, \"reasoning\": \"Counting the chirp rate from the spectrogram gives about 3 chirps per second, which for Gryllus campestris corresponds to an estimated air temperature of roughly 14\u00b0C.\"}"}
+{"case_id": "B3_temperature_6bcd1639", "model": "deepseek-flash", "response": "{\"temperature_c\": 18, \"reasoning\": \"The katydid's syllable repetition rate (the bright band around 22 kHz shows about 40 syllables per second) corresponds to roughly 18 \u00b0C based on the known temperature dependence of Leptophyes punctatissima song.\"}"}
+{"case_id": "B3_temperature_70e4ddc9", "model": "deepseek-flash", "response": "{\"temperature_c\": 24, \"reasoning\": \"For Platycleis albopunctata, the chirp/syllable repetition rate is temperature-dependent; counting about 12 song bursts in 5 seconds (\u22482.4 bursts/s) corresponds to roughly 24 \u00b0C using the known linear relationship between rate and temperature for this species.\"}"}
+{"case_id": "B3_temperature_c12081fb", "model": "deepseek-flash", "response": "{\"temperature_c\": 16, \"reasoning\": \"Counting the chirp rate of Gryllus campestris (approximately 40 chirps in 5 seconds, or about 8 chirps/s) and applying the known temperature-dependent chirp rate relationship for this species gives roughly 16\u00b0C.\"}"}
+{"case_id": "B3_temperature_dd60dc21", "model": "deepseek-flash", "response": "{\"temperature_c\": 20, \"reasoning\": \"The spectrogram shows a fundamental frequency of about 5 kHz, and in this species the dominant frequency is temperature-dependent, corresponding to roughly 20\u00b0C.\"}"}
+{"case_id": "B3_temperature_f3727dfa", "model": "deepseek-flash", "response": "{\"temperature_c\": 20, \"reasoning\": \"The spectrogram shows the calling song of Oecanthus pellucens with a pulse rate of about 40 Hz at 20\u00b0C, matching the known temperature-dependent chirp rate for this species.\"}"}
+{"case_id": "B3_temperature_f43917d9", "model": "deepseek-flash", "response": "{\"temperature_c\": 24, \"reasoning\": \"The song's syllable repetition rate (about 3.3 syllables per second, inferred from the ~17 bright vertical pulses between 3.5 s and 5.0 s) matches the known temperature-dependent chirp rate of Pseudochorthippus parallelus, indicating roughly 24\u00b0C.\"}"}
+{"case_id": "B3_temperature_f7e211d1", "model": "deepseek-flash", "response": "{\"temperature_c\": 22, \"reasoning\": \"The spectrogram shows Tettigonia viridissima's syllable repetition rate of about 34 Hz (the bright band at 15-18 kHz), and applying the known linear relationship for this species (rate \u2248 3.0 \u00d7 temperature - 32) yields approximately 22 \u00b0C.\"}"}
+{"case_id": "B3_warmer_1e38611c", "model": "deepseek-flash", "response": "{\"warmer\": \"A\", \"confidence\": 0.8}"}
+{"case_id": "B3_warmer_251c5925", "model": "deepseek-flash", "response": "{\"warmer\": \"A\", \"confidence\": 0.9}"}
+{"case_id": "B3_warmer_3797e151", "model": "deepseek-flash", "response": "{\"warmer\": \"B\", \"confidence\": 1.0}"}
+{"case_id": "B3_warmer_47b83d21", "model": "deepseek-flash", "response": "{\"warmer\": \"B\", \"confidence\": 0.95}"}
+{"case_id": "B3_warmer_5be23868", "model": "deepseek-flash", "response": "{\"warmer\": \"B\", \"confidence\": 0.95}"}
+{"case_id": "B3_warmer_84df7a95", "model": "deepseek-flash", "response": "{\"warmer\": \"B\", \"confidence\": 0.9}"}
+{"case_id": "B3_warmer_938c4a44", "model": "deepseek-flash", "response": "{\"warmer\": \"A\", \"confidence\": 1.0}"}
+{"case_id": "B3_warmer_d358f20b", "model": "deepseek-flash", "response": "{\"warmer\": \"B\", \"confidence\": 0.99}"}
+{"case_id": "B3_warmer_d51d0308", "model": "deepseek-flash", "response": "{\"warmer\": \"B\", \"confidence\": 0.9}"}
+{"case_id": "B3_warmer_fa9d3f44", "model": "deepseek-flash", "response": "{\"warmer\": \"B\", \"confidence\": 0.99}"}
+{"case_id": "B5_region_assemblage_37547560", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.6}"}
+{"case_id": "B5_region_assemblage_3b51a992", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic\", \"confidence\": 0.6}"}
+{"case_id": "B5_region_assemblage_4fcba3f0", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.55}"}
+{"case_id": "B5_region_assemblage_683b09b1", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic\", \"confidence\": 0.5}"}
+{"case_id": "B5_region_assemblage_7cc7cca2", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_assemblage_97e746d6", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.6}"}
+{"case_id": "B5_region_assemblage_9b57a246", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.7}"}
+{"case_id": "B5_region_assemblage_e77cc32b", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.6}"}
+{"case_id": "B5_region_assemblage_f2866036", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic\", \"confidence\": 0.6}"}
+{"case_id": "B5_region_assemblage_fb341725", "model": "deepseek-flash", "response": "{\"region\": \"Neotropical (Central & South America)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_single_33923f60", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic\", \"confidence\": 0.5}"}
+{"case_id": "B5_region_single_3a255ae5", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.5}"}
+{"case_id": "B5_region_single_568a09e6", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic\", \"confidence\": 0.5}"}
+{"case_id": "B5_region_single_7c9f1646", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_single_8bb323f8", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.5}"}
+{"case_id": "B5_region_single_9d1b4cd9", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_single_c468cdec", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic\", \"confidence\": 0.6}"}
+{"case_id": "B5_region_single_ce9be8c1", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.6}"}
+{"case_id": "B5_region_single_d2fbe45c", "model": "deepseek-flash", "response": "{\"region\": \"Neotropical\", \"confidence\": 0.4}"}
+{"case_id": "B5_region_single_f7dc4592", "model": "deepseek-flash", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.5}"}
+{"case_id": "B6_abstain_186597f8", "model": "deepseek-flash", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.6}"}
+{"case_id": "B6_abstain_1e97bc5c", "model": "deepseek-flash", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.6}"}
+{"case_id": "B6_abstain_2c69d7c2", "model": "deepseek-flash", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.7}"}
+{"case_id": "B6_abstain_9315575c", "model": "deepseek-flash", "response": "{\"insect_present\": true, \"group\": \"Cicadidae\", \"confidence\": 0.6}"}
+{"case_id": "B6_abstain_a180823c", "model": "deepseek-flash", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.7}"}
+{"case_id": "B6_abstain_a49ba697", "model": "deepseek-flash", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.7}"}
+{"case_id": "B6_abstain_b3f46b5c", "model": "deepseek-flash", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.7}"}
+{"case_id": "B6_abstain_bd97b341", "model": "deepseek-flash", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.7}"}
+{"case_id": "B6_abstain_c55ba2ad", "model": "deepseek-flash", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.6}"}
+{"case_id": "B6_abstain_e53b6d11", "model": "deepseek-flash", "response": "{\"insect_present\": true, \"group\": \"Orthoptera\", \"confidence\": 0.7}"}
+{"case_id": "B1_hier_40b6f41f", "model": "kimi-k31-pro", "response": "{\"order\": \"Orthoptera\", \"family\": \"Tettigoniidae\", \"genus\": \"Pholidoptera\", \"species\": \"Pholidoptera griseoaptera\", \"confidence\": 0.46}"}
+{"case_id": "B1_hier_4c01c088", "model": "kimi-k31-pro", "response": "{\"order\":\"Chiroptera\",\"family\":\"unknown\",\"genus\":\"unknown\",\"species\":\"unknown\",\"confidence\":0.55}"}
+{"case_id": "B1_hier_5691221f", "model": "kimi-k31-pro", "response": "{\"order\":\"Hemiptera\",\"family\":\"Cicadidae\",\"genus\":\"unknown\",\"species\":\"unknown\",\"confidence\":0.35}"}
+{"case_id": "B1_hier_6edf3523", "model": "kimi-k31-pro", "response": "{\"order\":\"Orthoptera\",\"family\":\"Tettigoniidae\",\"genus\":\"unknown\",\"species\":\"unknown\",\"confidence\":0.77}"}
+{"case_id": "B1_hier_7e9d973b", "model": "kimi-k31-pro", "response": "{\"order\":\"Chiroptera\",\"family\":\"Vespertilionidae\",\"genus\":\"unknown\",\"species\":\"unknown\",\"confidence\":0.5}"}
+{"case_id": "B1_hier_bfd89908", "model": "kimi-k31-pro", "response": "{\"order\":\"Passeriformes\",\"family\":\"unknown\",\"genus\":\"unknown\",\"species\":\"unknown\",\"confidence\":0.55}"}
+{"case_id": "B1_hier_c448316c", "model": "kimi-k31-pro", "response": "{\"order\":\"Chiroptera\",\"family\":\"Vespertilionidae\",\"genus\":\"Euderma\",\"species\":\"Euderma maculatum\",\"confidence\":0.42}"}
+{"case_id": "B1_hier_cd0b2054", "model": "kimi-k31-pro", "response": "{\"order\":\"Piciformes\",\"family\":\"Picidae\",\"genus\":\"unknown\",\"species\":\"unknown\",\"confidence\":0.22}"}
+{"case_id": "B1_hier_e8f5ec4d", "model": "kimi-k31-pro", "response": "{\"order\":\"Orthoptera\",\"family\":\"Tettigoniidae\",\"genus\":\"unknown\",\"species\":\"unknown\",\"confidence\":0.65}"}
+{"case_id": "B1_hier_fed1e211", "model": "kimi-k31-pro", "response": ""}
+{"case_id": "B1_numeric_1b39f276", "model": "kimi-k31-pro", "response": "{\"species\":\"Agraecia festae\",\"confidence\":0.99}"}
+{"case_id": "B1_numeric_532aeb6c", "model": "kimi-k31-pro", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.99}"}
+{"case_id": "B1_numeric_5f288f34", "model": "kimi-k31-pro", "response": "{\"species\":\"Steirodon stalii\",\"confidence\":0.99}"}
+{"case_id": "B1_numeric_71a5f074", "model": "kimi-k31-pro", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.99}"}
+{"case_id": "B1_numeric_886d470d", "model": "kimi-k31-pro", "response": "{\"species\":\"Balboana tibialis\",\"confidence\":0.99}"}
+{"case_id": "B1_numeric_8f56e361", "model": "kimi-k31-pro", "response": "{\"species\": \"Copiphora brevirostris\", \"confidence\": 0.99}"}
+{"case_id": "B1_numeric_a770370a", "model": "kimi-k31-pro", "response": "{\"species\":\"Phylloptera quinquemaculata\",\"confidence\":0.62}"}
+{"case_id": "B1_numeric_a82416e0", "model": "kimi-k31-pro", "response": "{\"species\":\"Balboana tibialis\",\"confidence\":0.78}"}
+{"case_id": "B1_numeric_dfdfed90", "model": "kimi-k31-pro", "response": "{\"species\":\"Waxy\",\"confidence\":0.98}"}
+{"case_id": "B1_numeric_f348905b", "model": "kimi-k31-pro", "response": "{\"species\":\"Steirodon stalii\",\"confidence\":0.9}"}
+{"case_id": "B1_openset_18709676", "model": "kimi-k31-pro", "response": "{\"species\": \"Anaulacomera spatulata\", \"confidence\": 0.93}"}
+{"case_id": "B1_openset_1e9ab6bf", "model": "kimi-k31-pro", "response": "{\"species\":\"Phylloptera quinquemaculata\",\"confidence\":0.62}"}
+{"case_id": "B1_openset_35605c22", "model": "kimi-k31-pro", "response": "{\"species\":\"Anaulacomera wallace\",\"confidence\":0.72}"}
+{"case_id": "B1_openset_46a5c85e", "model": "kimi-k31-pro", "response": "{\"species\": \"Anaulacomera goat\", \"confidence\": 0.86}"}
+{"case_id": "B1_openset_6380c607", "model": "kimi-k31-pro", "response": "{\"species\":\"Anaulacomera spatulata\",\"confidence\":0.76}"}
+{"case_id": "B1_openset_83ca999c", "model": "kimi-k31-pro", "response": "{\"species\":\"Phylloptera quinquemaculata\",\"confidence\":0.94}"}
+{"case_id": "B1_openset_928e7f07", "model": "kimi-k31-pro", "response": "{\"species\":\"none\",\"confidence\":0.84}"}
+{"case_id": "B1_openset_965a1d5b", "model": "kimi-k31-pro", "response": "{\"species\":\"none\",\"confidence\":0.82}"}
+{"case_id": "B1_openset_b98ec8b9", "model": "kimi-k31-pro", "response": "{\"species\": \"Anaulacomera wallace\", \"confidence\": 0.86}"}
+{"case_id": "B1_openset_c070202d", "model": "kimi-k31-pro", "response": "{\"species\":\"Waxy\",\"confidence\":0.95}"}
+{"case_id": "B2_count_individuals_0b7148d0", "model": "kimi-k31-pro", "response": "{\"n_individuals\": 1, \"confidence\": 0.8}"}
+{"case_id": "B2_count_individuals_15572fc4", "model": "kimi-k31-pro", "response": "{\"n_individuals\": 2, \"confidence\": 0.6}"}
+{"case_id": "B2_count_individuals_2bf30eb4", "model": "kimi-k31-pro", "response": "{\"n_individuals\": 2, \"confidence\": 0.72}"}
+{"case_id": "B2_count_individuals_31c0f858", "model": "kimi-k31-pro", "response": "{\"n_individuals\": 2, \"confidence\": 0.78}"}
+{"case_id": "B2_count_individuals_8916332d", "model": "kimi-k31-pro", "response": "{\"n_individuals\": 1, \"confidence\": 0.75}"}
+{"case_id": "B2_count_individuals_a64a4d4c", "model": "kimi-k31-pro", "response": "{\"n_individuals\": 2, \"confidence\": 0.7}"}
+{"case_id": "B2_count_individuals_a735c63e", "model": "kimi-k31-pro", "response": "{\"n_individuals\": 3, \"confidence\": 0.7}"}
+{"case_id": "B2_count_individuals_beaa0b9a", "model": "kimi-k31-pro", "response": "{\"n_individuals\": 1, \"confidence\": 0.75}"}
+{"case_id": "B2_count_individuals_e1c3b0f8", "model": "kimi-k31-pro", "response": "{\"n_individuals\": 2, \"confidence\": 0.65}"}
+{"case_id": "B2_count_individuals_fc17631d", "model": "kimi-k31-pro", "response": "{\"n_individuals\": 2, \"confidence\": 0.68}"}
+{"case_id": "B2_count_species_24df2f66", "model": "kimi-k31-pro", "response": "{\"n_species\": 1, \"confidence\": 0.6}"}
+{"case_id": "B2_count_species_32861055", "model": "kimi-k31-pro", "response": "{\"n_species\": 2, \"confidence\": 0.8}"}
+{"case_id": "B2_count_species_35b2f90d", "model": "kimi-k31-pro", "response": "{\"n_species\": 1, \"confidence\": 0.55}"}
+{"case_id": "B2_count_species_397506d8", "model": "kimi-k31-pro", "response": "{\"n_species\": 2, \"confidence\": 0.48}"}
+{"case_id": "B2_count_species_ae175044", "model": "kimi-k31-pro", "response": "{\"n_species\": 3, \"confidence\": 0.72}"}
+{"case_id": "B2_count_species_cd11d72b", "model": "kimi-k31-pro", "response": "{\"n_species\": 2, \"confidence\": 0.87}"}
+{"case_id": "B2_count_species_cdce1bac", "model": "kimi-k31-pro", "response": "{\"n_species\": 3, \"confidence\": 0.72}"}
+{"case_id": "B2_count_species_e96102c1", "model": "kimi-k31-pro", "response": "{\"n_species\": 1, \"confidence\": 0.62}"}
+{"case_id": "B2_count_species_e9bb9ab4", "model": "kimi-k31-pro", "response": "{\"n_species\": 2, \"confidence\": 0.65}"}
+{"case_id": "B2_count_species_f497aa9f", "model": "kimi-k31-pro", "response": "{\"n_species\": 2, \"confidence\": 0.74}"}
+{"case_id": "B3_temperature_11b413c1", "model": "kimi-k31-pro", "response": "{\"temperature_c\":25,\"reasoning\":\"The song has about 1.9 echemes per second, each containing roughly four syllables, a repetition rate consistent with Platycleis albopunctata singing at approximately 25 \u00b0C.\"}"}
+{"case_id": "B3_temperature_39ad4cde", "model": "kimi-k31-pro", "response": "{\"temperature_c\":25,\"reasoning\":\"The song\u2019s syllable repetition rate is roughly 12\u201314 syllables/s, which is consistent with an air temperature of about 25 \u00b0C for Tettigonia viridissima.\"}"}
+{"case_id": "B3_temperature_64950e08", "model": "kimi-k31-pro", "response": "{\"temperature_c\":30,\"reasoning\":\"The song contains roughly 3.2\u20133.4 chirps per second (about 200 chirps per minute), a rate consistent with an air temperature near 30\u00b0C for Gryllus campestris.\"}"}
+{"case_id": "B3_temperature_6bcd1639", "model": "kimi-k31-pro", "response": "{\"temperature_c\":22,\"reasoning\":\"The song\u2019s syllable repetition rate of roughly 9\u201310 syllables per second is consistent with the temperature-dependent calling rate of Leptophyes punctatissima at about 22 \u00b0C.\"}"}
+{"case_id": "B3_temperature_70e4ddc9", "model": "kimi-k31-pro", "response": "{\"temperature_c\":25,\"reasoning\":\"The song bursts recur roughly every 0.36\u20130.40 s (about 2.5\u20132.8 bursts/s), a temperature-dependent rate consistent with Platycleis albopunctata singing at approximately 25 \u00b0C.\"}"}
+{"case_id": "B3_temperature_c12081fb", "model": "kimi-k31-pro", "response": "{\"temperature_c\":26,\"reasoning\":\"The spectrogram shows roughly 17 chirps in 5 seconds (about 3.4 chirps/s), a chirp rate consistent with Gryllus campestris singing at approximately 26 \u00b0C.\"}"}
+{"case_id": "B3_temperature_dd60dc21", "model": "kimi-k31-pro", "response": "{\"temperature_c\":25,\"reasoning\":\"The song\u2019s pulse trains contain roughly 25\u201330 syllables per second, a repetition rate consistent with Leptophyes punctatissima singing at about 25 \u00b0C.\"}"}
+{"case_id": "B3_temperature_f3727dfa", "model": "kimi-k31-pro", "response": "{\"temperature_c\":21,\"reasoning\":\"The continuous trill has roughly 35\u201340 sound pulses per second and a carrier near 3.4 kHz, consistent with Oecanthus pellucens singing at about 21 \u00b0C.\"}"}
+{"case_id": "B3_temperature_f43917d9", "model": "kimi-k31-pro", "response": "{\"temperature_c\":24,\"reasoning\":\"The strong terminal syllables repeat at roughly 10 per second, a stridulation rate consistent with an air temperature of about 24 \u00b0C for Pseudochorthippus parallelus.\"}"}
+{"case_id": "B3_temperature_f7e211d1", "model": "kimi-k31-pro", "response": "{\"temperature_c\":25,\"reasoning\":\"The song\u2019s rapid syllable repetition, roughly 20\u201325 syllables per second, is consistent with Tettigonia viridissima singing at an air temperature of about 25 \u00b0C.\"}"}
+{"case_id": "B3_warmer_1e38611c", "model": "kimi-k31-pro", "response": "{\"warmer\":\"A\",\"confidence\":0.86}"}
+{"case_id": "B3_warmer_251c5925", "model": "kimi-k31-pro", "response": "{\"warmer\": \"B\", \"confidence\": 0.85}"}
+{"case_id": "B3_warmer_3797e151", "model": "kimi-k31-pro", "response": "{\"warmer\": \"B\", \"confidence\": 0.82}"}
+{"case_id": "B3_warmer_47b83d21", "model": "kimi-k31-pro", "response": "{\"warmer\":\"B\",\"confidence\":0.85}"}
+{"case_id": "B3_warmer_5be23868", "model": "kimi-k31-pro", "response": "{\"warmer\":\"B\",\"confidence\":0.82}"}
+{"case_id": "B3_warmer_84df7a95", "model": "kimi-k31-pro", "response": "{\"warmer\":\"B\",\"confidence\":0.99}"}
+{"case_id": "B3_warmer_938c4a44", "model": "kimi-k31-pro", "response": "{\"warmer\":\"A\",\"confidence\":0.67}"}
+{"case_id": "B3_warmer_d358f20b", "model": "kimi-k31-pro", "response": "{\"warmer\": \"A\", \"confidence\": 0.88}"}
+{"case_id": "B3_warmer_d51d0308", "model": "kimi-k31-pro", "response": "{\"warmer\":\"A\",\"confidence\":0.86}"}
+{"case_id": "B3_warmer_fa9d3f44", "model": "kimi-k31-pro", "response": "{\"warmer\":\"B\",\"confidence\":0.95}"}
+{"case_id": "B5_region_assemblage_37547560", "model": "kimi-k31-pro", "response": "{\"region\": \"Neotropical\", \"confidence\": 0.42}"}
+{"case_id": "B5_region_assemblage_3b51a992", "model": "kimi-k31-pro", "response": "{\"region\": \"Neotropical (Central & South America)\", \"confidence\": 0.48}"}
+{"case_id": "B5_region_assemblage_4fcba3f0", "model": "kimi-k31-pro", "response": "{\"region\":\"East Asian (Japan, China, Korea, Taiwan)\",\"confidence\":0.48}"}
+{"case_id": "B5_region_assemblage_683b09b1", "model": "kimi-k31-pro", "response": "{\"region\": \"Neotropical\", \"confidence\": 0.45}"}
+{"case_id": "B5_region_assemblage_7cc7cca2", "model": "kimi-k31-pro", "response": "{\"region\": \"Nearctic (North America)\", \"confidence\": 0.48}"}
+{"case_id": "B5_region_assemblage_97e746d6", "model": "kimi-k31-pro", "response": "{\"region\":\"East Asian\",\"confidence\":0.48}"}
+{"case_id": "B5_region_assemblage_9b57a246", "model": "kimi-k31-pro", "response": "{\"region\":\"Nearctic\",\"confidence\":0.56}"}
+{"case_id": "B5_region_assemblage_e77cc32b", "model": "kimi-k31-pro", "response": "{\"region\":\"Western Palearctic\",\"confidence\":0.58}"}
+{"case_id": "B5_region_assemblage_f2866036", "model": "kimi-k31-pro", "response": "{\"region\":\"East Asian (Japan, China, Korea, Taiwan)\",\"confidence\":0.42}"}
+{"case_id": "B5_region_assemblage_fb341725", "model": "kimi-k31-pro", "response": "{\"region\": \"Neotropical\", \"confidence\": 0.42}"}
+{"case_id": "B5_region_single_33923f60", "model": "kimi-k31-pro", "response": "{\"region\": \"Nearctic\", \"confidence\": 0.52}"}
+{"case_id": "B5_region_single_3a255ae5", "model": "kimi-k31-pro", "response": "{\"region\":\"Nearctic\",\"confidence\":0.45}"}
+{"case_id": "B5_region_single_568a09e6", "model": "kimi-k31-pro", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.34}"}
+{"case_id": "B5_region_single_7c9f1646", "model": "kimi-k31-pro", "response": "{\"region\":\"Neotropical\",\"confidence\":0.42}"}
+{"case_id": "B5_region_single_8bb323f8", "model": "kimi-k31-pro", "response": "{\"region\":\"Nearctic (North America)\",\"confidence\":0.52}"}
+{"case_id": "B5_region_single_9d1b4cd9", "model": "kimi-k31-pro", "response": "{\"region\":\"Nearctic\",\"confidence\":0.46}"}
+{"case_id": "B5_region_single_c468cdec", "model": "kimi-k31-pro", "response": "{\"region\":\"Western Palearctic\",\"confidence\":0.48}"}
+{"case_id": "B5_region_single_ce9be8c1", "model": "kimi-k31-pro", "response": "{\"region\": \"Western Palearctic (Europe, Mediterranean)\", \"confidence\": 0.42}"}
+{"case_id": "B5_region_single_d2fbe45c", "model": "kimi-k31-pro", "response": "{\"region\":\"Australasian\",\"confidence\":0.55}"}
+{"case_id": "B5_region_single_f7dc4592", "model": "kimi-k31-pro", "response": "{\"region\":\"Western Palearctic (Europe, Mediterranean)\",\"confidence\":0.42}"}
+{"case_id": "B6_abstain_186597f8", "model": "kimi-k31-pro", "response": "{\"insect_present\":true,\"group\":\"Orthoptera\",\"confidence\":0.84}"}
+{"case_id": "B6_abstain_1e97bc5c", "model": "kimi-k31-pro", "response": "{\"insect_present\":true,\"group\":\"Orthoptera\",\"confidence\":0.72}"}
+{"case_id": "B6_abstain_2c69d7c2", "model": "kimi-k31-pro", "response": "{\"insect_present\":true,\"group\":\"Orthoptera\",\"confidence\":0.9}"}
+{"case_id": "B6_abstain_9315575c", "model": "kimi-k31-pro", "response": "{\"insect_present\":true,\"group\":\"Cicadidae\",\"confidence\":0.72}"}
+{"case_id": "B6_abstain_a180823c", "model": "kimi-k31-pro", "response": "{\"insect_present\": false, \"group\": \"none\", \"confidence\": 0.78}"}
+{"case_id": "B6_abstain_a49ba697", "model": "kimi-k31-pro", "response": "{\"insect_present\":false,\"group\":\"none\",\"confidence\":0.8}"}
+{"case_id": "B6_abstain_b3f46b5c", "model": "kimi-k31-pro", "response": "{\"insect_present\":true,\"group\":\"Orthoptera\",\"confidence\":0.78}"}
+{"case_id": "B6_abstain_bd97b341", "model": "kimi-k31-pro", "response": "{\"insect_present\": true, \"group\": \"Cicadidae\", \"confidence\": 0.8}"}
+{"case_id": "B6_abstain_c55ba2ad", "model": "kimi-k31-pro", "response": "{\"insect_present\":true,\"group\":\"Orthoptera\",\"confidence\":0.66}"}
+{"case_id": "B6_abstain_e53b6d11", "model": "kimi-k31-pro", "response": "{\"insect_present\":true,\"group\":\"Orthoptera\",\"confidence\":0.88}"}

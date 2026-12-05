@@ -1,0 +1,25 @@
+# Bioacoustics benchmark: keep code, task definitions, answer keys and scores; leave out bulky or regenerable files.
+
+# audio copies and downloaded Valkyrie run outputs
+staging/
+runs/
+
+# Valkyrie task folders (rebuilt by valkyrie/make_valkyrie.py; images are embedded, so they are large)
+valkyrie/datasets/
+
+# run logs and backups
+valkyrie/logs/
+trackb_v0_old/
+
+# spectrogram images (large; rebuilt by build_trackb.py / build_pilot.py, and already inside the Valkyrie datasets)
+trackb_v0/images/
+pilot_v0/images/
+*.zip
+
+# audio
+*.wav
+*.mp3
+
+# python
+__pycache__/
+*.pyc

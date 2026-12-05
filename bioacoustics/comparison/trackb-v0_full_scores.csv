@@ -1,0 +1,37 @@
+model,task,split,n,stepped_score,order_acc,order_wrong_committed,family_acc,family_wrong_committed,genus_acc,genus_wrong_committed,species_acc,species_wrong_committed,accuracy,exact,mae,baseline_mae_always2,mae_c,within_3c,baseline_mae_species_mean,spearman_r,accuracy_excl_neotropical,per_realm,false_alarm_on_nonInsect,false_alarm_on_birds_frogs,miss_rate_clean,miss_rate_with_noise,group_accuracy_given_insect,invalid_json
+deepseek-flash,B1_hier,heldout_panama,50,0.0,0.0,0.68,0.0,0.04,0.0,0.022222222222222223,0.0,0.0,,,,,,,,,,,,,,,,0.0
+deepseek-flash,B1_hier,public_insectset459,96,0.0234375,0.0625,0.10416666666666667,0.03125,0.08333333333333333,0.0,0.020833333333333332,0.0,0.010416666666666666,,,,,,,,,,,,,,,,0.0
+glm54,B1_hier,heldout_panama,50,0.01,0.02,0.98,0.02,0.86,0.0,0.3333333333333333,0.0,0.2,,,,,,,,,,,,,,,,0.0
+glm54,B1_hier,public_insectset459,96,0.09635416666666667,0.25,0.65625,0.125,0.4375,0.010416666666666666,0.16666666666666666,0.0,0.10416666666666667,,,,,,,,,,,,,,,,0.0
+kimi-k31-pro,B1_hier,heldout_panama,50,0.29833333333333334,0.62,0.34,0.56,0.3,0.0,0.15555555555555556,0.0,0.16,,,,,,,,,,,,,,,,0.06164383561643838
+kimi-k31-pro,B1_hier,public_insectset459,96,0.234375,0.5,0.4166666666666667,0.40625,0.4479166666666667,0.020833333333333332,0.10416666666666667,0.010416666666666666,0.08333333333333333,,,,,,,,,,,,,,,,0.06164383561643838
+deepseek-flash,B1_numeric,heldout_panama,50,,,,,,,,,,0.68,,,,,,,,,,,,,,,0.0
+glm54,B1_numeric,heldout_panama,50,,,,,,,,,,0.7,,,,,,,,,,,,,,,0.0
+kimi-k31-pro,B1_numeric,heldout_panama,50,,,,,,,,,,0.7,,,,,,,,,,,,,,,0.0
+deepseek-flash,B1_openset,heldout_panama,10,,,,,,,,,,0.6,,,,,,,,,,,,,,,0.0
+glm54,B1_openset,heldout_panama,10,,,,,,,,,,0.2,,,,,,,,,,,,,,,0.0
+kimi-k31-pro,B1_openset,heldout_panama,10,,,,,,,,,,0.2,,,,,,,,,,,,,,,0.0
+deepseek-flash,B2_count_species,heldout_panama,15,,,,,,,,,,,0.5333333333333333,0.6666666666666666,0.6666666666666666,,,,,,,,,,,,0.0
+deepseek-flash,B2_count_species,public_insectset459,20,,,,,,,,,,,0.3,1.5,1.0,,,,,,,,,,,,0.0
+glm54,B2_count_species,heldout_panama,15,,,,,,,,,,,0.4,0.6666666666666666,0.6666666666666666,,,,,,,,,,,,0.0
+glm54,B2_count_species,public_insectset459,20,,,,,,,,,,,0.2,1.15,1.0,,,,,,,,,,,,0.0
+kimi-k31-pro,B2_count_species,heldout_panama,15,,,,,,,,,,,0.4,0.7333333333333333,0.6666666666666666,,,,,,,,,,,,0.02857142857142858
+kimi-k31-pro,B2_count_species,public_insectset459,20,,,,,,,,,,,0.35,0.8421052631578947,1.0,,,,,,,,,,,,0.02857142857142858
+deepseek-flash,B2_count_individuals,heldout_panama,15,,,,,,,,,,,0.3333333333333333,0.9333333333333333,0.6666666666666666,,,,,,,,,,,,0.0
+glm54,B2_count_individuals,heldout_panama,15,,,,,,,,,,,0.4,0.6,0.6666666666666666,,,,,,,,,,,,0.0
+kimi-k31-pro,B2_count_individuals,heldout_panama,15,,,,,,,,,,,0.4,0.6,0.6666666666666666,,,,,,,,,,,,0.0
+deepseek-flash,B3_temperature,public_insectset459,48,,,,,,,,,,,,,,5.283333333333334,0.4375,4.19125,0.08960786601770986,,,,,,,,0.0
+glm54,B3_temperature,public_insectset459,48,,,,,,,,,,,,,,5.1937500000000005,0.3541666666666667,4.19125,-0.011711986303143657,,,,,,,,0.0
+kimi-k31-pro,B3_temperature,public_insectset459,48,,,,,,,,,,,,,,5.023404255319149,0.3541666666666667,4.19125,0.07541091517941358,,,,,,,,0.02083333333333337
+deepseek-flash,B3_warmer,public_insectset459,24,,,,,,,,,,0.4583333333333333,,,,,,,,,,,,,,,0.0
+glm54,B3_warmer,public_insectset459,24,,,,,,,,,,0.3333333333333333,,,,,,,,,,,,,,,0.0
+kimi-k31-pro,B3_warmer,public_insectset459,24,,,,,,,,,,0.4166666666666667,,,,,,,,,,,,,,,0.0
+deepseek-flash,B5_region_single,mixed,38,,,,,,,,,,0.3684210526315789,,,,,,,,0.43333333333333335,"{""Australasian"": 0.0, ""East"": 0.0, ""Nearctic"": 0.0, ""Neotropical"": 0.12, ""Western"": 0.87}",,,,,,0.0
+glm54,B5_region_single,mixed,38,,,,,,,,,,0.10526315789473684,,,,,,,,0.13333333333333333,"{""Australasian"": 0.0, ""East"": 0.0, ""Nearctic"": 0.0, ""Neotropical"": 0.0, ""Western"": 0.27}",,,,,,0.0
+kimi-k31-pro,B5_region_single,mixed,38,,,,,,,,,,0.3157894736842105,,,,,,,,0.3333333333333333,"{""Australasian"": 0.0, ""East"": 0.0, ""Nearctic"": 0.44, ""Neotropical"": 0.25, ""Western"": 0.4}",,,,,,0.02631578947368418
+deepseek-flash,B5_region_assemblage,mixed,15,,,,,,,,,,0.26666666666666666,,,,,,,,0.25,"{""Australasian"": 0.0, ""East"": 0.0, ""Nearctic"": 0.0, ""Neotropical"": 0.33, ""Western"": 1.0}",,,,,,0.0
+glm54,B5_region_assemblage,mixed,15,,,,,,,,,,0.2,,,,,,,,0.16666666666666666,"{""Australasian"": 0.0, ""East"": 0.67, ""Nearctic"": 0.0, ""Neotropical"": 0.33, ""Western"": 0.0}",,,,,,0.0
+kimi-k31-pro,B5_region_assemblage,mixed,15,,,,,,,,,,0.13333333333333333,,,,,,,,0.08333333333333333,"{""Australasian"": 0.0, ""East"": 0.0, ""Nearctic"": 0.0, ""Neotropical"": 0.33, ""Western"": 0.33}",,,,,,0.0
+deepseek-flash,B6_abstain,all,58,,,,,,,,,,0.6206896551724138,,,,,,,,,,0.2,0.25,0.6666666666666667,0.4,0.42857142857142855,0.0
+glm54,B6_abstain,all,58,,,,,,,,,,0.6896551724137931,,,,,,,,,,0.1,0.25,0.5555555555555556,0.5,0.39285714285714285,0.0
+kimi-k31-pro,B6_abstain,all,58,,,,,,,,,,0.6206896551724138,,,,,,,,,,0.6666666666666666,0.5,0.0,0.19999999999999996,0.7857142857142857,0.0

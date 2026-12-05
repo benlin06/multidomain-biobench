@@ -1,0 +1,200 @@
+{"case_id": "c_016dd4c7_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.6}"}
+{"case_id": "c_016dd4c7_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Steirodon stalii\", \"confidence\": 0.85}"}
+{"case_id": "c_016dd4c7_C", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.95}"}
+{"case_id": "c_016dd4c7_D", "model": "glm54", "response": "{\"peak_khz\": 17, \"duration_s\": 0.25, \"start_s\": 0.95}"}
+{"case_id": "c_028cd36a_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.6}"}
+{"case_id": "c_028cd36a_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Anaulacomera wallace\", \"confidence\": 0.6}"}
+{"case_id": "c_028cd36a_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.72}"}
+{"case_id": "c_028cd36a_D", "model": "glm54", "response": "{\"peak_khz\": 23.0, \"duration_s\": 0.08, \"start_s\": 0.51}"}
+{"case_id": "c_0477bb83_A", "model": "glm54", "response": "{\"species\": \"Agraecia festae\", \"confidence\": 0.6}"}
+{"case_id": "c_0477bb83_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Steirodon stalii\", \"confidence\": 0.9}"}
+{"case_id": "c_0477bb83_C", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"runner_up\": \"Phylloptera quinquemaculata\", \"confidence\": 0.85}"}
+{"case_id": "c_0477bb83_D", "model": "glm54", "response": "{\"peak_khz\": 19.0, \"duration_s\": 0.24, \"start_s\": 0.62}"}
+{"case_id": "c_0a7d2e50_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.7}"}
+{"case_id": "c_0a7d2e50_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Anaulacomera spatulata\", \"confidence\": 0.95}"}
+{"case_id": "c_0a7d2e50_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.8}"}
+{"case_id": "c_0a7d2e50_D", "model": "glm54", "response": "{\"peak_khz\": 26, \"duration_s\": 0.08, \"start_s\": 0.88}"}
+{"case_id": "c_0f16881b_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.5}"}
+{"case_id": "c_0f16881b_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Steirodon stalii\", \"confidence\": 0.85}"}
+{"case_id": "c_0f16881b_C", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"runner_up\": \"Phylloptera quinquemaculata\", \"confidence\": 0.78}"}
+{"case_id": "c_0f16881b_D", "model": "glm54", "response": "{\"peak_khz\": 21.0, \"duration_s\": 0.22, \"start_s\": 0.43}"}
+{"case_id": "c_1026e170_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.55}"}
+{"case_id": "c_1026e170_B", "model": "glm54", "response": "{\"letter\": \"B\", \"species\": \"Hyperphrona irregularis\", \"confidence\": 0.85}"}
+{"case_id": "c_1026e170_C", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"runner_up\": \"Anaulacomera goat\", \"confidence\": 0.88}"}
+{"case_id": "c_1026e170_D", "model": "glm54", "response": "{\"peak_khz\": 17, \"duration_s\": 0.05, \"start_s\": 0.68}"}
+{"case_id": "c_10d9410c_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.6}"}
+{"case_id": "c_10d9410c_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Copiphora brevirostris\", \"confidence\": 0.85}"}
+{"case_id": "c_10d9410c_C", "model": "glm54", "response": "{\"species\": \"Copiphora brevirostris\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.75}"}
+{"case_id": "c_10d9410c_D", "model": "glm54", "response": "{\"peak_khz\": 15, \"duration_s\": 0.10, \"start_s\": 0.90}"}
+{"case_id": "c_15abb581_A", "model": "glm54", "response": "{\"species\": \"Anaulacomera goat\", \"confidence\": 0.6}"}
+{"case_id": "c_15abb581_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Phylloptera quinquemaculata\", \"confidence\": 0.85}"}
+{"case_id": "c_15abb581_C", "model": "glm54", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"runner_up\": \"Waxy\", \"confidence\": 0.7}"}
+{"case_id": "c_15abb581_D", "model": "glm54", "response": "{\"peak_khz\": 12, \"duration_s\": 0.08, \"start_s\": 0.20}"}
+{"case_id": "c_1b26486b_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.4}"}
+{"case_id": "c_1b26486b_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Balboana tibialis\", \"confidence\": 0.85}"}
+{"case_id": "c_1b26486b_C", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"runner_up\": \"Hyperphrona irregularis\", \"confidence\": 0.75}"}
+{"case_id": "c_1b26486b_D", "model": "glm54", "response": "{\"peak_khz\": 17.5, \"duration_s\": 0.15, \"start_s\": 0.70}"}
+{"case_id": "c_20f625dd_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.45}"}
+{"case_id": "c_20f625dd_B", "model": "glm54", "response": "{\"letter\": \"B\", \"species\": \"Copiphora brevirostris\", \"confidence\": 0.85}"}
+{"case_id": "c_20f625dd_C", "model": "glm54", "response": "{\"species\": \"Copiphora brevirostris\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.75}"}
+{"case_id": "c_20f625dd_D", "model": "glm54", "response": "{\"peak_khz\": 34, \"duration_s\": 0.08, \"start_s\": 0.93}"}
+{"case_id": "c_21f2a705_A", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"confidence\": 0.6}"}
+{"case_id": "c_21f2a705_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Waxy\", \"confidence\": 0.75}"}
+{"case_id": "c_21f2a705_C", "model": "glm54", "response": "{\"species\": \"Waxy\", \"runner_up\": \"Phylloptera quinquemaculata\", \"confidence\": 0.78}"}
+{"case_id": "c_21f2a705_D", "model": "glm54", "response": "{\"peak_khz\": 13.5, \"duration_s\": 0.12, \"start_s\": 1.00}"}
+{"case_id": "c_25e2b950_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.35}"}
+{"case_id": "c_25e2b950_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Hyperphrona irregularis\", \"confidence\": 0.6}"}
+{"case_id": "c_25e2b950_C", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"runner_up\": \"Anaulacomera goat\", \"confidence\": 0.6}"}
+{"case_id": "c_25e2b950_D", "model": "glm54", "response": "{\"peak_khz\": 18, \"duration_s\": 0.03, \"start_s\": 0.45}"}
+{"case_id": "c_26520d18_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.6}"}
+{"case_id": "c_26520d18_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Anaulacomera spatulata\", \"confidence\": 0.9}"}
+{"case_id": "c_26520d18_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"runner_up\": \"Waxy\", \"confidence\": 0.78}"}
+{"case_id": "c_26520d18_D", "model": "glm54", "response": "{\"peak_khz\": 25, \"duration_s\": 0.08, \"start_s\": 0.96}"}
+{"case_id": "c_27ea7ee5_A", "model": "glm54", "response": "{\"species\": \"Copiphora brevirostris\", \"confidence\": 0.6}"}
+{"case_id": "c_27ea7ee5_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Anaulacomera wallace\", \"confidence\": 0.85}"}
+{"case_id": "c_27ea7ee5_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera wallace\", \"runner_up\": \"Anaulacomera spatulata\", \"confidence\": 0.72}"}
+{"case_id": "c_27ea7ee5_D", "model": "glm54", "response": "{\"peak_khz\": 30, \"duration_s\": 0.08, \"start_s\": 0.44}"}
+{"case_id": "c_286b1c09_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.5}"}
+{"case_id": "c_286b1c09_B", "model": "glm54", "response": "{\"letter\": \"B\", \"species\": \"Balboana tibialis\", \"confidence\": 0.75}"}
+{"case_id": "c_286b1c09_C", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"runner_up\": \"Steirodon stalii\", \"confidence\": 0.75}"}
+{"case_id": "c_286b1c09_D", "model": "glm54", "response": "{\"peak_khz\": 13, \"duration_s\": 0.23, \"start_s\": 0.82}"}
+{"case_id": "c_2be354c5_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.7}"}
+{"case_id": "c_2be354c5_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Anaulacomera spatulata\", \"confidence\": 0.72}"}
+{"case_id": "c_2be354c5_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"runner_up\": \"Waxy\", \"confidence\": 0.6}"}
+{"case_id": "c_2be354c5_D", "model": "glm54", "response": "{\"peak_khz\": 20, \"duration_s\": 0.09, \"start_s\": 1.05}"}
+{"case_id": "c_3c75eb56_A", "model": "glm54", "response": "{\"species\": \"Anaulacomera goat\", \"confidence\": 0.5}"}
+{"case_id": "c_3c75eb56_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Agraecia festae\", \"confidence\": 0.95}"}
+{"case_id": "c_3c75eb56_C", "model": "glm54", "response": "{\"species\": \"Agraecia festae\", \"runner_up\": \"Phylloptera quinquemaculata\", \"confidence\": 0.85}"}
+{"case_id": "c_3c75eb56_D", "model": "glm54", "response": "{\"peak_khz\": 40, \"duration_s\": 1.08, \"start_s\": 0.42}"}
+{"case_id": "c_48a02607_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.5}"}
+{"case_id": "c_48a02607_B", "model": "glm54", "response": "{\"letter\": \"B\", \"species\": \"Phylloptera quinquemaculata\", \"confidence\": 0.9}"}
+{"case_id": "c_48a02607_C", "model": "glm54", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"runner_up\": \"Anaulacomera wallacei\", \"confidence\": 0.82}"}
+{"case_id": "c_48a02607_D", "model": "glm54", "response": "{\"peak_khz\": 13, \"duration_s\": 0.06, \"start_s\": 0.53}"}
+{"case_id": "c_49f26667_A", "model": "glm54", "response": "{\"species\": \"Copiphora brevirostris\", \"confidence\": 0.4}"}
+{"case_id": "c_49f26667_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Hyperphrona irregularis\", \"confidence\": 0.95}"}
+{"case_id": "c_49f26667_C", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"runner_up\": \"Copiphora brevirostris\", \"confidence\": 0.78}"}
+{"case_id": "c_49f26667_D", "model": "glm54", "response": "{\"peak_khz\": 17, \"duration_s\": 0.07, \"start_s\": 0.89}"}
+{"case_id": "c_4e129f79_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.6}"}
+{"case_id": "c_4e129f79_B", "model": "glm54", "response": "{\"letter\": \"B\", \"species\": \"Anaulacomera spatulata\", \"confidence\": 0.85}"}
+{"case_id": "c_4e129f79_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.75}"}
+{"case_id": "c_4e129f79_D", "model": "glm54", "response": "{\"peak_khz\": 28, \"duration_s\": 0.08, \"start_s\": 0.30}"}
+{"case_id": "c_55ef7d8f_A", "model": "glm54", "response": "{\"species\": \"Balboana tibalis\", \"confidence\": 0.55}"}
+{"case_id": "c_55ef7d8f_B", "model": "glm54", "response": "{\"letter\": \"B\", \"species\": \"Copiphora brevirostris\", \"confidence\": 0.72}"}
+{"case_id": "c_55ef7d8f_C", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"runner_up\": \"Copiphora brevirostris\", \"confidence\": 0.55}"}
+{"case_id": "c_55ef7d8f_D", "model": "glm54", "response": "{\"peak_khz\": 33, \"duration_s\": 0.08, \"start_s\": 0.56}"}
+{"case_id": "c_5732132a_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.65}"}
+{"case_id": "c_5732132a_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Phylloptera quinquemaculata\", \"confidence\": 0.7}"}
+{"case_id": "c_5732132a_C", "model": "glm54", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"runner_up\": \"Waxy\", \"confidence\": 0.7}"}
+{"case_id": "c_5732132a_D", "model": "glm54", "response": "{\"peak_khz\": 15.0, \"duration_s\": 0.13, \"start_s\": 0.15}"}
+{"case_id": "c_689a4538_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.4}"}
+{"case_id": "c_689a4538_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Steirodon stalii\", \"confidence\": 0.85}"}
+{"case_id": "c_689a4538_C", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"runner_up\": \"Phylloptera quinquemaculata\", \"confidence\": 0.7}"}
+{"case_id": "c_689a4538_D", "model": "glm54", "response": "{\"peak_khz\": 20, \"duration_s\": 0.23, \"start_s\": 0.32}"}
+{"case_id": "c_6e3f28ed_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.6}"}
+{"case_id": "c_6e3f28ed_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Phylloptera quinquemaculata\", \"confidence\": 0.9}"}
+{"case_id": "c_6e3f28ed_C", "model": "glm54", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"runner_up\": \"Waxy\", \"confidence\": 0.85}"}
+{"case_id": "c_6e3f28ed_D", "model": "glm54", "response": "{\"peak_khz\": 13, \"duration_s\": 0.11, \"start_s\": 0.74}"}
+{"case_id": "c_6f1e8e1c_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.3}"}
+{"case_id": "c_6f1e8e1c_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Anaulacomera wallace\", \"confidence\": 0.8}"}
+{"case_id": "c_6f1e8e1c_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.72}"}
+{"case_id": "c_6f1e8e1c_D", "model": "glm54", "response": "{\"peak_khz\": 26, \"duration_s\": 0.05, \"start_s\": 0.70}"}
+{"case_id": "c_6fb90d5a_A", "model": "glm54", "response": "{\"species\": \"Anaulacomera wallace\", \"confidence\": 0.6}"}
+{"case_id": "c_6fb90d5a_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Anaulacomera wallace\", \"confidence\": 0.6}"}
+{"case_id": "c_6fb90d5a_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera wallace\", \"runner_up\": \"Anaulacomera spatulata\", \"confidence\": 0.78}"}
+{"case_id": "c_6fb90d5a_D", "model": "glm54", "response": "{\"peak_khz\": 25, \"duration_s\": 0.05, \"start_s\": 0.75}"}
+{"case_id": "c_755d5231_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.7}"}
+{"case_id": "c_755d5231_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Waxy\", \"confidence\": 0.72}"}
+{"case_id": "c_755d5231_C", "model": "glm54", "response": "{\"species\": \"Phylloptera quinquemaculata\", \"runner_up\": \"Waxy\", \"confidence\": 0.72}"}
+{"case_id": "c_755d5231_D", "model": "glm54", "response": "{\"peak_khz\": 15, \"duration_s\": 0.10, \"start_s\": 0.95}"}
+{"case_id": "c_86cc2887_A", "model": "glm54", "response": "{\"species\": \"Copiphora brevirostris\", \"confidence\": 0.7}"}
+{"case_id": "c_86cc2887_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Balboana tibialis\", \"confidence\": 0.9}"}
+{"case_id": "c_86cc2887_C", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"runner_up\": \"Steirodon stalii\", \"confidence\": 0.78}"}
+{"case_id": "c_86cc2887_D", "model": "glm54", "response": "{\"peak_khz\": 13.5, \"duration_s\": 0.12, \"start_s\": 1.00}"}
+{"case_id": "c_9317c310_A", "model": "glm54", "response": "{\"species\": \"Copiphora brevirostris\", \"confidence\": 0.55}"}
+{"case_id": "c_9317c310_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Balboana tibialis\", \"confidence\": 0.85}"}
+{"case_id": "c_9317c310_C", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"runner_up\": \"Agraecia festae\", \"confidence\": 0.75}"}
+{"case_id": "c_9317c310_D", "model": "glm54", "response": "{\"peak_khz\": 15, \"duration_s\": 0.16, \"start_s\": 0.45}"}
+{"case_id": "c_957f98d7_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.55}"}
+{"case_id": "c_957f98d7_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Anaulacomera spatulata\", \"confidence\": 0.85}"}
+{"case_id": "c_957f98d7_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera wallace\", \"runner_up\": \"Anaulacomera spatulata\", \"confidence\": 0.8}"}
+{"case_id": "c_957f98d7_D", "model": "glm54", "response": "{\"peak_khz\": 23, \"duration_s\": 0.08, \"start_s\": 1.13}"}
+{"case_id": "c_983d9d2a_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.55}"}
+{"case_id": "c_983d9d2a_B", "model": "glm54", "response": "{\"letter\": \"B\", \"species\": \"Waxy\", \"confidence\": 0.65}"}
+{"case_id": "c_983d9d2a_C", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"runner_up\": \"Anaulacomera goat\", \"confidence\": 0.7}"}
+{"case_id": "c_983d9d2a_D", "model": "glm54", "response": "{\"peak_khz\": 12.5, \"duration_s\": 0.035, \"start_s\": 0.63}"}
+{"case_id": "c_9b71b6b8_A", "model": "glm54", "response": "{\"species\": \"Anaulacomera wallace\", \"confidence\": 0.55}"}
+{"case_id": "c_9b71b6b8_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Agraecia festae\", \"confidence\": 0.95}"}
+{"case_id": "c_9b71b6b8_C", "model": "glm54", "response": "{\"species\": \"Agraecia festae\", \"runner_up\": \"Copiphora brevirostris\", \"confidence\": 0.9}"}
+{"case_id": "c_9b71b6b8_D", "model": "glm54", "response": "{\"peak_khz\": 40, \"duration_s\": 0.85, \"start_s\": 0.52}"}
+{"case_id": "c_9bb086b7_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.6}"}
+{"case_id": "c_9bb086b7_B", "model": "glm54", "response": "{\"letter\": \"B\", \"species\": \"Hyperphrona irregularis\", \"confidence\": 0.9}"}
+{"case_id": "c_9bb086b7_C", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"runner_up\": \"Anaulacomera goat\", \"confidence\": 0.88}"}
+{"case_id": "c_9bb086b7_D", "model": "glm54", "response": "{\"peak_khz\": 16, \"duration_s\": 0.1, \"start_s\": 0.45}"}
+{"case_id": "c_a5c3726c_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.45}"}
+{"case_id": "c_a5c3726c_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Anaulacomera spatulata\", \"confidence\": 0.9}"}
+{"case_id": "c_a5c3726c_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.8}"}
+{"case_id": "c_a5c3726c_D", "model": "glm54", "response": "{\"peak_khz\": 25.0, \"duration_s\": 0.13, \"start_s\": 0.36}"}
+{"case_id": "c_ab1cf788_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.55}"}
+{"case_id": "c_ab1cf788_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Anaulacomera wallace\", \"confidence\": 0.75}"}
+{"case_id": "c_ab1cf788_C", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"runner_up\": \"Phylloptera quinquemaculata\", \"confidence\": 0.6}"}
+{"case_id": "c_ab1cf788_D", "model": "glm54", "response": "{\"peak_khz\": 27, \"duration_s\": 0.06, \"start_s\": 0.44}"}
+{"case_id": "c_ae1b3aae_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.85}"}
+{"case_id": "c_ae1b3aae_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Agraecia festae\", \"confidence\": 0.9}"}
+{"case_id": "c_ae1b3aae_C", "model": "glm54", "response": "{\"species\": \"Agraecia festae\", \"runner_up\": \"Phylloptera quinquemaculata\", \"confidence\": 0.85}"}
+{"case_id": "c_ae1b3aae_D", "model": "glm54", "response": "{\"peak_khz\": 40.0, \"duration_s\": 0.62, \"start_s\": 0.05}"}
+{"case_id": "c_b147c613_A", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"confidence\": 0.5}"}
+{"case_id": "c_b147c613_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Waxy\", \"confidence\": 0.85}"}
+{"case_id": "c_b147c613_C", "model": "glm54", "response": "{\"species\": \"Copiphora brevirostris\", \"runner_up\": \"Anaulacomera spatulata\", \"confidence\": 0.7}"}
+{"case_id": "c_b147c613_D", "model": "glm54", "response": "{\"peak_khz\": 12, \"duration_s\": 0.08, \"start_s\": 0.70}"}
+{"case_id": "c_c1441bf6_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.35}"}
+{"case_id": "c_c1441bf6_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Copiphora brevirostris\", \"confidence\": 0.55}"}
+{"case_id": "c_c1441bf6_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera goat\", \"runner_up\": \"Hyperphrona irregularis\", \"confidence\": 0.55}"}
+{"case_id": "c_c1441bf6_D", "model": "glm54", "response": "{\"peak_khz\": 13, \"duration_s\": 0.03, \"start_s\": 0.30}"}
+{"case_id": "c_c3a259de_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.45}"}
+{"case_id": "c_c3a259de_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Agraecia festae\", \"confidence\": 0.75}"}
+{"case_id": "c_c3a259de_C", "model": "glm54", "response": "{\"species\": \"Agraecia festae\", \"runner_up\": \"Anaulacomera wallacei\", \"confidence\": 0.7}"}
+{"case_id": "c_c3a259de_D", "model": "glm54", "response": "{\"peak_khz\": 39, \"duration_s\": 0.05, \"start_s\": 0.15}"}
+{"case_id": "c_d092cd32_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.6}"}
+{"case_id": "c_d092cd32_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Anaulacomera wallacei\", \"confidence\": 0.75}"}
+{"case_id": "c_d092cd32_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera wallace\", \"runner_up\": \"Anaulacomera spatulata\", \"confidence\": 0.62}"}
+{"case_id": "c_d092cd32_D", "model": "glm54", "response": "{\"peak_khz\": 30, \"duration_s\": 0.08, \"start_s\": 1.00}"}
+{"case_id": "c_d4f517b2_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.35}"}
+{"case_id": "c_d4f517b2_B", "model": "glm54", "response": "{\"letter\": \"B\", \"species\": \"Anaulacomera goat\", \"confidence\": 0.85}"}
+{"case_id": "c_d4f517b2_C", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"runner_up\": \"Anaulacomera goat\", \"confidence\": 0.55}"}
+{"case_id": "c_d4f517b2_D", "model": "glm54", "response": "{\"peak_khz\": 14.5, \"duration_s\": 0.03, \"start_s\": 0.41}"}
+{"case_id": "c_d5ccf92e_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.6}"}
+{"case_id": "c_d5ccf92e_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Steirodon stalii\", \"confidence\": 0.9}"}
+{"case_id": "c_d5ccf92e_C", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"runner_up\": \"Phylloptera quinquemaculata\", \"confidence\": 0.72}"}
+{"case_id": "c_d5ccf92e_D", "model": "glm54", "response": "{\"peak_khz\": 20.0, \"duration_s\": 0.21, \"start_s\": 0.55}"}
+{"case_id": "c_d9e1177e_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.4}"}
+{"case_id": "c_d9e1177e_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Balboana tibialis\", \"confidence\": 0.95}"}
+{"case_id": "c_d9e1177e_C", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"runner_up\": \"Copiphora brevirostris\", \"confidence\": 0.85}"}
+{"case_id": "c_d9e1177e_D", "model": "glm54", "response": "{\"peak_khz\": 14, \"duration_s\": 0.18, \"start_s\": 0.70}"}
+{"case_id": "c_e2e33446_A", "model": "glm54", "response": "{\"species\": \"Steirodon stalii\", \"confidence\": 0.6}"}
+{"case_id": "c_e2e33446_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Copiphora brevirostris\", \"confidence\": 0.9}"}
+{"case_id": "c_e2e33446_C", "model": "glm54", "response": "{\"species\": \"Copiphora brevirostris\", \"runner_up\": \"Waxy\", \"confidence\": 0.6}"}
+{"case_id": "c_e2e33446_D", "model": "glm54", "response": "{\"peak_khz\": 16, \"duration_s\": 0.06, \"start_s\": 0.95}"}
+{"case_id": "c_e732f9c1_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.4}"}
+{"case_id": "c_e732f9c1_B", "model": "glm54", "response": "{\"letter\": \"C\", \"species\": \"Anaulacomera goat\", \"confidence\": 0.85}"}
+{"case_id": "c_e732f9c1_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera goat\", \"runner_up\": \"Copiphora brevirostris\", \"confidence\": 0.75}"}
+{"case_id": "c_e732f9c1_D", "model": "glm54", "response": "{\"peak_khz\": 30, \"duration_s\": 0.1, \"start_s\": 0.31}"}
+{"case_id": "c_f463fe30_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.4}"}
+{"case_id": "c_f463fe30_B", "model": "glm54", "response": "{\"letter\": \"B\", \"species\": \"Anaulacomera wallace\", \"confidence\": 0.85}"}
+{"case_id": "c_f463fe30_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.65}"}
+{"case_id": "c_f463fe30_D", "model": "glm54", "response": "{\"peak_khz\": 21.0, \"duration_s\": 0.06, \"start_s\": 1.13}"}
+{"case_id": "c_f545eee5_A", "model": "glm54", "response": "{\"species\": \"Waxy\", \"confidence\": 0.5}"}
+{"case_id": "c_f545eee5_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Hyperphrona irregularis\", \"confidence\": 0.9}"}
+{"case_id": "c_f545eee5_C", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"runner_up\": \"Copiphora brevirostris\", \"confidence\": 0.85}"}
+{"case_id": "c_f545eee5_D", "model": "glm54", "response": "{\"peak_khz\": 17.0, \"duration_s\": 0.03, \"start_s\": 0.77}"}
+{"case_id": "c_fbb65af2_A", "model": "glm54", "response": "{\"species\": \"Hyperphrona irregularis\", \"confidence\": 0.75}"}
+{"case_id": "c_fbb65af2_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Agraecia festae\", \"confidence\": 0.85}"}
+{"case_id": "c_fbb65af2_C", "model": "glm54", "response": "{\"species\": \"Agraecia festae\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.93}"}
+{"case_id": "c_fbb65af2_D", "model": "glm54", "response": "{\"peak_khz\": 43, \"duration_s\": 0.65, \"start_s\": 0.10}"}
+{"case_id": "c_fcdcf68a_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.6}"}
+{"case_id": "c_fcdcf68a_B", "model": "glm54", "response": "{\"letter\": \"D\", \"species\": \"Anaulacomera spatulata\", \"confidence\": 0.9}"}
+{"case_id": "c_fcdcf68a_C", "model": "glm54", "response": "{\"species\": \"Anaulacomera spatulata\", \"runner_up\": \"Anaulacomera wallace\", \"confidence\": 0.85}"}
+{"case_id": "c_fcdcf68a_D", "model": "glm54", "response": "{\"peak_khz\": 27.5, \"duration_s\": 0.08, \"start_s\": 0.56}"}
+{"case_id": "c_fdb6d794_A", "model": "glm54", "response": "{\"species\": \"Balboana tibialis\", \"confidence\": 0.85}"}
+{"case_id": "c_fdb6d794_B", "model": "glm54", "response": "{\"letter\": \"A\", \"species\": \"Copiphora brevirostris\", \"confidence\": 0.75}"}
+{"case_id": "c_fdb6d794_C", "model": "glm54", "response": "{\"species\": \"Copiphora brevirostris\", \"runner_up\": \"Balboana tibialis\", \"confidence\": 0.82}"}
+{"case_id": "c_fdb6d794_D", "model": "glm54", "response": "{\"peak_khz\": 33.5, \"duration_s\": 0.08, \"start_s\": 0.87}"}

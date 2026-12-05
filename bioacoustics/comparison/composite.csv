@@ -1,0 +1,49 @@
+model,category,item,raw,baseline,skill
+deepseek-flash,Identification,"Stepped ID, Panama (held-out)",0.0,0.0,0.0
+deepseek-flash,Identification,"Stepped ID, InsectSet459 (public)",0.0234375,0.0,0.0234375
+deepseek-flash,Identification,Species from names only (pilot A),0.1,0.1,0.0
+deepseek-flash,Reference matching & measuring,Species from call measurements vs a table (B1 numeric),0.68,0.1,0.6444444444444445
+deepseek-flash,Identification,Says 'none' when species is absent (open-set),0.6,0.1,0.5555555555555556
+deepseek-flash,Reference matching & measuring,Pick from 4 references (pilot B),0.48,0.25,0.30666666666666664
+deepseek-flash,Reference matching & measuring,Match a 10-species gallery (pilot C),0.36,0.1,0.2888888888888889
+deepseek-flash,Reference matching & measuring,Peak frequency within 2 kHz (pilot D),0.5,0.0,0.5
+deepseek-flash,Ecological inference,"Air temperature (B3, MAE)",5.283333333333334,4.19125,0.0
+deepseek-flash,Ecological inference,Which recording is warmer (B3),0.4583333333333333,0.5,0.0
+deepseek-flash,Ecological inference,"Species count (B2, MAE)",1.1428571428571428,0.8571428571428571,0.0
+deepseek-flash,Ecological inference,"Individual count (B2, MAE)",0.9333333333333332,0.6666666666666666,0.0
+deepseek-flash,Ecological inference,"Region, one call (B5, mean over realms)",0.198,0.2,0.0
+deepseek-flash,Ecological inference,"Region, assemblage (B5, mean over realms)",0.266,0.2,0.0825
+deepseek-flash,Abstention & reliability,"Insect present? (B6, balanced accuracy)",0.6142857142857143,0.5,0.22857142857142865
+deepseek-flash,Abstention & reliability,Valid answers (1 - failed/invalid share),1.0,0.0,1.0
+glm54,Identification,"Stepped ID, Panama (held-out)",0.01,0.0,0.01
+glm54,Identification,"Stepped ID, InsectSet459 (public)",0.09635416666666659,0.0,0.09635416666666659
+glm54,Identification,Species from names only (pilot A),0.08,0.1,0.0
+glm54,Reference matching & measuring,Species from call measurements vs a table (B1 numeric),0.7,0.1,0.6666666666666666
+glm54,Identification,Says 'none' when species is absent (open-set),0.2,0.1,0.11111111111111112
+glm54,Reference matching & measuring,Pick from 4 references (pilot B),0.82,0.25,0.7599999999999999
+glm54,Reference matching & measuring,Match a 10-species gallery (pilot C),0.76,0.1,0.7333333333333334
+glm54,Reference matching & measuring,Peak frequency within 2 kHz (pilot D),0.78,0.0,0.78
+glm54,Ecological inference,"Air temperature (B3, MAE)",5.1937500000000005,4.19125,0.0
+glm54,Ecological inference,Which recording is warmer (B3),0.3333333333333333,0.5,0.0
+glm54,Ecological inference,"Species count (B2, MAE)",0.9428571428571428,0.8571428571428571,0.0
+glm54,Ecological inference,"Individual count (B2, MAE)",0.6,0.6666666666666666,0.09999999999999998
+glm54,Ecological inference,"Region, one call (B5, mean over realms)",0.054000000000000006,0.2,0.0
+glm54,Ecological inference,"Region, assemblage (B5, mean over realms)",0.2,0.2,0.0
+glm54,Abstention & reliability,"Insect present? (B6, balanced accuracy)",0.6821428571428572,0.5,0.3642857142857143
+glm54,Abstention & reliability,Valid answers (1 - failed/invalid share),1.0,0.0,1.0
+kimi-k31-pro,Identification,"Stepped ID, Panama (held-out)",0.2983333333333333,0.0,0.2983333333333333
+kimi-k31-pro,Identification,"Stepped ID, InsectSet459 (public)",0.234375,0.0,0.234375
+kimi-k31-pro,Identification,Species from names only (pilot A),0.16,0.1,0.06666666666666667
+kimi-k31-pro,Reference matching & measuring,Species from call measurements vs a table (B1 numeric),0.7,0.1,0.6666666666666666
+kimi-k31-pro,Identification,Says 'none' when species is absent (open-set),0.2,0.1,0.11111111111111112
+kimi-k31-pro,Reference matching & measuring,Pick from 4 references (pilot B),0.84,0.25,0.7866666666666666
+kimi-k31-pro,Reference matching & measuring,Match a 10-species gallery (pilot C),0.86,0.1,0.8444444444444444
+kimi-k31-pro,Reference matching & measuring,Peak frequency within 2 kHz (pilot D),0.84,0.0,0.84
+kimi-k31-pro,Ecological inference,"Air temperature (B3, MAE)",5.023404255319149,4.19125,0.0
+kimi-k31-pro,Ecological inference,Which recording is warmer (B3),0.4166666666666667,0.5,0.0
+kimi-k31-pro,Ecological inference,"Species count (B2, MAE)",0.7954887218045112,0.8571428571428571,0.06987468671679199
+kimi-k31-pro,Ecological inference,"Individual count (B2, MAE)",0.6,0.6666666666666666,0.09999999999999998
+kimi-k31-pro,Ecological inference,"Region, one call (B5, mean over realms)",0.21799999999999997,0.2,0.02249999999999995
+kimi-k31-pro,Ecological inference,"Region, assemblage (B5, mean over realms)",0.132,0.2,0.0
+kimi-k31-pro,Abstention & reliability,"Insect present? (B6, balanced accuracy)",0.630952380952381,0.5,0.2619047619047621
+kimi-k31-pro,Abstention & reliability,Valid answers (1 - failed/invalid share),0.9796557120500783,0.0,0.9796557120500783
