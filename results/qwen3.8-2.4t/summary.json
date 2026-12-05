@@ -389,5 +389,14 @@
     1
    ]
   }
+ },
+ "combined": {
+  "equal_weight_0_100": 56.4,
+  "n_tasks": 3,
+  "tasks_0_100": {
+   "cancer_dependency": 81.0,
+   "epigenetics": 75.3,
+   "microbiome": 12.8
+  }
  }
 }

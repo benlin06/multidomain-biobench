@@ -12,6 +12,9 @@ and measure). An answer that cannot be parsed counts as wrong.
 - Two stored files per model are copied into both outputs and marked `stored`, because this
   script cannot rebuild them: microbiome_stored_summary.json (a run whose raw answers were not
   kept) and bioacoustics_stored_composite.json (the bioacoustics composite score).
+- Combined score: the mean of a model's task scores on 0-100, each task weighted equally (1/4;
+  1/3 for a model run on only three tasks). A task's score is its accuracy x 100; for
+  bioacoustics, its composite.
 """
 import csv, importlib.util, io, json, sys
 from collections import defaultdict
@@ -99,6 +102,17 @@ def grade_bioacoustics(path, case_ids):
     return out
 
 
+def combined_parts(rows, model):
+    """Each task's score on 0-100: accuracy x 100, or the bioacoustics composite."""
+    parts = {}
+    for m, task, subset, measure, value, *_ in rows:
+        if m == model and (subset, measure) == ("all", "accuracy"):
+            parts[task] = round(value * 100, 1)
+        elif m == model and measure == "composite_0_100":
+            parts[task] = value
+    return parts
+
+
 def main():
     keys = load_keys()
     have_pandas = importlib.util.find_spec("pandas") is not None
@@ -134,6 +148,12 @@ def main():
             c = json.loads(stored.read_text(encoding="utf-8"))
             summary.setdefault("bioacoustics", {})["composite"] = {"stored": True, **c}
             rows.append([model, "bioacoustics", "composite", "composite_0_100", c["composite_0_100"], "", "", "", "stored"])
+        parts = combined_parts(rows, model)
+        if parts:
+            summary["combined"] = {"equal_weight_0_100": round(sum(parts.values()) / len(parts), 1),
+                                   "n_tasks": len(parts), "tasks_0_100": parts}
+            rows.append([model, "combined", f"{len(parts)} of 4 tasks", "equal_weight_0_100",
+                         summary["combined"]["equal_weight_0_100"], len(parts), "", "", "derived"])
         (path.parent / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
     with open(ROOT / "results" / "comparison.csv", "w", newline="") as f:
         w = csv.writer(f)
