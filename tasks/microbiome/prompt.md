@@ -1,0 +1,1 @@
+Given this stool microbiome profile represented as MetaPhlAn species and relative abundances, classify the sample as exactly one of: healthy control, Crohn’s disease, ulcerative colitis, colorectal cancer, or type 2 diabetes. Return only one class name and no explanation.

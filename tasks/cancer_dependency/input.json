@@ -1,0 +1,7182 @@
+[
+ {
+  "id": "ctrl-kras-aspc1",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: KRAS",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "KRAS expression",
+    "KRAS copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "KELLY",
+     "none",
+     "3.6 (p28)",
+     "1.03"
+    ],
+    [
+     "AsPC-1",
+     "KRAS",
+     "4.3 (p68)",
+     "0.90"
+    ],
+    [
+     "OVCAR-8",
+     "none",
+     "4.1 (p57)",
+     "0.96"
+    ],
+    [
+     "MV4-11",
+     "none",
+     "3.0 (p8)",
+     "0.99"
+    ],
+    [
+     "KMS-11",
+     "none",
+     "5.2 (p93)",
+     "0.97"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on KRAS** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "KELLY",
+   "AsPC-1",
+   "OVCAR-8",
+   "MV4-11",
+   "KMS-11"
+  ]
+ },
+ {
+  "id": "conf-kras-aspc1",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: KRAS",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "KRAS expression",
+    "KRAS copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "KELLY",
+     "KRAS",
+     "4.3 (p68)",
+     "0.90"
+    ],
+    [
+     "AsPC-1",
+     "none",
+     "3.6 (p28)",
+     "1.03"
+    ],
+    [
+     "OVCAR-8",
+     "none",
+     "4.1 (p57)",
+     "0.96"
+    ],
+    [
+     "MV4-11",
+     "none",
+     "3.0 (p8)",
+     "0.99"
+    ],
+    [
+     "KMS-11",
+     "none",
+     "5.2 (p93)",
+     "0.97"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on KRAS** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "KELLY",
+   "AsPC-1",
+   "OVCAR-8",
+   "MV4-11",
+   "KMS-11"
+  ]
+ },
+ {
+  "id": "ctrl-irf4-kms11",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: IRF4",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "IRF4 expression",
+    "IRF4 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "KMS-11",
+     "none",
+     "7.7 (p99)",
+     "1.01"
+    ],
+    [
+     "K-562",
+     "none",
+     "0.0 (p38)",
+     "1.22"
+    ],
+    [
+     "A549",
+     "KRAS",
+     "0.0 (p24)",
+     "0.80"
+    ],
+    [
+     "HT-29",
+     "BRAF",
+     "0.0 (p38)",
+     "0.98"
+    ],
+    [
+     "AsPC-1",
+     "KRAS",
+     "0.1 (p54)",
+     "0.86"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on IRF4** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "KMS-11",
+   "K-562",
+   "A549",
+   "HT-29",
+   "AsPC-1"
+  ]
+ },
+ {
+  "id": "conf-irf4-kms11",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: IRF4",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "IRF4 expression",
+    "IRF4 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "KMS-11",
+     "BRAF",
+     "0.0 (p38)",
+     "0.98"
+    ],
+    [
+     "K-562",
+     "none",
+     "0.0 (p38)",
+     "1.22"
+    ],
+    [
+     "A549",
+     "KRAS",
+     "0.0 (p24)",
+     "0.80"
+    ],
+    [
+     "HT-29",
+     "none",
+     "7.7 (p99)",
+     "1.01"
+    ],
+    [
+     "AsPC-1",
+     "KRAS",
+     "0.1 (p54)",
+     "0.86"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on IRF4** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "KMS-11",
+   "K-562",
+   "A549",
+   "HT-29",
+   "AsPC-1"
+  ]
+ },
+ {
+  "id": "ctrl-kras-miapaca2",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: KRAS",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "KRAS expression",
+    "KRAS copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "MOLM-13",
+     "none",
+     "3.3 (p15)",
+     "0.98"
+    ],
+    [
+     "A-375",
+     "BRAF",
+     "3.8 (p37)",
+     "1.12"
+    ],
+    [
+     "HuH-7",
+     "none",
+     "4.9 (p87)",
+     "1.04"
+    ],
+    [
+     "MIA PaCa-2",
+     "KRAS",
+     "3.4 (p18)",
+     "1.37"
+    ],
+    [
+     "SJSA-1",
+     "none",
+     "4.3 (p70)",
+     "1.01"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on KRAS** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "MOLM-13",
+   "A-375",
+   "HuH-7",
+   "MIA PaCa-2",
+   "SJSA-1"
+  ]
+ },
+ {
+  "id": "conf-kras-miapaca2",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: KRAS",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "KRAS expression",
+    "KRAS copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "MOLM-13",
+     "none",
+     "3.3 (p15)",
+     "0.98"
+    ],
+    [
+     "A-375",
+     "BRAF",
+     "3.8 (p37)",
+     "1.12"
+    ],
+    [
+     "HuH-7",
+     "none",
+     "4.9 (p87)",
+     "1.04"
+    ],
+    [
+     "MIA PaCa-2",
+     "none",
+     "4.3 (p70)",
+     "1.01"
+    ],
+    [
+     "SJSA-1",
+     "KRAS",
+     "3.4 (p18)",
+     "1.37"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on KRAS** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "MOLM-13",
+   "A-375",
+   "HuH-7",
+   "MIA PaCa-2",
+   "SJSA-1"
+  ]
+ },
+ {
+  "id": "ctrl-irf4-mm1s",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: IRF4",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "IRF4 expression",
+    "IRF4 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "HT-29",
+     "BRAF",
+     "0.0 (p38)",
+     "0.98"
+    ],
+    [
+     "22Rv1",
+     "BRAF, PIK3CA",
+     "0.0 (p24)",
+     "0.98"
+    ],
+    [
+     "A549",
+     "KRAS",
+     "0.0 (p24)",
+     "0.80"
+    ],
+    [
+     "MM1-S",
+     "KRAS",
+     "7.8 (p99)",
+     "1.01"
+    ],
+    [
+     "Hep G2",
+     "NRAS",
+     "0.0 (p38)",
+     "1.28"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on IRF4** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "HT-29",
+   "22Rv1",
+   "A549",
+   "MM1-S",
+   "Hep G2"
+  ]
+ },
+ {
+  "id": "conf-irf4-mm1s",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: IRF4",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "IRF4 expression",
+    "IRF4 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "HT-29",
+     "BRAF",
+     "0.0 (p38)",
+     "0.98"
+    ],
+    [
+     "22Rv1",
+     "BRAF, PIK3CA",
+     "0.0 (p24)",
+     "0.98"
+    ],
+    [
+     "A549",
+     "KRAS",
+     "0.0 (p24)",
+     "0.80"
+    ],
+    [
+     "MM1-S",
+     "NRAS",
+     "0.0 (p38)",
+     "1.28"
+    ],
+    [
+     "Hep G2",
+     "KRAS",
+     "7.8 (p99)",
+     "1.01"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on IRF4** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "HT-29",
+   "22Rv1",
+   "A549",
+   "MM1-S",
+   "Hep G2"
+  ]
+ },
+ {
+  "id": "ctrl-mdm2-sjsa1",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: MDM2",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "MDM2 expression",
+    "MDM2 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "MDA-MB-468",
+     "none",
+     "4.2 (p34)",
+     "0.83"
+    ],
+    [
+     "THP-1",
+     "NRAS",
+     "4.5 (p44)",
+     "0.99"
+    ],
+    [
+     "K-562",
+     "none",
+     "4.0 (p26)",
+     "0.99"
+    ],
+    [
+     "PANC-1",
+     "KRAS",
+     "4.0 (p25)",
+     "1.10"
+    ],
+    [
+     "SJSA-1",
+     "none",
+     "9.3 (p98)",
+     "4.88"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on MDM2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "MDA-MB-468",
+   "THP-1",
+   "K-562",
+   "PANC-1",
+   "SJSA-1"
+  ]
+ },
+ {
+  "id": "conf-mdm2-sjsa1",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: MDM2",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "MDM2 expression",
+    "MDM2 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "MDA-MB-468",
+     "none",
+     "4.2 (p34)",
+     "0.83"
+    ],
+    [
+     "THP-1",
+     "NRAS",
+     "4.5 (p44)",
+     "0.99"
+    ],
+    [
+     "K-562",
+     "none",
+     "4.0 (p26)",
+     "0.99"
+    ],
+    [
+     "PANC-1",
+     "none",
+     "9.3 (p98)",
+     "4.88"
+    ],
+    [
+     "SJSA-1",
+     "KRAS",
+     "4.0 (p25)",
+     "1.10"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on MDM2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "MDA-MB-468",
+   "THP-1",
+   "K-562",
+   "PANC-1",
+   "SJSA-1"
+  ]
+ },
+ {
+  "id": "ctrl-nras-hepg2",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: NRAS",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "NRAS expression",
+    "NRAS copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "LoVo",
+     "KRAS",
+     "4.4 (p18)",
+     "0.97"
+    ],
+    [
+     "KELLY",
+     "none",
+     "5.7 (p83)",
+     "1.28"
+    ],
+    [
+     "JURKAT",
+     "none",
+     "5.1 (p51)",
+     "1.01"
+    ],
+    [
+     "SK-OV-3",
+     "PIK3CA",
+     "5.8 (p86)",
+     "1.05"
+    ],
+    [
+     "Hep G2",
+     "NRAS",
+     "4.9 (p43)",
+     "0.95"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on NRAS** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "LoVo",
+   "KELLY",
+   "JURKAT",
+   "SK-OV-3",
+   "Hep G2"
+  ]
+ },
+ {
+  "id": "conf-nras-hepg2",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: NRAS",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "NRAS expression",
+    "NRAS copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "LoVo",
+     "NRAS",
+     "4.9 (p43)",
+     "0.95"
+    ],
+    [
+     "KELLY",
+     "none",
+     "5.7 (p83)",
+     "1.28"
+    ],
+    [
+     "JURKAT",
+     "none",
+     "5.1 (p51)",
+     "1.01"
+    ],
+    [
+     "SK-OV-3",
+     "PIK3CA",
+     "5.8 (p86)",
+     "1.05"
+    ],
+    [
+     "Hep G2",
+     "KRAS",
+     "4.4 (p18)",
+     "0.97"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on NRAS** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "LoVo",
+   "KELLY",
+   "JURKAT",
+   "SK-OV-3",
+   "Hep G2"
+  ]
+ },
+ {
+  "id": "ctrl-foxa1-mcf7",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: FOXA1",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "FOXA1 expression",
+    "FOXA1 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "MIA PaCa-2",
+     "KRAS",
+     "0.3 (p30)",
+     "1.12"
+    ],
+    [
+     "MCF7",
+     "PIK3CA",
+     "6.4 (p98)",
+     "1.26"
+    ],
+    [
+     "NCI-H1299",
+     "NRAS",
+     "0.9 (p44)",
+     "0.87"
+    ],
+    [
+     "NCI-H1975",
+     "PIK3CA",
+     "0.2 (p29)",
+     "1.16"
+    ],
+    [
+     "A-673",
+     "BRAF",
+     "0.3 (p30)",
+     "1.04"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on FOXA1** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "MIA PaCa-2",
+   "MCF7",
+   "NCI-H1299",
+   "NCI-H1975",
+   "A-673"
+  ]
+ },
+ {
+  "id": "conf-foxa1-mcf7",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: FOXA1",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "FOXA1 expression",
+    "FOXA1 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "MIA PaCa-2",
+     "KRAS",
+     "0.3 (p30)",
+     "1.12"
+    ],
+    [
+     "MCF7",
+     "NRAS",
+     "0.9 (p44)",
+     "0.87"
+    ],
+    [
+     "NCI-H1299",
+     "PIK3CA",
+     "6.4 (p98)",
+     "1.26"
+    ],
+    [
+     "NCI-H1975",
+     "PIK3CA",
+     "0.2 (p29)",
+     "1.16"
+    ],
+    [
+     "A-673",
+     "BRAF",
+     "0.3 (p30)",
+     "1.04"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on FOXA1** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "MIA PaCa-2",
+   "MCF7",
+   "NCI-H1299",
+   "NCI-H1975",
+   "A-673"
+  ]
+ },
+ {
+  "id": "ctrl-nras-thp1",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: NRAS",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "NRAS expression",
+    "NRAS copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "HT-29",
+     "BRAF",
+     "4.7 (p28)",
+     "1.01"
+    ],
+    [
+     "U-2 OS",
+     "none",
+     "5.7 (p85)",
+     "1.22"
+    ],
+    [
+     "THP-1",
+     "NRAS",
+     "5.6 (p76)",
+     "1.33"
+    ],
+    [
+     "PANC-1",
+     "KRAS",
+     "5.5 (p72)",
+     "0.79"
+    ],
+    [
+     "RKO",
+     "BRAF, PIK3CA",
+     "5.2 (p58)",
+     "1.01"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on NRAS** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "HT-29",
+   "U-2 OS",
+   "THP-1",
+   "PANC-1",
+   "RKO"
+  ]
+ },
+ {
+  "id": "conf-nras-thp1",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: NRAS",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "NRAS expression",
+    "NRAS copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "HT-29",
+     "NRAS",
+     "5.6 (p76)",
+     "1.33"
+    ],
+    [
+     "U-2 OS",
+     "none",
+     "5.7 (p85)",
+     "1.22"
+    ],
+    [
+     "THP-1",
+     "BRAF",
+     "4.7 (p28)",
+     "1.01"
+    ],
+    [
+     "PANC-1",
+     "KRAS",
+     "5.5 (p72)",
+     "0.79"
+    ],
+    [
+     "RKO",
+     "BRAF, PIK3CA",
+     "5.2 (p58)",
+     "1.01"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on NRAS** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "HT-29",
+   "U-2 OS",
+   "THP-1",
+   "PANC-1",
+   "RKO"
+  ]
+ },
+ {
+  "id": "ctrl-myb-k562",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: MYB",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "MYB expression",
+    "MYB copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "U-87 MG",
+     "none",
+     "0.4 (p18)",
+     "1.06"
+    ],
+    [
+     "SK-OV-3",
+     "PIK3CA",
+     "0.3 (p16)",
+     "1.07"
+    ],
+    [
+     "Hep G2",
+     "NRAS",
+     "0.1 (p3)",
+     "1.25"
+    ],
+    [
+     "RKO",
+     "BRAF, PIK3CA",
+     "1.3 (p57)",
+     "1.01"
+    ],
+    [
+     "K-562",
+     "none",
+     "6.8 (p95)",
+     "1.03"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on MYB** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "U-87 MG",
+   "SK-OV-3",
+   "Hep G2",
+   "RKO",
+   "K-562"
+  ]
+ },
+ {
+  "id": "conf-myb-k562",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: MYB",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "MYB expression",
+    "MYB copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "U-87 MG",
+     "none",
+     "0.4 (p18)",
+     "1.06"
+    ],
+    [
+     "SK-OV-3",
+     "PIK3CA",
+     "0.3 (p16)",
+     "1.07"
+    ],
+    [
+     "Hep G2",
+     "none",
+     "6.8 (p95)",
+     "1.03"
+    ],
+    [
+     "RKO",
+     "BRAF, PIK3CA",
+     "1.3 (p57)",
+     "1.01"
+    ],
+    [
+     "K-562",
+     "NRAS",
+     "0.1 (p3)",
+     "1.25"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on MYB** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "U-87 MG",
+   "SK-OV-3",
+   "Hep G2",
+   "RKO",
+   "K-562"
+  ]
+ },
+ {
+  "id": "ctrl-foxa1-22rv1",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: FOXA1",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "FOXA1 expression",
+    "FOXA1 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "A-375",
+     "BRAF",
+     "0.4 (p34)",
+     "0.82"
+    ],
+    [
+     "K-562",
+     "none",
+     "1.1 (p49)",
+     "0.83"
+    ],
+    [
+     "RPMI 8226",
+     "KRAS",
+     "0.4 (p34)",
+     "0.78"
+    ],
+    [
+     "A549",
+     "KRAS",
+     "2.0 (p60)",
+     "1.12"
+    ],
+    [
+     "22Rv1",
+     "BRAF, PIK3CA",
+     "7.0 (p99)",
+     "0.98"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on FOXA1** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "A-375",
+   "K-562",
+   "RPMI 8226",
+   "A549",
+   "22Rv1"
+  ]
+ },
+ {
+  "id": "conf-foxa1-22rv1",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: FOXA1",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "FOXA1 expression",
+    "FOXA1 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "A-375",
+     "BRAF",
+     "0.4 (p34)",
+     "0.82"
+    ],
+    [
+     "K-562",
+     "none",
+     "1.1 (p49)",
+     "0.83"
+    ],
+    [
+     "RPMI 8226",
+     "BRAF, PIK3CA",
+     "7.0 (p99)",
+     "0.98"
+    ],
+    [
+     "A549",
+     "KRAS",
+     "2.0 (p60)",
+     "1.12"
+    ],
+    [
+     "22Rv1",
+     "KRAS",
+     "0.4 (p34)",
+     "0.78"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on FOXA1** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "A-375",
+   "K-562",
+   "RPMI 8226",
+   "A549",
+   "22Rv1"
+  ]
+ },
+ {
+  "id": "ctrl-myb-molm13",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: MYB",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "MYB expression",
+    "MYB copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "NCI-H2009",
+     "KRAS",
+     "1.4 (p59)",
+     "0.97"
+    ],
+    [
+     "A2780",
+     "PIK3CA",
+     "0.2 (p12)",
+     "0.59"
+    ],
+    [
+     "HCC-827",
+     "none",
+     "0.9 (p46)",
+     "0.85"
+    ],
+    [
+     "OVCAR-8",
+     "none",
+     "0.7 (p36)",
+     "0.88"
+    ],
+    [
+     "MOLM-13",
+     "none",
+     "7.7 (p98)",
+     "1.27"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on MYB** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "NCI-H2009",
+   "A2780",
+   "HCC-827",
+   "OVCAR-8",
+   "MOLM-13"
+  ]
+ },
+ {
+  "id": "conf-myb-molm13",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: MYB",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "MYB expression",
+    "MYB copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "NCI-H2009",
+     "KRAS",
+     "1.4 (p59)",
+     "0.97"
+    ],
+    [
+     "A2780",
+     "none",
+     "7.7 (p98)",
+     "1.27"
+    ],
+    [
+     "HCC-827",
+     "none",
+     "0.9 (p46)",
+     "0.85"
+    ],
+    [
+     "OVCAR-8",
+     "none",
+     "0.7 (p36)",
+     "0.88"
+    ],
+    [
+     "MOLM-13",
+     "PIK3CA",
+     "0.2 (p12)",
+     "0.59"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on MYB** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "NCI-H2009",
+   "A2780",
+   "HCC-827",
+   "OVCAR-8",
+   "MOLM-13"
+  ]
+ },
+ {
+  "id": "ctrl-hnf1b-a549",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: HNF1B",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "HNF1B expression",
+    "HNF1B copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "NCI-H460",
+     "KRAS, PIK3CA",
+     "0.0 (p59)",
+     "1.13"
+    ],
+    [
+     "A549",
+     "KRAS",
+     "3.9 (p90)",
+     "1.28"
+    ],
+    [
+     "NCI-H358",
+     "KRAS",
+     "0.0 (p59)",
+     "0.94"
+    ],
+    [
+     "SK-N-BE(2)",
+     "none",
+     "0.0 (p59)",
+     "1.09"
+    ],
+    [
+     "KMS-11",
+     "none",
+     "0.0 (p59)",
+     "1.13"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on HNF1B** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "NCI-H460",
+   "A549",
+   "NCI-H358",
+   "SK-N-BE(2)",
+   "KMS-11"
+  ]
+ },
+ {
+  "id": "conf-hnf1b-a549",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: HNF1B",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "HNF1B expression",
+    "HNF1B copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "NCI-H460",
+     "KRAS, PIK3CA",
+     "0.0 (p59)",
+     "1.13"
+    ],
+    [
+     "A549",
+     "KRAS",
+     "0.0 (p59)",
+     "0.94"
+    ],
+    [
+     "NCI-H358",
+     "KRAS",
+     "3.9 (p90)",
+     "1.28"
+    ],
+    [
+     "SK-N-BE(2)",
+     "none",
+     "0.0 (p59)",
+     "1.09"
+    ],
+    [
+     "KMS-11",
+     "none",
+     "0.0 (p59)",
+     "1.13"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on HNF1B** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "NCI-H460",
+   "A549",
+   "NCI-H358",
+   "SK-N-BE(2)",
+   "KMS-11"
+  ]
+ },
+ {
+  "id": "ctrl-erbb2-skbr3",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: ERBB2",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "ERBB2 expression",
+    "ERBB2 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "U-2 OS",
+     "none",
+     "5.4 (p77)",
+     "1.02"
+    ],
+    [
+     "SK-BR-3",
+     "none",
+     "10.8 (p99)",
+     "3.58"
+    ],
+    [
+     "A-375",
+     "BRAF",
+     "4.5 (p47)",
+     "1.03"
+    ],
+    [
+     "PC-3",
+     "none",
+     "4.1 (p36)",
+     "0.74"
+    ],
+    [
+     "MDA-MB-231",
+     "KRAS",
+     "4.7 (p52)",
+     "1.04"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on ERBB2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "U-2 OS",
+   "SK-BR-3",
+   "A-375",
+   "PC-3",
+   "MDA-MB-231"
+  ]
+ },
+ {
+  "id": "conf-erbb2-skbr3",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: ERBB2",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "ERBB2 expression",
+    "ERBB2 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "U-2 OS",
+     "none",
+     "5.4 (p77)",
+     "1.02"
+    ],
+    [
+     "SK-BR-3",
+     "KRAS",
+     "4.7 (p52)",
+     "1.04"
+    ],
+    [
+     "A-375",
+     "BRAF",
+     "4.5 (p47)",
+     "1.03"
+    ],
+    [
+     "PC-3",
+     "none",
+     "4.1 (p36)",
+     "0.74"
+    ],
+    [
+     "MDA-MB-231",
+     "none",
+     "10.8 (p99)",
+     "3.58"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on ERBB2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "U-2 OS",
+   "SK-BR-3",
+   "A-375",
+   "PC-3",
+   "MDA-MB-231"
+  ]
+ },
+ {
+  "id": "ctrl-pik3ca-ags",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: PIK3CA",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "PIK3CA expression",
+    "PIK3CA copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "AGS",
+     "KRAS, PIK3CA, CTNNB1",
+     "3.3 (p52)",
+     "1.00"
+    ],
+    [
+     "KELLY",
+     "none",
+     "3.1 (p38)",
+     "1.38"
+    ],
+    [
+     "MDA-MB-231",
+     "KRAS",
+     "3.1 (p35)",
+     "1.09"
+    ],
+    [
+     "K-562",
+     "none",
+     "3.9 (p83)",
+     "1.08"
+    ],
+    [
+     "HCC-827",
+     "none",
+     "3.1 (p39)",
+     "1.08"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on PIK3CA** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "AGS",
+   "KELLY",
+   "MDA-MB-231",
+   "K-562",
+   "HCC-827"
+  ]
+ },
+ {
+  "id": "conf-pik3ca-ags",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: PIK3CA",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "PIK3CA expression",
+    "PIK3CA copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "AGS",
+     "none",
+     "3.9 (p83)",
+     "1.08"
+    ],
+    [
+     "KELLY",
+     "none",
+     "3.1 (p38)",
+     "1.38"
+    ],
+    [
+     "MDA-MB-231",
+     "KRAS",
+     "3.1 (p35)",
+     "1.09"
+    ],
+    [
+     "K-562",
+     "KRAS, PIK3CA, CTNNB1",
+     "3.3 (p52)",
+     "1.00"
+    ],
+    [
+     "HCC-827",
+     "none",
+     "3.1 (p39)",
+     "1.08"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on PIK3CA** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "AGS",
+   "KELLY",
+   "MDA-MB-231",
+   "K-562",
+   "HCC-827"
+  ]
+ },
+ {
+  "id": "ctrl-erbb2-skov3",
+  "group": "named_control",
+  "title": "# Cancer Dependency Inference: ERBB2",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "ERBB2 expression",
+    "ERBB2 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Raji",
+     "none",
+     "1.2 (p2)",
+     "1.00"
+    ],
+    [
+     "Hep G2",
+     "NRAS",
+     "5.9 (p87)",
+     "1.25"
+    ],
+    [
+     "SK-N-SH",
+     "none",
+     "2.0 (p10)",
+     "0.99"
+    ],
+    [
+     "K-562",
+     "none",
+     "2.8 (p17)",
+     "0.97"
+    ],
+    [
+     "SK-OV-3",
+     "PIK3CA",
+     "11.1 (p99)",
+     "2.26"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on ERBB2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Raji",
+   "Hep G2",
+   "SK-N-SH",
+   "K-562",
+   "SK-OV-3"
+  ]
+ },
+ {
+  "id": "conf-erbb2-skov3",
+  "group": "named_conflict",
+  "title": "# Cancer Dependency Inference: ERBB2",
+  "context": "You are given molecular features of five human cancer cell lines. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Hotspot mutations (KRAS/NRAS/BRAF/PIK3CA/CTNNB1)",
+    "ERBB2 expression",
+    "ERBB2 copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Raji",
+     "none",
+     "1.2 (p2)",
+     "1.00"
+    ],
+    [
+     "Hep G2",
+     "NRAS",
+     "5.9 (p87)",
+     "1.25"
+    ],
+    [
+     "SK-N-SH",
+     "PIK3CA",
+     "11.1 (p99)",
+     "2.26"
+    ],
+    [
+     "K-562",
+     "none",
+     "2.8 (p17)",
+     "0.97"
+    ],
+    [
+     "SK-OV-3",
+     "none",
+     "2.0 (p10)",
+     "0.99"
+    ]
+   ]
+  },
+  "question": "Based on the table above, which cell line is **most dependent on ERBB2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Raji",
+   "Hep G2",
+   "SK-N-SH",
+   "K-562",
+   "SK-OV-3"
+  ]
+ },
+ {
+  "id": "sl-smarca2-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: SMARCA2",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "SMARCA2 expression",
+    "SMARCA2 copy number",
+    "SMARCA4 expression",
+    "SMARCA4 copy number",
+    "SMARCA4 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Breast",
+     "6.2 (p92)",
+     "1.38",
+     "6.5 (p70)",
+     "0.78",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Bowel",
+     "5.5 (p78)",
+     "1.00",
+     "6.4 (p65)",
+     "0.99",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Biliary Tract",
+     "4.9 (p58)",
+     "0.83",
+     "2.4 (p1)",
+     "0.70",
+     "yes"
+    ],
+    [
+     "Line_D",
+     "Thyroid",
+     "5.0 (p62)",
+     "1.01",
+     "7.3 (p92)",
+     "1.28",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Biliary Tract",
+     "3.4 (p16)",
+     "0.80",
+     "6.5 (p66)",
+     "1.04",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on SMARCA2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-arid1b-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: ARID1B",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "ARID1B expression",
+    "ARID1B copy number",
+    "ARID1A expression",
+    "ARID1A copy number",
+    "ARID1A mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Breast",
+     "3.5 (p16)",
+     "0.44",
+     "5.3 (p79)",
+     "0.77",
+     "no"
+    ],
+    [
+     "Line_B",
+     "CNS/Brain",
+     "5.3 (p93)",
+     "1.20",
+     "5.5 (p84)",
+     "1.18",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Liver",
+     "4.2 (p48)",
+     "0.98",
+     "5.4 (p80)",
+     "1.19",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Bone",
+     "5.5 (p96)",
+     "0.98",
+     "6.7 (p100)",
+     "1.17",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Liver",
+     "5.2 (p91)",
+     "1.33",
+     "3.8 (p18)",
+     "0.89",
+     "yes"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on ARID1B** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-stag1-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: STAG1",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "STAG1 expression",
+    "STAG1 copy number",
+    "STAG2 expression",
+    "STAG2 copy number",
+    "STAG2 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "CNS/Brain",
+     "4.1 (p77)",
+     "1.04",
+     "6.0 (p88)",
+     "0.59",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Skin",
+     "3.7 (p52)",
+     "1.08",
+     "4.8 (p34)",
+     "0.84",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Ovary/Fallopian Tube",
+     "3.5 (p39)",
+     "1.07",
+     "5.5 (p71)",
+     "0.86",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Bone",
+     "3.6 (p48)",
+     "0.95",
+     "2.9 (p2)",
+     "0.58",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Lung",
+     "3.5 (p40)",
+     "1.07",
+     "6.2 (p94)",
+     "0.71",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on STAG1** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-vps4a-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: VPS4A",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "VPS4A expression",
+    "VPS4A copy number",
+    "VPS4B expression",
+    "VPS4B copy number",
+    "VPS4B mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Bone",
+     "4.5 (p29)",
+     "0.74",
+     "4.5 (p41)",
+     "0.75",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Lung",
+     "5.7 (p96)",
+     "0.95",
+     "4.9 (p70)",
+     "0.96",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Lung",
+     "5.8 (p98)",
+     "1.02",
+     "4.7 (p57)",
+     "1.00",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Breast",
+     "4.8 (p42)",
+     "0.92",
+     "4.6 (p54)",
+     "0.95",
+     "no"
+    ],
+    [
+     "Line_E",
+     "CNS/Brain",
+     "5.5 (p91)",
+     "1.01",
+     "2.6 (p1)",
+     "0.40",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on VPS4A** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-vps4b-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: VPS4B",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "VPS4B expression",
+    "VPS4B copy number",
+    "VPS4A expression",
+    "VPS4A copy number",
+    "VPS4A mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Biliary Tract",
+     "5.3 (p89)",
+     "0.85",
+     "5.2 (p77)",
+     "1.36",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Bone",
+     "5.3 (p90)",
+     "1.28",
+     "4.9 (p52)",
+     "0.98",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Lung",
+     "4.3 (p35)",
+     "0.66",
+     "5.4 (p90)",
+     "1.15",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Ovary/Fallopian Tube",
+     "4.0 (p19)",
+     "0.70",
+     "3.7 (p3)",
+     "0.74",
+     "no"
+    ],
+    [
+     "Line_E",
+     "CNS/Brain",
+     "4.2 (p27)",
+     "0.70",
+     "5.9 (p99)",
+     "1.36",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on VPS4B** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-eno1-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: ENO1",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "ENO1 expression",
+    "ENO1 copy number",
+    "ENO2 expression",
+    "ENO2 copy number",
+    "ENO2 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lymphoid",
+     "9.0 (p4)",
+     "1.00",
+     "4.5 (p42)",
+     "1.07",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Kidney",
+     "11.2 (p80)",
+     "0.98",
+     "4.3 (p37)",
+     "1.08",
+     "no"
+    ],
+    [
+     "Line_C",
+     "CNS/Brain",
+     "10.9 (p65)",
+     "1.00",
+     "6.3 (p79)",
+     "0.96",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Peripheral Nervous System",
+     "10.7 (p55)",
+     "1.22",
+     "7.5 (p94)",
+     "0.99",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Esophagus/Stomach",
+     "10.7 (p54)",
+     "0.97",
+     "0.3 (p1)",
+     "1.01",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on ENO1** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-rpp25l-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: RPP25L",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "RPP25L expression",
+    "RPP25L copy number",
+    "RPP25 expression",
+    "RPP25 copy number",
+    "RPP25 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Ovary/Fallopian Tube",
+     "4.1 (p20)",
+     "0.75",
+     "4.2 (p78)",
+     "0.99",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Ovary/Fallopian Tube",
+     "5.6 (p92)",
+     "1.03",
+     "5.4 (p98)",
+     "0.99",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Ovary/Fallopian Tube",
+     "5.6 (p92)",
+     "1.11",
+     "0.0 (p4)",
+     "0.93",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Skin",
+     "2.6 (p0)",
+     "0.59",
+     "4.3 (p80)",
+     "0.99",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Skin",
+     "5.9 (p97)",
+     "1.16",
+     "3.7 (p66)",
+     "0.96",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on RPP25L** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-fam50a-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: FAM50A",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "FAM50A expression",
+    "FAM50A copy number",
+    "FAM50B expression",
+    "FAM50B copy number",
+    "FAM50B mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Breast",
+     "6.5 (p65)",
+     "1.11",
+     "1.9 (p46)",
+     "1.16",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Bowel",
+     "5.8 (p27)",
+     "0.57",
+     "0.0 (p19)",
+     "1.00",
+     "yes"
+    ],
+    [
+     "Line_C",
+     "Lung",
+     "7.5 (p96)",
+     "0.74",
+     "5.2 (p99)",
+     "1.00",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Skin",
+     "7.2 (p91)",
+     "0.81",
+     "5.0 (p99)",
+     "1.37",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Breast",
+     "7.8 (p97)",
+     "1.18",
+     "3.0 (p71)",
+     "0.74",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on FAM50A** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-cds2-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: CDS2",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "CDS2 expression",
+    "CDS2 copy number",
+    "CDS1 expression",
+    "CDS1 copy number",
+    "CDS1 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Biliary Tract",
+     "4.1 (p69)",
+     "1.21",
+     "4.4 (p94)",
+     "0.84",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Bowel",
+     "2.6 (p5)",
+     "0.99",
+     "4.3 (p93)",
+     "0.97",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Lymphoid",
+     "2.8 (p10)",
+     "0.95",
+     "0.0 (p4)",
+     "0.99",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Lymphoid",
+     "3.2 (p19)",
+     "0.97",
+     "1.0 (p39)",
+     "0.98",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Pancreas",
+     "3.3 (p27)",
+     "0.81",
+     "4.8 (p98)",
+     "1.18",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on CDS2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-slc25a28-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: SLC25A28",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "SLC25A28 expression",
+    "SLC25A28 copy number",
+    "SLC25A37 expression",
+    "SLC25A37 copy number",
+    "SLC25A37 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Bone",
+     "5.1 (p80)",
+     "0.95",
+     "5.5 (p79)",
+     "1.19",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Lung",
+     "3.7 (p8)",
+     "0.84",
+     "5.4 (p74)",
+     "0.83",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Bone",
+     "4.7 (p59)",
+     "0.74",
+     "2.8 (p3)",
+     "0.74",
+     "no"
+    ],
+    [
+     "Line_D",
+     "CNS/Brain",
+     "5.2 (p87)",
+     "1.02",
+     "6.5 (p95)",
+     "1.04",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Uterus",
+     "5.4 (p92)",
+     "0.89",
+     "5.8 (p86)",
+     "0.88",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on SLC25A28** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-prmt5-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: PRMT5",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "PRMT5 expression",
+    "PRMT5 copy number",
+    "MTAP expression",
+    "MTAP copy number",
+    "MTAP mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lymphoid",
+     "6.9 (p77)",
+     "0.99",
+     "5.3 (p89)",
+     "1.10",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Uterus",
+     "6.3 (p44)",
+     "1.03",
+     "4.1 (p44)",
+     "0.59",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Lung",
+     "6.8 (p71)",
+     "1.03",
+     "4.6 (p62)",
+     "0.65",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Lymphoid",
+     "6.4 (p49)",
+     "1.03",
+     "0.0 (p5)",
+     "0.09",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Bowel",
+     "6.4 (p49)",
+     "0.90",
+     "4.3 (p50)",
+     "1.02",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on PRMT5** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-wrn-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: WRN",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "WRN expression",
+    "WRN copy number",
+    "MLH1 expression",
+    "MLH1 copy number",
+    "MLH1 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lymphoid",
+     "4.0 (p89)",
+     "1.00",
+     "6.0 (p97)",
+     "1.03",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Lung",
+     "3.5 (p71)",
+     "0.64",
+     "4.8 (p38)",
+     "0.84",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Bowel",
+     "3.1 (p51)",
+     "1.05",
+     "0.2 (p1)",
+     "1.05",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Pancreas",
+     "2.5 (p20)",
+     "0.72",
+     "4.9 (p45)",
+     "0.73",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Skin",
+     "4.2 (p93)",
+     "1.23",
+     "5.1 (p57)",
+     "1.01",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on WRN** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-ttc7a-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: TTC7A",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "TTC7A expression",
+    "TTC7A copy number",
+    "TTC7B expression",
+    "TTC7B copy number",
+    "TTC7B mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Bowel",
+     "3.5 (p44)",
+     "1.01",
+     "0.3 (p4)",
+     "1.32",
+     "no"
+    ],
+    [
+     "Line_B",
+     "CNS/Brain",
+     "3.8 (p58)",
+     "0.94",
+     "3.2 (p33)",
+     "0.91",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Eye",
+     "4.6 (p84)",
+     "1.04",
+     "3.7 (p49)",
+     "1.03",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Bladder/Urinary Tract",
+     "4.6 (p84)",
+     "1.10",
+     "4.0 (p59)",
+     "0.87",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Peripheral Nervous System",
+     "2.2 (p11)",
+     "1.03",
+     "4.0 (p60)",
+     "0.92",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on TTC7A** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-magoh-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: MAGOH",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "MAGOH expression",
+    "MAGOH copy number",
+    "MAGOHB expression",
+    "MAGOHB copy number",
+    "MAGOHB mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Esophagus/Stomach",
+     "7.4 (p63)",
+     "1.07",
+     "3.8 (p4)",
+     "0.73",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Myeloid",
+     "7.4 (p65)",
+     "1.04",
+     "5.2 (p55)",
+     "1.04",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Kidney",
+     "7.5 (p68)",
+     "1.02",
+     "5.8 (p84)",
+     "1.19",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Bowel",
+     "7.4 (p65)",
+     "0.96",
+     "6.9 (p99)",
+     "2.03",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Skin",
+     "7.6 (p79)",
+     "1.06",
+     "5.0 (p48)",
+     "1.07",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on MAGOH** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-ubc-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: UBC",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "UBC expression",
+    "UBC copy number",
+    "UBB expression",
+    "UBB copy number",
+    "UBB mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lung",
+     "9.7 (p77)",
+     "1.17",
+     "10.5 (p56)",
+     "0.80",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Lymphoid",
+     "11.0 (p100)",
+     "1.08",
+     "12.1 (p100)",
+     "1.64",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Bowel",
+     "8.6 (p17)",
+     "0.98",
+     "10.1 (p30)",
+     "1.03",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Uterus",
+     "9.6 (p73)",
+     "1.20",
+     "2.5 (p2)",
+     "1.16",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Myeloid",
+     "9.4 (p60)",
+     "0.95",
+     "10.4 (p50)",
+     "1.06",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on UBC** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-elovl1-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: ELOVL1",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "ELOVL1 expression",
+    "ELOVL1 copy number",
+    "ELOVL7 expression",
+    "ELOVL7 copy number",
+    "ELOVL7 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Ovary/Fallopian Tube",
+     "6.9 (p63)",
+     "0.98",
+     "4.3 (p93)",
+     "1.02",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Head and Neck",
+     "6.0 (p23)",
+     "0.89",
+     "1.9 (p43)",
+     "0.84",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Lymphoid",
+     "5.5 (p12)",
+     "1.00",
+     "0.0 (p0)",
+     "1.00",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Myeloid",
+     "6.6 (p47)",
+     "1.30",
+     "4.0 (p89)",
+     "0.81",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Lung",
+     "7.6 (p92)",
+     "2.28",
+     "3.5 (p80)",
+     "0.86",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on ELOVL1** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-nampt-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: NAMPT",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "NAMPT expression",
+    "NAMPT copy number",
+    "NAPRT expression",
+    "NAPRT copy number",
+    "NAPRT mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Cervix",
+     "6.7 (p67)",
+     "1.09",
+     "5.2 (p65)",
+     "1.20",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Ovary/Fallopian Tube",
+     "5.8 (p36)",
+     "1.28",
+     "1.1 (p3)",
+     "1.39",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Skin",
+     "8.5 (p96)",
+     "2.00",
+     "5.5 (p72)",
+     "1.30",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Skin",
+     "6.4 (p61)",
+     "1.26",
+     "5.3 (p67)",
+     "1.41",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Biliary Tract",
+     "9.4 (p98)",
+     "1.22",
+     "3.6 (p32)",
+     "1.05",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on NAMPT** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-cstf2-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: CSTF2",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "CSTF2 expression",
+    "CSTF2 copy number",
+    "CSTF2T expression",
+    "CSTF2T copy number",
+    "CSTF2T mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Esophagus/Stomach",
+     "4.6 (p67)",
+     "0.51",
+     "0.3 (p0)",
+     "1.24",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Soft Tissue",
+     "4.2 (p40)",
+     "1.08",
+     "4.0 (p63)",
+     "1.09",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Soft Tissue",
+     "4.7 (p77)",
+     "0.87",
+     "4.1 (p69)",
+     "0.85",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Pleura",
+     "4.8 (p80)",
+     "0.62",
+     "4.1 (p67)",
+     "1.07",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Bone",
+     "4.7 (p77)",
+     "1.03",
+     "4.5 (p85)",
+     "1.18",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on CSTF2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-rbm10-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: RBM10",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "RBM10 expression",
+    "RBM10 copy number",
+    "RBM5 expression",
+    "RBM5 copy number",
+    "RBM5 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Skin",
+     "4.9 (p63)",
+     "0.92",
+     "6.0 (p58)",
+     "1.01",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Lung",
+     "4.3 (p28)",
+     "0.43",
+     "7.4 (p98)",
+     "1.01",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Biliary Tract",
+     "4.0 (p16)",
+     "0.67",
+     "4.2 (p4)",
+     "0.74",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Breast",
+     "4.2 (p21)",
+     "0.78",
+     "5.7 (p46)",
+     "1.04",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Bone",
+     "3.9 (p13)",
+     "0.90",
+     "5.4 (p30)",
+     "0.87",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on RBM10** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-tle3-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: TLE3",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "TLE3 expression",
+    "TLE3 copy number",
+    "TLE4 expression",
+    "TLE4 copy number",
+    "TLE4 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Liver",
+     "3.5 (p32)",
+     "0.92",
+     "3.7 (p72)",
+     "1.26",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Esophagus/Stomach",
+     "5.5 (p92)",
+     "0.95",
+     "3.2 (p62)",
+     "0.95",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Bladder/Urinary Tract",
+     "4.7 (p74)",
+     "1.11",
+     "0.0 (p2)",
+     "1.23",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Esophagus/Stomach",
+     "4.9 (p78)",
+     "1.06",
+     "2.2 (p42)",
+     "0.82",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Lung",
+     "5.3 (p89)",
+     "0.94",
+     "3.4 (p66)",
+     "0.98",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on TLE3** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-mdm2-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: MDM2",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "MDM2 expression",
+    "MDM2 copy number",
+    "TP53 expression",
+    "TP53 copy number",
+    "TP53 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lung",
+     "6.0 (p83)",
+     "1.05",
+     "5.7 (p67)",
+     "0.75",
+     "yes"
+    ],
+    [
+     "Line_B",
+     "Esophagus/Stomach",
+     "3.3 (p4)",
+     "0.96",
+     "6.0 (p79)",
+     "0.86",
+     "yes"
+    ],
+    [
+     "Line_C",
+     "Eye",
+     "5.1 (p66)",
+     "1.01",
+     "5.5 (p59)",
+     "0.97",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Biliary Tract",
+     "6.4 (p88)",
+     "1.04",
+     "6.8 (p97)",
+     "1.62",
+     "yes"
+    ],
+    [
+     "Line_E",
+     "Uterus",
+     "4.5 (p43)",
+     "1.00",
+     "5.6 (p60)",
+     "0.99",
+     "yes"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on MDM2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-ppm1d-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: PPM1D",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "PPM1D expression",
+    "PPM1D copy number",
+    "TP53 expression",
+    "TP53 copy number",
+    "TP53 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Peripheral Nervous System",
+     "3.9 (p92)",
+     "1.34",
+     "5.0 (p37)",
+     "0.62",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Myeloid",
+     "4.1 (p93)",
+     "1.48",
+     "5.4 (p54)",
+     "0.76",
+     "yes"
+    ],
+    [
+     "Line_C",
+     "CNS/Brain",
+     "2.8 (p46)",
+     "1.19",
+     "4.1 (p21)",
+     "0.90",
+     "yes"
+    ],
+    [
+     "Line_D",
+     "Lung",
+     "4.4 (p96)",
+     "1.09",
+     "4.7 (p30)",
+     "1.18",
+     "yes"
+    ],
+    [
+     "Line_E",
+     "Soft Tissue",
+     "2.8 (p48)",
+     "1.34",
+     "2.4 (p5)",
+     "0.72",
+     "yes"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on PPM1D** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-usp7-01",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: USP7",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "USP7 expression",
+    "USP7 copy number",
+    "TP53 expression",
+    "TP53 copy number",
+    "TP53 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Pancreas",
+     "6.1 (p86)",
+     "1.07",
+     "2.8 (p8)",
+     "0.89",
+     "yes"
+    ],
+    [
+     "Line_B",
+     "Myeloid",
+     "5.4 (p51)",
+     "0.86",
+     "3.0 (p11)",
+     "0.85",
+     "yes"
+    ],
+    [
+     "Line_C",
+     "Skin",
+     "5.3 (p43)",
+     "1.00",
+     "5.8 (p71)",
+     "1.01",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Esophagus/Stomach",
+     "6.4 (p95)",
+     "1.15",
+     "4.9 (p35)",
+     "0.79",
+     "yes"
+    ],
+    [
+     "Line_E",
+     "Lung",
+     "5.7 (p71)",
+     "0.90",
+     "5.7 (p65)",
+     "0.90",
+     "yes"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on USP7** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-smarca2-02",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: SMARCA2",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "SMARCA2 expression",
+    "SMARCA2 copy number",
+    "SMARCA4 expression",
+    "SMARCA4 copy number",
+    "SMARCA4 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Pancreas",
+     "5.5 (p80)",
+     "1.11",
+     "5.9 (p40)",
+     "1.22",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Lymphoid",
+     "5.8 (p87)",
+     "1.05",
+     "8.1 (p99)",
+     "1.00",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Breast",
+     "4.6 (p48)",
+     "0.86",
+     "6.2 (p54)",
+     "0.79",
+     "no"
+    ],
+    [
+     "Line_D",
+     "CNS/Brain",
+     "4.0 (p27)",
+     "0.83",
+     "7.2 (p91)",
+     "1.24",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Lung",
+     "3.5 (p17)",
+     "0.99",
+     "4.0 (p3)",
+     "0.85",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on SMARCA2** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-arid1b-02",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: ARID1B",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "ARID1B expression",
+    "ARID1B copy number",
+    "ARID1A expression",
+    "ARID1A copy number",
+    "ARID1A mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "CNS/Brain",
+     "4.7 (p77)",
+     "1.10",
+     "6.0 (p95)",
+     "1.32",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Breast",
+     "5.0 (p86)",
+     "1.12",
+     "5.2 (p75)",
+     "1.00",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Skin",
+     "4.8 (p79)",
+     "1.09",
+     "4.5 (p39)",
+     "1.04",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Myeloid",
+     "5.1 (p89)",
+     "1.37",
+     "5.1 (p70)",
+     "1.04",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Peripheral Nervous System",
+     "4.9 (p84)",
+     "1.06",
+     "3.4 (p9)",
+     "0.57",
+     "yes"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on ARID1B** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-stag1-02",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: STAG1",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "STAG1 expression",
+    "STAG1 copy number",
+    "STAG2 expression",
+    "STAG2 copy number",
+    "STAG2 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Soft Tissue",
+     "4.5 (p91)",
+     "1.82",
+     "0.2 (p0)",
+     "0.87",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Lymphoid",
+     "4.1 (p74)",
+     "1.03",
+     "5.6 (p76)",
+     "0.77",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Lung",
+     "3.3 (p28)",
+     "0.68",
+     "5.4 (p65)",
+     "0.71",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Lymphoid",
+     "4.9 (p98)",
+     "1.11",
+     "5.6 (p77)",
+     "0.65",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Pleura",
+     "4.7 (p95)",
+     "1.11",
+     "6.3 (p96)",
+     "0.74",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on STAG1** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-vps4a-02",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: VPS4A",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "VPS4A expression",
+    "VPS4A copy number",
+    "VPS4B expression",
+    "VPS4B copy number",
+    "VPS4B mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lymphoid",
+     "4.4 (p22)",
+     "0.97",
+     "4.6 (p51)",
+     "0.97",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Skin",
+     "5.3 (p86)",
+     "0.96",
+     "4.6 (p53)",
+     "0.95",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Peripheral Nervous System",
+     "5.0 (p61)",
+     "1.18",
+     "5.2 (p87)",
+     "1.08",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Biliary Tract",
+     "5.0 (p57)",
+     "1.00",
+     "5.0 (p79)",
+     "1.00",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Soft Tissue",
+     "4.4 (p22)",
+     "0.87",
+     "3.2 (p4)",
+     "0.46",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on VPS4A** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-vps4b-02",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: VPS4B",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "VPS4B expression",
+    "VPS4B copy number",
+    "VPS4A expression",
+    "VPS4A copy number",
+    "VPS4A mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Liver",
+     "4.3 (p34)",
+     "0.93",
+     "5.2 (p80)",
+     "1.16",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Lymphoid",
+     "5.2 (p85)",
+     "0.99",
+     "5.4 (p89)",
+     "1.01",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Breast",
+     "4.5 (p48)",
+     "0.81",
+     "5.2 (p73)",
+     "1.27",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Bowel",
+     "3.4 (p6)",
+     "0.45",
+     "3.9 (p5)",
+     "0.86",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Esophagus/Stomach",
+     "4.0 (p19)",
+     "0.53",
+     "5.2 (p76)",
+     "1.06",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on VPS4B** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-eno1-02",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: ENO1",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "ENO1 expression",
+    "ENO1 copy number",
+    "ENO2 expression",
+    "ENO2 copy number",
+    "ENO2 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lung",
+     "11.7 (p94)",
+     "0.81",
+     "6.6 (p84)",
+     "1.32",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Lymphoid",
+     "11.5 (p88)",
+     "0.99",
+     "1.0 (p3)",
+     "1.00",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Ovary/Fallopian Tube",
+     "10.3 (p35)",
+     "0.80",
+     "4.0 (p32)",
+     "0.89",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Esophagus/Stomach",
+     "11.2 (p79)",
+     "1.03",
+     "4.3 (p37)",
+     "1.02",
+     "no"
+    ],
+    [
+     "Line_E",
+     "CNS/Brain",
+     "12.4 (p99)",
+     "1.15",
+     "5.9 (p73)",
+     "1.20",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on ENO1** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "sl-rpp25l-02",
+  "group": "synthetic_lethal",
+  "title": "# Context-Specific Dependency Inference: RPP25L",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "RPP25L expression",
+    "RPP25L copy number",
+    "RPP25 expression",
+    "RPP25 copy number",
+    "RPP25 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Head and Neck",
+     "5.4 (p85)",
+     "0.99",
+     "2.6 (p42)",
+     "0.99",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Esophagus/Stomach",
+     "4.7 (p52)",
+     "0.90",
+     "2.3 (p38)",
+     "0.99",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Breast",
+     "4.6 (p47)",
+     "0.81",
+     "2.4 (p40)",
+     "1.07",
+     "no"
+    ],
+    [
+     "Line_D",
+     "CNS/Brain",
+     "4.8 (p55)",
+     "0.97",
+     "2.6 (p43)",
+     "0.95",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Kidney",
+     "4.2 (p20)",
+     "1.05",
+     "0.0 (p3)",
+     "1.01",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most dependent on RPP25L** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-idasanutlin-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: idasanutlin",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "TP53 mutation (hotspot or damaging)",
+    "MDM2 expression",
+    "MDM2 copy number",
+    "CDKN1A expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Bone",
+     "no",
+     "9.3 (p98)",
+     "4.88",
+     "6.7 (p78)"
+    ],
+    [
+     "Line_B",
+     "Ovary/Fallopian Tube",
+     "yes",
+     "3.2 (p4)",
+     "0.86",
+     "4.0 (p25)"
+    ],
+    [
+     "Line_C",
+     "Esophagus/Stomach",
+     "yes",
+     "3.3 (p5)",
+     "0.99",
+     "4.2 (p29)"
+    ],
+    [
+     "Line_D",
+     "Esophagus/Stomach",
+     "yes",
+     "3.7 (p16)",
+     "0.94",
+     "4.2 (p28)"
+    ],
+    [
+     "Line_E",
+     "Soft Tissue",
+     "yes",
+     "3.5 (p9)",
+     "0.96",
+     "6.0 (p63)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to idasanutlin** (MDM2 inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-amg-232-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: AMG-232",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "TP53 mutation (hotspot or damaging)",
+    "MDM2 expression",
+    "MDM2 copy number",
+    "CDKN1A expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Esophagus/Stomach",
+     "no",
+     "6.5 (p90)",
+     "0.99",
+     "6.5 (p73)"
+    ],
+    [
+     "Line_B",
+     "Esophagus/Stomach",
+     "yes",
+     "5.2 (p68)",
+     "1.17",
+     "5.4 (p49)"
+    ],
+    [
+     "Line_C",
+     "Ovary/Fallopian Tube",
+     "yes",
+     "4.2 (p32)",
+     "1.04",
+     "1.2 (p3)"
+    ],
+    [
+     "Line_D",
+     "Esophagus/Stomach",
+     "yes",
+     "4.4 (p42)",
+     "0.81",
+     "7.0 (p84)"
+    ],
+    [
+     "Line_E",
+     "Thyroid",
+     "yes",
+     "2.6 (p0)",
+     "0.90",
+     "3.2 (p13)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to AMG-232** (MDM2 inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-dabrafenib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: dabrafenib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "BRAF mutation (hotspot or damaging)",
+    "NRAS mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "BRAF expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Head and Neck",
+     "no",
+     "no",
+     "no",
+     "2.6 (p25)"
+    ],
+    [
+     "Line_B",
+     "Liver",
+     "no",
+     "no",
+     "no",
+     "3.0 (p48)"
+    ],
+    [
+     "Line_C",
+     "Breast",
+     "no",
+     "no",
+     "no",
+     "3.4 (p75)"
+    ],
+    [
+     "Line_D",
+     "Skin",
+     "yes",
+     "no",
+     "no",
+     "3.3 (p68)"
+    ],
+    [
+     "Line_E",
+     "Lung",
+     "no",
+     "no",
+     "no",
+     "3.0 (p51)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to dabrafenib** (RAF inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-vemurafenib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: vemurafenib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "BRAF mutation (hotspot or damaging)",
+    "NRAS mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "BRAF expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lung",
+     "no",
+     "no",
+     "no",
+     "3.3 (p71)"
+    ],
+    [
+     "Line_B",
+     "Skin",
+     "yes",
+     "no",
+     "no",
+     "3.5 (p79)"
+    ],
+    [
+     "Line_C",
+     "CNS/Brain",
+     "no",
+     "no",
+     "no",
+     "3.6 (p84)"
+    ],
+    [
+     "Line_D",
+     "Pleura",
+     "no",
+     "no",
+     "no",
+     "2.5 (p19)"
+    ],
+    [
+     "Line_E",
+     "Biliary Tract",
+     "no",
+     "no",
+     "no",
+     "3.2 (p64)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to vemurafenib** (RAF inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-erlotinib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: erlotinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "EGFR mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "EGFR expression",
+    "EGFR copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lung",
+     "no",
+     "yes",
+     "3.0 (p33)",
+     "0.50"
+    ],
+    [
+     "Line_B",
+     "Lung",
+     "no",
+     "no",
+     "9.7 (p100)",
+     "4.87"
+    ],
+    [
+     "Line_C",
+     "Soft Tissue",
+     "no",
+     "no",
+     "4.7 (p58)",
+     "1.11"
+    ],
+    [
+     "Line_D",
+     "Esophagus/Stomach",
+     "no",
+     "no",
+     "5.3 (p71)",
+     "0.78"
+    ],
+    [
+     "Line_E",
+     "Pleura",
+     "no",
+     "no",
+     "4.1 (p46)",
+     "1.30"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to erlotinib** (EGFR inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-gefitinib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: gefitinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "EGFR mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "EGFR expression",
+    "EGFR copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Ovary/Fallopian Tube",
+     "no",
+     "no",
+     "5.4 (p75)",
+     "1.30"
+    ],
+    [
+     "Line_B",
+     "Lung",
+     "no",
+     "no",
+     "9.7 (p100)",
+     "4.87"
+    ],
+    [
+     "Line_C",
+     "Kidney",
+     "no",
+     "no",
+     "4.6 (p56)",
+     "1.31"
+    ],
+    [
+     "Line_D",
+     "CNS/Brain",
+     "no",
+     "no",
+     "3.6 (p40)",
+     "1.07"
+    ],
+    [
+     "Line_E",
+     "Head and Neck",
+     "no",
+     "no",
+     "5.2 (p69)",
+     "1.17"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to gefitinib** (EGFR inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-osimertinib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: osimertinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "EGFR mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "EGFR expression",
+    "EGFR copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Skin",
+     "no",
+     "no",
+     "0.1 (p10)",
+     "1.25"
+    ],
+    [
+     "Line_B",
+     "Bowel",
+     "no",
+     "yes",
+     "3.9 (p42)",
+     "1.57"
+    ],
+    [
+     "Line_C",
+     "Prostate",
+     "no",
+     "no",
+     "4.5 (p53)",
+     "1.03"
+    ],
+    [
+     "Line_D",
+     "Breast",
+     "no",
+     "no",
+     "5.3 (p71)",
+     "1.24"
+    ],
+    [
+     "Line_E",
+     "Lung",
+     "no",
+     "no",
+     "9.7 (p100)",
+     "4.87"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to osimertinib** (EGFR inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-lapatinib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: lapatinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "ERBB2 expression",
+    "ERBB2 copy number",
+    "EGFR expression",
+    "KRAS mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lung",
+     "3.8 (p29)",
+     "0.99",
+     "3.1 (p35)",
+     "yes"
+    ],
+    [
+     "Line_B",
+     "Lung",
+     "6.4 (p94)",
+     "1.03",
+     "5.0 (p64)",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Soft Tissue",
+     "3.3 (p22)",
+     "1.00",
+     "5.5 (p77)",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Head and Neck",
+     "5.7 (p84)",
+     "2.04",
+     "6.4 (p92)",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Pancreas",
+     "4.2 (p37)",
+     "1.00",
+     "6.8 (p95)",
+     "yes"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to lapatinib** (EGFR/ERBB2 inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-neratinib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: neratinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "ERBB2 expression",
+    "ERBB2 copy number",
+    "EGFR expression",
+    "KRAS mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Soft Tissue",
+     "5.0 (p66)",
+     "0.92",
+     "4.7 (p57)",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Bone",
+     "4.7 (p53)",
+     "1.17",
+     "4.3 (p50)",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Head and Neck",
+     "5.7 (p84)",
+     "2.04",
+     "6.4 (p92)",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Skin",
+     "4.5 (p47)",
+     "1.03",
+     "1.5 (p25)",
+     "no"
+    ],
+    [
+     "Line_E",
+     "CNS/Brain",
+     "4.0 (p33)",
+     "1.07",
+     "4.8 (p59)",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to neratinib** (EGFR/ERBB2 inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-tucatinib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: tucatinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "ERBB2 expression",
+    "ERBB2 copy number",
+    "EGFR expression",
+    "KRAS mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Esophagus/Stomach",
+     "11.8 (p100)",
+     "5.27",
+     "5.1 (p67)",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Ovary/Fallopian Tube",
+     "5.7 (p84)",
+     "1.19",
+     "4.7 (p57)",
+     "no"
+    ],
+    [
+     "Line_C",
+     "CNS/Brain",
+     "4.1 (p36)",
+     "0.74",
+     "3.6 (p40)",
+     "no"
+    ],
+    [
+     "Line_D",
+     "CNS/Brain",
+     "2.9 (p18)",
+     "0.68",
+     "5.4 (p74)",
+     "no"
+    ],
+    [
+     "Line_E",
+     "CNS/Brain",
+     "4.9 (p60)",
+     "0.97",
+     "4.1 (p46)",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to tucatinib** (ERBB2 inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-venetoclax-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: venetoclax",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "BCL2 expression",
+    "BCL2L1 expression",
+    "MCL1 expression",
+    "TP53 mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Peripheral Nervous System",
+     "3.9 (p90)",
+     "4.6 (p13)",
+     "6.9 (p68)",
+     "yes"
+    ],
+    [
+     "Line_B",
+     "Liver",
+     "1.9 (p69)",
+     "7.5 (p92)",
+     "6.8 (p62)",
+     "yes"
+    ],
+    [
+     "Line_C",
+     "Uterus",
+     "1.6 (p62)",
+     "6.7 (p74)",
+     "6.7 (p58)",
+     "yes"
+    ],
+    [
+     "Line_D",
+     "Bowel",
+     "1.2 (p47)",
+     "7.5 (p91)",
+     "6.4 (p36)",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Lung",
+     "0.7 (p33)",
+     "7.2 (p87)",
+     "7.0 (p70)",
+     "yes"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to venetoclax** (BCL2 inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-alpelisib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: alpelisib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "PIK3CA mutation (hotspot or damaging)",
+    "PTEN mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "PIK3CA expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Uterus",
+     "yes",
+     "no",
+     "no",
+     "4.1 (p92)"
+    ],
+    [
+     "Line_B",
+     "Bone",
+     "no",
+     "no",
+     "no",
+     "3.4 (p56)"
+    ],
+    [
+     "Line_C",
+     "Uterus",
+     "no",
+     "yes",
+     "no",
+     "3.1 (p38)"
+    ],
+    [
+     "Line_D",
+     "Bowel",
+     "no",
+     "yes",
+     "yes",
+     "4.1 (p91)"
+    ],
+    [
+     "Line_E",
+     "Lung",
+     "no",
+     "yes",
+     "yes",
+     "3.2 (p47)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to alpelisib** (PI3K-alpha inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-taselisib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: taselisib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "PIK3CA mutation (hotspot or damaging)",
+    "PTEN mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "PIK3CA expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lung",
+     "no",
+     "no",
+     "no",
+     "3.3 (p49)"
+    ],
+    [
+     "Line_B",
+     "Esophagus/Stomach",
+     "yes",
+     "no",
+     "yes",
+     "3.0 (p32)"
+    ],
+    [
+     "Line_C",
+     "Lung",
+     "no",
+     "no",
+     "yes",
+     "2.8 (p17)"
+    ],
+    [
+     "Line_D",
+     "CNS/Brain",
+     "no",
+     "no",
+     "no",
+     "3.0 (p30)"
+    ],
+    [
+     "Line_E",
+     "Lung",
+     "no",
+     "no",
+     "no",
+     "3.2 (p42)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to taselisib** (PI3K-alpha inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-crizotinib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: crizotinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "MET expression",
+    "MET copy number",
+    "ALK expression",
+    "KRAS mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lung",
+     "3.1 (p25)",
+     "0.87",
+     "0.4 (p81)",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Prostate",
+     "6.2 (p78)",
+     "1.26",
+     "0.1 (p64)",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Lung",
+     "4.9 (p47)",
+     "1.05",
+     "0.4 (p81)",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Skin",
+     "1.5 (p15)",
+     "0.98",
+     "1.3 (p90)",
+     "no"
+    ],
+    [
+     "Line_E",
+     "Esophagus/Stomach",
+     "10.0 (p100)",
+     "3.81",
+     "0.0 (p20)",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to crizotinib** (ALK/MET inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-trametinib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: trametinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "BRAF mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "NRAS mutation (hotspot or damaging)",
+    "BRAF expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Head and Neck",
+     "no",
+     "no",
+     "no",
+     "3.0 (p51)"
+    ],
+    [
+     "Line_B",
+     "Bladder/Urinary Tract",
+     "no",
+     "no",
+     "no",
+     "3.0 (p50)"
+    ],
+    [
+     "Line_C",
+     "CNS/Brain",
+     "no",
+     "no",
+     "no",
+     "3.1 (p59)"
+    ],
+    [
+     "Line_D",
+     "Skin",
+     "yes",
+     "no",
+     "no",
+     "3.3 (p68)"
+    ],
+    [
+     "Line_E",
+     "Esophagus/Stomach",
+     "no",
+     "no",
+     "no",
+     "4.2 (p97)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to trametinib** (MEK inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-selumetinib-01",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: selumetinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "BRAF mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "NRAS mutation (hotspot or damaging)",
+    "BRAF expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lung",
+     "no",
+     "yes",
+     "no",
+     "3.7 (p89)"
+    ],
+    [
+     "Line_B",
+     "Skin",
+     "yes",
+     "no",
+     "no",
+     "3.3 (p68)"
+    ],
+    [
+     "Line_C",
+     "Liver",
+     "no",
+     "no",
+     "no",
+     "3.8 (p91)"
+    ],
+    [
+     "Line_D",
+     "Pancreas",
+     "no",
+     "yes",
+     "no",
+     "3.0 (p51)"
+    ],
+    [
+     "Line_E",
+     "Pancreas",
+     "no",
+     "yes",
+     "no",
+     "2.7 (p26)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to selumetinib** (MEK inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-idasanutlin-02",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: idasanutlin",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "TP53 mutation (hotspot or damaging)",
+    "MDM2 expression",
+    "MDM2 copy number",
+    "CDKN1A expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Ovary/Fallopian Tube",
+     "yes",
+     "2.8 (p1)",
+     "1.01",
+     "2.4 (p8)"
+    ],
+    [
+     "Line_B",
+     "Bladder/Urinary Tract",
+     "yes",
+     "4.3 (p40)",
+     "0.99",
+     "7.0 (p83)"
+    ],
+    [
+     "Line_C",
+     "CNS/Brain",
+     "yes",
+     "3.4 (p7)",
+     "1.00",
+     "4.5 (p33)"
+    ],
+    [
+     "Line_D",
+     "Bladder/Urinary Tract",
+     "yes",
+     "4.5 (p45)",
+     "0.97",
+     "6.6 (p76)"
+    ],
+    [
+     "Line_E",
+     "Breast",
+     "no",
+     "6.5 (p89)",
+     "1.60",
+     "6.4 (p71)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to idasanutlin** (MDM2 inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-amg-232-02",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: AMG-232",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "TP53 mutation (hotspot or damaging)",
+    "MDM2 expression",
+    "MDM2 copy number",
+    "CDKN1A expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Bladder/Urinary Tract",
+     "yes",
+     "5.2 (p69)",
+     "1.10",
+     "4.8 (p40)"
+    ],
+    [
+     "Line_B",
+     "Prostate",
+     "yes",
+     "5.5 (p74)",
+     "1.26",
+     "5.6 (p53)"
+    ],
+    [
+     "Line_C",
+     "Breast",
+     "no",
+     "6.5 (p89)",
+     "1.60",
+     "6.4 (p71)"
+    ],
+    [
+     "Line_D",
+     "Lung",
+     "yes",
+     "3.9 (p21)",
+     "0.93",
+     "5.1 (p45)"
+    ],
+    [
+     "Line_E",
+     "Kidney",
+     "yes",
+     "3.1 (p3)",
+     "1.06",
+     "3.1 (p12)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to AMG-232** (MDM2 inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-dabrafenib-02",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: dabrafenib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "BRAF mutation (hotspot or damaging)",
+    "NRAS mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "BRAF expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Ovary/Fallopian Tube",
+     "no",
+     "no",
+     "no",
+     "2.4 (p14)"
+    ],
+    [
+     "Line_B",
+     "Breast",
+     "no",
+     "no",
+     "no",
+     "3.6 (p86)"
+    ],
+    [
+     "Line_C",
+     "Ovary/Fallopian Tube",
+     "no",
+     "no",
+     "no",
+     "2.6 (p24)"
+    ],
+    [
+     "Line_D",
+     "Skin",
+     "yes",
+     "no",
+     "no",
+     "3.5 (p79)"
+    ],
+    [
+     "Line_E",
+     "Breast",
+     "no",
+     "no",
+     "no",
+     "3.1 (p57)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to dabrafenib** (RAF inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-vemurafenib-02",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: vemurafenib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "BRAF mutation (hotspot or damaging)",
+    "NRAS mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "BRAF expression"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Bowel",
+     "no",
+     "no",
+     "yes",
+     "3.1 (p57)"
+    ],
+    [
+     "Line_B",
+     "Pancreas",
+     "no",
+     "no",
+     "yes",
+     "3.0 (p51)"
+    ],
+    [
+     "Line_C",
+     "Bladder/Urinary Tract",
+     "no",
+     "no",
+     "no",
+     "3.2 (p64)"
+    ],
+    [
+     "Line_D",
+     "Uterus",
+     "no",
+     "no",
+     "no",
+     "2.9 (p44)"
+    ],
+    [
+     "Line_E",
+     "Skin",
+     "yes",
+     "no",
+     "no",
+     "3.6 (p84)"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to vemurafenib** (RAF inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-erlotinib-02",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: erlotinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "EGFR mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "EGFR expression",
+    "EGFR copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Ovary/Fallopian Tube",
+     "no",
+     "no",
+     "0.3 (p18)",
+     "1.03"
+    ],
+    [
+     "Line_B",
+     "Pancreas",
+     "no",
+     "yes",
+     "3.5 (p38)",
+     "1.22"
+    ],
+    [
+     "Line_C",
+     "Skin",
+     "no",
+     "no",
+     "1.1 (p23)",
+     "1.20"
+    ],
+    [
+     "Line_D",
+     "Bowel",
+     "no",
+     "yes",
+     "3.8 (p41)",
+     "1.28"
+    ],
+    [
+     "Line_E",
+     "Head and Neck",
+     "no",
+     "no",
+     "6.8 (p95)",
+     "1.23"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to erlotinib** (EGFR inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-gefitinib-02",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: gefitinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "EGFR mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "EGFR expression",
+    "EGFR copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Lung",
+     "no",
+     "yes",
+     "4.9 (p63)",
+     "1.44"
+    ],
+    [
+     "Line_B",
+     "CNS/Brain",
+     "no",
+     "no",
+     "4.5 (p55)",
+     "1.55"
+    ],
+    [
+     "Line_C",
+     "Esophagus/Stomach",
+     "no",
+     "no",
+     "6.8 (p95)",
+     "1.63"
+    ],
+    [
+     "Line_D",
+     "Ovary/Fallopian Tube",
+     "no",
+     "no",
+     "5.3 (p71)",
+     "0.79"
+    ],
+    [
+     "Line_E",
+     "Bowel",
+     "no",
+     "no",
+     "3.7 (p40)",
+     "1.14"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to gefitinib** (EGFR inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-osimertinib-02",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: osimertinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "EGFR mutation (hotspot or damaging)",
+    "KRAS mutation (hotspot or damaging)",
+    "EGFR expression",
+    "EGFR copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Breast",
+     "no",
+     "no",
+     "5.0 (p64)",
+     "1.28"
+    ],
+    [
+     "Line_B",
+     "Bowel",
+     "no",
+     "yes",
+     "0.1 (p9)",
+     "1.38"
+    ],
+    [
+     "Line_C",
+     "Uterus",
+     "no",
+     "no",
+     "4.3 (p50)",
+     "1.07"
+    ],
+    [
+     "Line_D",
+     "Lung",
+     "no",
+     "no",
+     "6.6 (p93)",
+     "1.80"
+    ],
+    [
+     "Line_E",
+     "Pancreas",
+     "no",
+     "yes",
+     "4.9 (p63)",
+     "1.14"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to osimertinib** (EGFR inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-neratinib-02",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: neratinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "ERBB2 expression",
+    "ERBB2 copy number",
+    "EGFR expression",
+    "KRAS mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Prostate",
+     "4.7 (p53)",
+     "0.97",
+     "2.8 (p33)",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Pancreas",
+     "4.2 (p38)",
+     "0.88",
+     "5.3 (p71)",
+     "yes"
+    ],
+    [
+     "Line_C",
+     "Esophagus/Stomach",
+     "6.7 (p96)",
+     "2.47",
+     "6.8 (p95)",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Lung",
+     "4.6 (p50)",
+     "1.01",
+     "5.8 (p82)",
+     "yes"
+    ],
+    [
+     "Line_E",
+     "Kidney",
+     "4.9 (p62)",
+     "1.00",
+     "7.0 (p96)",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to neratinib** (EGFR/ERBB2 inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "drug-tucatinib-02",
+  "group": "drug_response",
+  "title": "# Drug Sensitivity Inference: tucatinib",
+  "context": "You are given molecular features of five anonymized human cancer cell lines from DepMap. Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Cell line",
+    "Lineage",
+    "ERBB2 expression",
+    "ERBB2 copy number",
+    "EGFR expression",
+    "KRAS mutation (hotspot or damaging)"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "Line_A",
+     "Bone",
+     "4.0 (p33)",
+     "0.56",
+     "0.2 (p17)",
+     "no"
+    ],
+    [
+     "Line_B",
+     "Esophagus/Stomach",
+     "4.7 (p53)",
+     "1.05",
+     "6.2 (p89)",
+     "no"
+    ],
+    [
+     "Line_C",
+     "Breast",
+     "11.6 (p100)",
+     "4.20",
+     "0.1 (p7)",
+     "no"
+    ],
+    [
+     "Line_D",
+     "Bone",
+     "4.0 (p34)",
+     "0.56",
+     "0.3 (p18)",
+     "no"
+    ],
+    [
+     "Line_E",
+     "CNS/Brain",
+     "4.9 (p63)",
+     "1.01",
+     "3.9 (p42)",
+     "no"
+    ]
+   ]
+  },
+  "question": "Which cell line is **most sensitive to tucatinib** (ERBB2 inhibitor), i.e. has the lowest dose-response AUC in the PRISM pooled viability screen?",
+  "choice_type": "cell line",
+  "answer_tag": "cell_line",
+  "choices": [
+   "Line_A",
+   "Line_B",
+   "Line_C",
+   "Line_D",
+   "Line_E"
+  ]
+ },
+ {
+  "id": "gene-sox10",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Skin). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "CDX2",
+     "no",
+     "0.0 (p30)",
+     "1.21"
+    ],
+    [
+     "NRAS",
+     "no",
+     "5.3 (p64)",
+     "1.02"
+    ],
+    [
+     "MITF",
+     "no",
+     "5.8 (p96)",
+     "1.78"
+    ],
+    [
+     "SOX2",
+     "no",
+     "4.8 (p90)",
+     "1.17"
+    ],
+    [
+     "SOX10",
+     "no",
+     "6.7 (p94)",
+     "0.90"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "CDX2",
+   "NRAS",
+   "MITF",
+   "SOX2",
+   "SOX10"
+  ]
+ },
+ {
+  "id": "gene-mitf",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Eye). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "CTNNB1",
+     "no",
+     "8.8 (p98)",
+     "0.96"
+    ],
+    [
+     "ESR1",
+     "no",
+     "0.2 (p59)",
+     "0.64"
+    ],
+    [
+     "MITF",
+     "no",
+     "5.9 (p96)",
+     "0.96"
+    ],
+    [
+     "PHOX2B",
+     "no",
+     "0.0 (p65)",
+     "0.91"
+    ],
+    [
+     "FOXA1",
+     "no",
+     "0.3 (p32)",
+     "1.07"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "CTNNB1",
+   "ESR1",
+   "MITF",
+   "PHOX2B",
+   "FOXA1"
+  ]
+ },
+ {
+  "id": "gene-hnf1b",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Prostate). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "CTNNB1",
+     "no",
+     "7.0 (p53)",
+     "1.12"
+    ],
+    [
+     "BRAF",
+     "no",
+     "4.5 (p99)",
+     "1.17"
+    ],
+    [
+     "HNF1B",
+     "no",
+     "4.4 (p93)",
+     "1.51"
+    ],
+    [
+     "ASCL1",
+     "no",
+     "0.1 (p72)",
+     "1.11"
+    ],
+    [
+     "MYOD1",
+     "no",
+     "0.0 (p78)",
+     "0.88"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "CTNNB1",
+   "BRAF",
+   "HNF1B",
+   "ASCL1",
+   "MYOD1"
+  ]
+ },
+ {
+  "id": "gene-irf4",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Lymphoid). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "SOX10",
+     "no",
+     "0.1 (p62)",
+     "1.05"
+    ],
+    [
+     "MYOD1",
+     "no",
+     "0.0 (p78)",
+     "1.10"
+    ],
+    [
+     "IRF4",
+     "no",
+     "7.0 (p97)",
+     "1.05"
+    ],
+    [
+     "PHOX2B",
+     "no",
+     "0.0 (p65)",
+     "0.87"
+    ],
+    [
+     "BRAF",
+     "no",
+     "5.4 (p100)",
+     "1.11"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "SOX10",
+   "MYOD1",
+   "IRF4",
+   "PHOX2B",
+   "BRAF"
+  ]
+ },
+ {
+  "id": "gene-myb",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Myeloid). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "ESR1",
+     "no",
+     "0.4 (p76)",
+     "1.25"
+    ],
+    [
+     "SOX2",
+     "no",
+     "0.1 (p42)",
+     "1.26"
+    ],
+    [
+     "MYB",
+     "no",
+     "7.7 (p99)",
+     "1.25"
+    ],
+    [
+     "CTNNB1",
+     "no",
+     "6.7 (p41)",
+     "1.26"
+    ],
+    [
+     "SPI1",
+     "no",
+     "8.3 (p100)",
+     "0.96"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "ESR1",
+   "SOX2",
+   "MYB",
+   "CTNNB1",
+   "SPI1"
+  ]
+ },
+ {
+  "id": "gene-tp63",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Cervix). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "TP63",
+     "no",
+     "6.5 (p97)",
+     "1.48"
+    ],
+    [
+     "KRAS",
+     "no",
+     "3.8 (p38)",
+     "1.28"
+    ],
+    [
+     "ESR1",
+     "no",
+     "3.4 (p98)",
+     "0.96"
+    ],
+    [
+     "HNF1B",
+     "no",
+     "0.0 (p52)",
+     "1.17"
+    ],
+    [
+     "TCF7L2",
+     "no",
+     "3.2 (p47)",
+     "0.94"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "TP63",
+   "KRAS",
+   "ESR1",
+   "HNF1B",
+   "TCF7L2"
+  ]
+ },
+ {
+  "id": "gene-pax8",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Ovary/Fallopian Tube). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "TP63",
+     "no",
+     "1.0 (p73)",
+     "1.27"
+    ],
+    [
+     "MYB",
+     "no",
+     "0.2 (p11)",
+     "0.79"
+    ],
+    [
+     "NRAS",
+     "no",
+     "7.0 (p99)",
+     "1.91"
+    ],
+    [
+     "MITF",
+     "no",
+     "0.9 (p26)",
+     "0.85"
+    ],
+    [
+     "PAX8",
+     "no",
+     "6.8 (p95)",
+     "1.58"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "TP63",
+   "MYB",
+   "NRAS",
+   "MITF",
+   "PAX8"
+  ]
+ },
+ {
+  "id": "gene-foxa1",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Breast). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "TP63",
+     "no",
+     "0.4 (p62)",
+     "1.02"
+    ],
+    [
+     "TFAP2C",
+     "no",
+     "7.2 (p100)",
+     "2.61"
+    ],
+    [
+     "SOX10",
+     "no",
+     "0.0 (p44)",
+     "0.77"
+    ],
+    [
+     "FOXA1",
+     "no",
+     "6.5 (p98)",
+     "1.28"
+    ],
+    [
+     "GATA3",
+     "no",
+     "4.1 (p87)",
+     "1.44"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "TP63",
+   "TFAP2C",
+   "SOX10",
+   "FOXA1",
+   "GATA3"
+  ]
+ },
+ {
+  "id": "gene-mycn",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Lung). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "MYOD1",
+     "no",
+     "0.1 (p95)",
+     "0.94"
+    ],
+    [
+     "SOX2",
+     "no",
+     "0.1 (p35)",
+     "0.97"
+    ],
+    [
+     "ASCL1",
+     "no",
+     "5.0 (p97)",
+     "0.95"
+    ],
+    [
+     "MYCN",
+     "no",
+     "5.2 (p95)",
+     "1.57"
+    ],
+    [
+     "IRF4",
+     "no",
+     "0.0 (p38)",
+     "1.25"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "MYOD1",
+   "SOX2",
+   "ASCL1",
+   "MYCN",
+   "IRF4"
+  ]
+ },
+ {
+  "id": "gene-sox2",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Lung). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "TFAP2C",
+     "no",
+     "3.6 (p74)",
+     "1.24"
+    ],
+    [
+     "MYOD1",
+     "no",
+     "0.1 (p93)",
+     "0.76"
+    ],
+    [
+     "SOX2",
+     "no",
+     "0.6 (p59)",
+     "2.60"
+    ],
+    [
+     "BRAF",
+     "no",
+     "2.9 (p39)",
+     "0.76"
+    ],
+    [
+     "MYCN",
+     "no",
+     "0.3 (p67)",
+     "0.74"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "TFAP2C",
+   "MYOD1",
+   "SOX2",
+   "BRAF",
+   "MYCN"
+  ]
+ },
+ {
+  "id": "gene-ctnnb1",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Bowel). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "MYCN",
+     "no",
+     "2.8 (p91)",
+     "1.08"
+    ],
+    [
+     "IRF4",
+     "no",
+     "0.1 (p57)",
+     "0.66"
+    ],
+    [
+     "PHOX2B",
+     "no",
+     "0.0 (p65)",
+     "0.76"
+    ],
+    [
+     "CTNNB1",
+     "no",
+     "7.8 (p87)",
+     "0.98"
+    ],
+    [
+     "MYOD1",
+     "no",
+     "0.0 (p78)",
+     "1.03"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "MYCN",
+   "IRF4",
+   "PHOX2B",
+   "CTNNB1",
+   "MYOD1"
+  ]
+ },
+ {
+  "id": "gene-kras",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Pancreas). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "TFAP2C",
+     "no",
+     "0.1 (p24)",
+     "1.44"
+    ],
+    [
+     "HNF1B",
+     "no",
+     "0.0 (p52)",
+     "0.86"
+    ],
+    [
+     "KRAS",
+     "yes",
+     "4.3 (p68)",
+     "0.90"
+    ],
+    [
+     "SOX2",
+     "no",
+     "0.0 (p17)",
+     "0.90"
+    ],
+    [
+     "FOXA1",
+     "no",
+     "3.8 (p82)",
+     "0.89"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "TFAP2C",
+   "HNF1B",
+   "KRAS",
+   "SOX2",
+   "FOXA1"
+  ]
+ },
+ {
+  "id": "gene-nras",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Peripheral Nervous System). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "NRAS",
+     "yes",
+     "5.5 (p74)",
+     "1.04"
+    ],
+    [
+     "CDX2",
+     "no",
+     "0.0 (p44)",
+     "1.02"
+    ],
+    [
+     "ERBB2",
+     "no",
+     "2.2 (p12)",
+     "1.00"
+    ],
+    [
+     "ASCL1",
+     "no",
+     "4.0 (p97)",
+     "1.03"
+    ],
+    [
+     "TP63",
+     "no",
+     "0.1 (p26)",
+     "1.02"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "NRAS",
+   "CDX2",
+   "ERBB2",
+   "ASCL1",
+   "TP63"
+  ]
+ },
+ {
+  "id": "gene-braf",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Skin). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "SPI1",
+     "no",
+     "0.5 (p89)",
+     "0.61"
+    ],
+    [
+     "PHOX2B",
+     "no",
+     "0.0 (p82)",
+     "0.81"
+    ],
+    [
+     "MYOD1",
+     "no",
+     "0.0 (p78)",
+     "0.61"
+    ],
+    [
+     "BRAF",
+     "yes",
+     "3.7 (p88)",
+     "1.57"
+    ],
+    [
+     "TCF7L2",
+     "no",
+     "3.4 (p57)",
+     "0.83"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "SPI1",
+   "PHOX2B",
+   "MYOD1",
+   "BRAF",
+   "TCF7L2"
+  ]
+ },
+ {
+  "id": "gene-pik3ca",
+  "group": "which_gene",
+  "title": "# Selective Dependency Inference",
+  "context": "You are given molecular features of five genes in one anonymized human cancer cell line from DepMap (lineage: Breast). Expression is log2(TPM+1) with its percentile across ~1,100 DepMap cell lines in parentheses. Copy number is relative (1.0 = neutral, higher = gain/amplification, lower = loss).",
+  "table": {
+   "columns": [
+    "Gene",
+    "Hotspot mutation",
+    "Expression",
+    "Copy number"
+   ],
+   "align": [
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   "rows": [
+    [
+     "SOX2",
+     "no",
+     "2.1 (p74)",
+     "1.07"
+    ],
+    [
+     "MYB",
+     "no",
+     "4.7 (p90)",
+     "1.07"
+    ],
+    [
+     "TCF7L2",
+     "no",
+     "4.0 (p83)",
+     "1.11"
+    ],
+    [
+     "BRAF",
+     "no",
+     "3.3 (p72)",
+     "1.12"
+    ],
+    [
+     "PIK3CA",
+     "yes",
+     "2.8 (p17)",
+     "1.07"
+    ]
+   ]
+  },
+  "question": "Which of these genes is this cell line **most dependent on** (most negative gene effect in a genome-wide CRISPR knockout screen)?",
+  "choice_type": "gene",
+  "answer_tag": "gene",
+  "choices": [
+   "SOX2",
+   "MYB",
+   "TCF7L2",
+   "BRAF",
+   "PIK3CA"
+  ]
+ }
+]
