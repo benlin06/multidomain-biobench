@@ -10,7 +10,8 @@ data from one area. Every question is asked in a fresh conversation and graded b
 | [`microbiome`](tasks/microbiome/expected_behavior.md) | 16,802 | Classifies a stool microbiome profile as one of five health states |
 | [`bioacoustics`](tasks/bioacoustics/expected_behavior.md) | 639 | Reads insect sound spectrograms and names the caller, counts callers, or estimates temperature and region |
 
-Results so far are in [results/](results/README.md).
+Results so far, with one comparison table for all four tasks, are in [results/](results/README.md).
+How each task is graded is in [grader/rubric.md](grader/rubric.md).
 
 ## Layout
 
@@ -23,17 +24,20 @@ Results so far are in [results/](results/README.md).
     scripts/                    run_tasks.py, run_grader.py, reproduce_results.sh
     results/<model>/            raw_outputs.jsonl, summary.json; results/comparison.csv
 
-## Run (Python 3.9+, no installs)
+## Run (Python 3.9+; `pip install pandas` for the bioacoustics scores)
 
     python3 scripts/run_tasks.py --check
     export OPENAI_API_KEY=...
     python3 scripts/run_tasks.py --model MODEL --base-url URL
     python3 scripts/run_grader.py
 
-`run_tasks.py` covers epigenetics, cancer dependency and microbiome, and works with any
-OpenAI-compatible endpoint. Bioacoustics needs images, so it has its own runner
-(`scripts/run_bioacoustics.py`) and graders (`grader/grade_bioacoustics_*.py`). By default it asks 50 microbiome
-profiles per class (250 total); `--microbiome-per-class 0` asks all 16,802.
+`run_tasks.py` asks all four tasks through any OpenAI-compatible endpoint, and `run_grader.py`
+grades all four. By default it asks 50 microbiome profiles per class (250 total);
+`--microbiome-per-class 0` asks all 16,802.
+
+Bioacoustics: the spectrogram images are not in this repo, so only its 50 no-image cases run
+unless you put the images in `tasks/bioacoustics/<set>/images/`. Its scores are tables of
+several measures, each on its own row of `results/comparison.csv`, not one accuracy.
 
 ## Limits
 

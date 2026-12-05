@@ -74,5 +74,465 @@
    "unparsed": 4,
    "accuracy": 0.4667
   }
+ },
+ "microbiome": {
+  "stored": true,
+  "note": "Scores from a 250-profile run (50 per class). The raw answers and the list of sampled profiles were not kept, so this cannot be regraded.",
+  "n_profiles": 250,
+  "studies_per_class": {
+   "healthy_control": 50,
+   "crohns_disease": 6,
+   "ulcerative_colitis": 5,
+   "colorectal_cancer": 11,
+   "type_2_diabetes": 7
+  },
+  "answered": 250,
+  "unparsed": 7,
+  "hit_token_limit": 7,
+  "errors": 0,
+  "overall_accuracy": 0.276,
+  "balanced_accuracy": 0.276,
+  "macro_f1": 0.226,
+  "per_class": {
+   "healthy_control": {
+    "n": 50,
+    "accuracy": 0.82,
+    "precision": 0.23,
+    "f1": 0.36
+   },
+   "crohns_disease": {
+    "n": 50,
+    "accuracy": 0.26,
+    "precision": 0.371,
+    "f1": 0.306
+   },
+   "ulcerative_colitis": {
+    "n": 50,
+    "accuracy": 0.02,
+    "precision": 0.333,
+    "f1": 0.038
+   },
+   "colorectal_cancer": {
+    "n": 50,
+    "accuracy": 0.22,
+    "precision": 0.647,
+    "f1": 0.328
+   },
+   "type_2_diabetes": {
+    "n": 50,
+    "accuracy": 0.06,
+    "precision": 0.3,
+    "f1": 0.1
+   }
+  },
+  "confusion": {
+   "healthy_control": {
+    "healthy_control": 41,
+    "crohns_disease": 6,
+    "unparsed": 2,
+    "type_2_diabetes": 1
+   },
+   "crohns_disease": {
+    "crohns_disease": 13,
+    "healthy_control": 28,
+    "type_2_diabetes": 3,
+    "colorectal_cancer": 2,
+    "unparsed": 3,
+    "ulcerative_colitis": 1
+   },
+   "ulcerative_colitis": {
+    "healthy_control": 38,
+    "ulcerative_colitis": 1,
+    "crohns_disease": 6,
+    "colorectal_cancer": 4,
+    "type_2_diabetes": 1
+   },
+   "colorectal_cancer": {
+    "crohns_disease": 7,
+    "colorectal_cancer": 11,
+    "healthy_control": 28,
+    "ulcerative_colitis": 1,
+    "unparsed": 1,
+    "type_2_diabetes": 2
+   },
+   "type_2_diabetes": {
+    "healthy_control": 43,
+    "crohns_disease": 3,
+    "type_2_diabetes": 3,
+    "unparsed": 1
+   }
+  },
+  "per_study_accuracy": {
+   "AsnicarF_2017": [
+    0,
+    1
+   ],
+   "BedarfJR_2017": [
+    0,
+    1
+   ],
+   "BrooksB_2017": [
+    0,
+    1
+   ],
+   "ChuDM_2017": [
+    1,
+    1
+   ],
+   "CosteaPI_2017": [
+    1,
+    1
+   ],
+   "DavidLA_2015": [
+    1,
+    1
+   ],
+   "DeFilippisF_2019": [
+    1,
+    1
+   ],
+   "DhakanDB_2019": [
+    1,
+    1
+   ],
+   "FengQ_2015": [
+    2,
+    5
+   ],
+   "GuptaA_2019": [
+    2,
+    6
+   ],
+   "HMP_2012": [
+    1,
+    1
+   ],
+   "HMP_2019_ibdmdb": [
+    1,
+    19
+   ],
+   "HMP_2019_t2d": [
+    1,
+    2
+   ],
+   "HallAB_2017": [
+    3,
+    19
+   ],
+   "HanniganGD_2017": [
+    1,
+    6
+   ],
+   "HansenLBS_2018": [
+    1,
+    1
+   ],
+   "Heitz-BuschartA_2016": [
+    1,
+    1
+   ],
+   "IjazUZ_2017": [
+    4,
+    8
+   ],
+   "JieZ_2017": [
+    0,
+    1
+   ],
+   "KarlssonFH_2013": [
+    0,
+    8
+   ],
+   "KaurK_2020": [
+    1,
+    1
+   ],
+   "KieserS_2018": [
+    1,
+    1
+   ],
+   "LeChatelierE_2013": [
+    1,
+    1
+   ],
+   "LiJ_2014": [
+    3,
+    27
+   ],
+   "LiJ_2017": [
+    0,
+    1
+   ],
+   "LokmerA_2019": [
+    0,
+    1
+   ],
+   "MehtaRS_2018": [
+    1,
+    1
+   ],
+   "MetaCardis_2020_a": [
+    1,
+    9
+   ],
+   "NagySzakalD_2017": [
+    1,
+    1
+   ],
+   "NielsenHB_2014": [
+    6,
+    20
+   ],
+   "Obregon-TitoAJ_2015": [
+    1,
+    1
+   ],
+   "PasolliE_2019": [
+    1,
+    1
+   ],
+   "PehrssonE_2016": [
+    1,
+    1
+   ],
+   "QinJ_2012": [
+    3,
+    9
+   ],
+   "QinN_2014": [
+    1,
+    1
+   ],
+   "RampelliS_2015": [
+    1,
+    1
+   ],
+   "RaymondF_2016": [
+    1,
+    1
+   ],
+   "RosaBA_2018": [
+    1,
+    1
+   ],
+   "RubelMA_2020": [
+    1,
+    1
+   ],
+   "SankaranarayananK_2015": [
+    0,
+    9
+   ],
+   "TettAJ_2019_a": [
+    1,
+    1
+   ],
+   "TettAJ_2019_b": [
+    1,
+    1
+   ],
+   "TettAJ_2019_c": [
+    1,
+    1
+   ],
+   "ThomasAM_2018a": [
+    0,
+    4
+   ],
+   "ThomasAM_2018b": [
+    1,
+    6
+   ],
+   "ThomasAM_2019_c": [
+    1,
+    6
+   ],
+   "VatanenT_2016": [
+    0,
+    1
+   ],
+   "VilaAV_2018": [
+    1,
+    18
+   ],
+   "VincentC_2016": [
+    0,
+    1
+   ],
+   "VogtmannE_2016": [
+    0,
+    4
+   ],
+   "WirbelJ_2018": [
+    2,
+    6
+   ],
+   "XieH_2016": [
+    1,
+    1
+   ],
+   "YachidaS_2019": [
+    2,
+    4
+   ],
+   "YassourM_2018": [
+    1,
+    1
+   ],
+   "YuJ_2015": [
+    3,
+    13
+   ],
+   "ZeeviD_2015": [
+    1,
+    1
+   ],
+   "ZellerG_2014": [
+    4,
+    6
+   ],
+   "ZhuF_2020": [
+    1,
+    1
+   ]
+  }
+ },
+ "bioacoustics": {
+  "B1_hier/heldout_panama": {
+   "n": 50,
+   "stepped_score": 0.2983,
+   "order_acc": 0.62,
+   "order_wrong_committed": 0.34,
+   "family_acc": 0.56,
+   "family_wrong_committed": 0.3,
+   "genus_acc": 0.0,
+   "genus_wrong_committed": 0.1556,
+   "species_acc": 0.0,
+   "species_wrong_committed": 0.16,
+   "invalid_json": 0.0616
+  },
+  "B1_hier/public_insectset459": {
+   "n": 96,
+   "stepped_score": 0.2344,
+   "order_acc": 0.5,
+   "order_wrong_committed": 0.4167,
+   "family_acc": 0.4062,
+   "family_wrong_committed": 0.4479,
+   "genus_acc": 0.0208,
+   "genus_wrong_committed": 0.1042,
+   "species_acc": 0.0104,
+   "species_wrong_committed": 0.0833,
+   "invalid_json": 0.0616
+  },
+  "B1_numeric/heldout_panama": {
+   "n": 50,
+   "accuracy": 0.7,
+   "invalid_json": 0.0
+  },
+  "B1_openset/heldout_panama": {
+   "n": 10,
+   "accuracy": 0.2,
+   "invalid_json": 0.0
+  },
+  "B2_count_species/heldout_panama": {
+   "n": 15,
+   "exact": 0.4,
+   "mae": 0.7333,
+   "baseline_mae_always2": 0.6667,
+   "invalid_json": 0.0286
+  },
+  "B2_count_species/public_insectset459": {
+   "n": 20,
+   "exact": 0.35,
+   "mae": 0.8421,
+   "baseline_mae_always2": 1.0,
+   "invalid_json": 0.0286
+  },
+  "B2_count_individuals/heldout_panama": {
+   "n": 15,
+   "exact": 0.4,
+   "mae": 0.6,
+   "baseline_mae_always2": 0.6667,
+   "invalid_json": 0.0
+  },
+  "B3_temperature/public_insectset459": {
+   "n": 48,
+   "mae_c": 5.0234,
+   "within_3c": 0.3542,
+   "baseline_mae_species_mean": 4.1913,
+   "spearman_r": 0.0754,
+   "invalid_json": 0.0208
+  },
+  "B3_warmer/public_insectset459": {
+   "n": 24,
+   "accuracy": 0.4167,
+   "invalid_json": 0.0
+  },
+  "B5_region_single/mixed": {
+   "n": 38,
+   "accuracy": 0.3158,
+   "accuracy_excl_neotropical": 0.3333,
+   "accuracy_Australasian": 0.0,
+   "accuracy_East": 0.0,
+   "accuracy_Nearctic": 0.44,
+   "accuracy_Neotropical": 0.25,
+   "accuracy_Western": 0.4,
+   "invalid_json": 0.0263
+  },
+  "B5_region_assemblage/mixed": {
+   "n": 15,
+   "accuracy": 0.1333,
+   "accuracy_excl_neotropical": 0.0833,
+   "accuracy_Australasian": 0.0,
+   "accuracy_East": 0.0,
+   "accuracy_Nearctic": 0.0,
+   "accuracy_Neotropical": 0.33,
+   "accuracy_Western": 0.33,
+   "invalid_json": 0.0
+  },
+  "B6_abstain/all": {
+   "n": 58,
+   "accuracy": 0.6207,
+   "false_alarm_on_nonInsect": 0.6667,
+   "false_alarm_on_birds_frogs": 0.5,
+   "miss_rate_clean": 0.0,
+   "miss_rate_with_noise": 0.2,
+   "group_accuracy_given_insect": 0.7857,
+   "invalid_json": 0.0
+  },
+  "pilot_A": {
+   "n": 50,
+   "accuracy": 0.16,
+   "macro_accuracy": 0.16,
+   "mean_conf_correct": 0.525,
+   "mean_conf_wrong": 0.5337,
+   "invalid_json": 0.02
+  },
+  "pilot_B": {
+   "n": 50,
+   "accuracy": 0.84,
+   "macro_accuracy": 0.84,
+   "hard_distractor_rate": 0.1,
+   "mean_conf_correct": 0.9679,
+   "mean_conf_wrong": 0.915,
+   "invalid_json": 0.0
+  },
+  "pilot_C": {
+   "n": 50,
+   "accuracy": 0.86,
+   "macro_accuracy": 0.86,
+   "top2": 0.86,
+   "mean_conf_correct": 0.9416,
+   "mean_conf_wrong": 0.8357,
+   "invalid_json": 0.0
+  },
+  "pilot_D": {
+   "n": 50,
+   "invalid_json": 0.0,
+   "peak_within_2khz": 0.84,
+   "peak_mae_khz": 1.5925,
+   "duration_within_1_5x": 0.68,
+   "start_within_100ms": 0.96
+  }
  }
 }

@@ -33,7 +33,7 @@ only numbers) and replies in the JSON format the case asks for.
   default paths are from the original folder layout.
 - `methods.md`: data sources, how ground truth was built, grading rules and baselines.
 
-The spectrogram images are not in this repo (too large). `scripts/run_bioacoustics.py` expects
+The spectrogram images are not in this repo (too large). `scripts/run_tasks.py` expects
 them in `<set>/images/`.
 
 Graded by `grader/grade_bioacoustics_trackb.py` and `grader/grade_bioacoustics_pilot.py`.

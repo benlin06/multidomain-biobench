@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Ask a model every task and save its raw answers. Standard library only.
+"""Ask a model every task (all four) and save its raw answers. Standard library only.
 
   python3 scripts/run_tasks.py --check                      (validate tasks, no model call)
   python3 scripts/run_tasks.py --model NAME --base-url URL  (key in OPENAI_API_KEY)
 
 Writes results/<model>/raw_outputs.jsonl; finished items are skipped on rerun.
+Bioacoustics cases that need spectrogram images are skipped unless the images are in
+tasks/bioacoustics/<set>/images/ (they are not in this repo), and need a model that accepts images.
 """
-import argparse, csv, gzip, json, os, random, sys, time, urllib.error, urllib.request
+import argparse, base64, csv, gzip, json, os, random, re, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -46,21 +48,55 @@ def load_microbiome(per_class, seed=0):
                        "prompt": prompt + "\n\n" + json.dumps(p["profile"])}
 
 
+def load_bioacoustics():
+    """Both sets. `prompt.md` holds the system prompts: `## <system_id>` then a fenced block."""
+    d = TASKS / "bioacoustics"
+    text = (d / "prompt.md").read_text(encoding="utf-8")
+    systems = {m.group(1): m.group(2) for m in re.finditer(r"^## (\S+)\n.*?```\n(.*?)\n```", text, re.S | re.M)}
+    skipped = 0
+    for set_dir in sorted(p for p in d.iterdir() if (p / "input.jsonl").exists()):
+        for line in (set_dir / "input.jsonl").read_text(encoding="utf-8").splitlines():
+            c = json.loads(line)
+            images = [set_dir / "images" / n for n in c.get("images") or []]
+            if not all(p.exists() for p in images):
+                skipped += 1
+                continue
+            yield {"task": "bioacoustics", "id": c["case_id"], "prompt": c["prompt"],
+                   "system": systems[c["system_id"]], "images": images}
+    if skipped:
+        print(f"bioacoustics: skipped {skipped} cases whose images are not in tasks/bioacoustics/<set>/images/")
+
+
 def load(tasks, per_class):
     items = []
     for name in tasks:
         if name == "microbiome":
             items += load_microbiome(per_class)
-        elif (TASKS / name / "input.json").exists():
-            items += load_table_task(name)
+        elif name == "bioacoustics":
+            items += load_bioacoustics()
         else:
-            print(f"skipping {name}: it has its own runner, scripts/run_bioacoustics.py")
+            items += load_table_task(name)
     return items
 
 
-def call(model, base_url, key, text, max_tokens):
+def messages(item):
+    """One user message; with images, each is preceded by `Image k:` and the question comes last."""
+    if not item.get("images"):
+        content = item["prompt"]
+    else:
+        content = []
+        for k, path in enumerate(item["images"], 1):
+            data = base64.b64encode(path.read_bytes()).decode()
+            content += [{"type": "text", "text": f"Image {k}:"},
+                        {"type": "image_url", "image_url": {"url": "data:image/png;base64," + data}}]
+        content.append({"type": "text", "text": item["prompt"]})
+    system = [{"role": "system", "content": item["system"]}] if item.get("system") else []
+    return system + [{"role": "user", "content": content}]
+
+
+def call(model, base_url, key, item, max_tokens):
     body = json.dumps({"model": model, "temperature": 0, "max_tokens": max_tokens,
-                       "messages": [{"role": "user", "content": text}]}).encode()
+                       "messages": messages(item)}).encode()
     error = ""
     for attempt in range(5):
         req = urllib.request.Request(base_url.rstrip("/") + "/chat/completions", data=body,
@@ -109,7 +145,7 @@ def main():
     def one(it):
         try:
             return {"task": it["task"], "id": it["id"], "model": args.model,
-                    "response": call(args.model, args.base_url, key, it["prompt"], args.max_tokens)}
+                    "response": call(args.model, args.base_url, key, it, args.max_tokens)}
         except RuntimeError as e:
             print(f"  failed {it['task']}/{it['id']}: {e}")
 
