@@ -66,5 +66,6 @@ reported on its own row. How the answer key was built is in `tasks/bioacoustics/
 
 ## Output
 
-`results/<model>/summary.json` per model, and `results/comparison.csv` with one row per model,
-task, subset and measure.
+`results/<model>/summary.json` has every measure for that model. `results/comparison.csv` has one
+row per model, task and subset; for bioacoustics that is the headline measure of each sub-task
+(the first one listed under Reported above; for B2, the exact-match rate) plus the composite.

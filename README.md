@@ -37,7 +37,8 @@ grades all four. By default it asks 50 microbiome profiles per class (250 total)
 
 Bioacoustics: the spectrogram images are not in this repo, so only its 50 no-image cases run
 unless you put the images in `tasks/bioacoustics/<set>/images/`. Its scores are tables of
-several measures, each on its own row of `results/comparison.csv`, not one accuracy.
+several measures, not one accuracy: `results/comparison.csv` has one headline score per sub-task,
+and `results/<model>/summary.json` has all of them.
 
 ## Limits
 

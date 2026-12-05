@@ -7,7 +7,8 @@ Writes results/<model>/summary.json and results/comparison.csv (one row per mode
 and measure). An answer that cannot be parsed counts as wrong.
 
 - Epigenetics, cancer dependency, microbiome: accuracy, overall and per track or class.
-- Bioacoustics (needs pandas; skipped without it): one row per sub-task and measure.
+- Bioacoustics (needs pandas; skipped without it): one headline measure per sub-task in
+  comparison.csv, every measure in summary.json.
 - Two stored files per model are copied into both outputs and marked `stored`, because this
   script cannot rebuild them: microbiome_stored_summary.json (a run whose raw answers were not
   kept) and bioacoustics_stored_composite.json (the bioacoustics composite score).
@@ -60,6 +61,11 @@ def summarize(path, keys):
 
 
 BIO_SETS = {"trackb_v0": grade_bioacoustics_trackb, "pilot_v0": grade_bioacoustics_pilot}
+
+
+# comparison.csv gets one headline measure per bioacoustics sub-task (the first of these it has);
+# every measure is in results/<model>/summary.json.
+BIO_HEADLINE = ["stepped_score", "accuracy", "exact", "within_3c", "peak_within_2khz"]
 
 
 def bio_case_ids():
@@ -121,16 +127,13 @@ def main():
             if bio:
                 summary["bioacoustics"] = bio
             for subset, measures in bio.items():
-                for measure, value in measures.items():
-                    if measure != "n":
-                        rows.append([model, "bioacoustics", subset, measure, value, measures["n"], "", "", "graded"])
+                measure = next(m for m in BIO_HEADLINE if m in measures)
+                rows.append([model, "bioacoustics", subset, measure, measures[measure], measures["n"], "", "", "graded"])
         stored = path.parent / "bioacoustics_stored_composite.json"
         if stored.exists():
             c = json.loads(stored.read_text(encoding="utf-8"))
             summary.setdefault("bioacoustics", {})["composite"] = {"stored": True, **c}
             rows.append([model, "bioacoustics", "composite", "composite_0_100", c["composite_0_100"], "", "", "", "stored"])
-            for it in c["items"]:
-                rows.append([model, "bioacoustics", "composite: " + it["item"], "skill", it["skill"], "", "", "", "stored"])
         (path.parent / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
     with open(ROOT / "results" / "comparison.csv", "w", newline="") as f:
         w = csv.writer(f)

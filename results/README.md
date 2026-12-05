@@ -1,6 +1,7 @@
 # Results
 
-Every model has one folder with the same files, and `comparison.csv` holds every score.
+Every model has one folder with the same files, and `comparison.csv` compares them on all four
+tasks.
 
 ## Comparison
 
@@ -33,7 +34,8 @@ microbiome. Answers that could not be read count as wrong.
 
 ## Bioacoustics detail
 
-639 cases per model (439 Track B, 200 pilot). All measures are in `comparison.csv`.
+639 cases per model (439 Track B, 200 pilot). `comparison.csv` has one headline
+score per sub-task; every measure is in each model's `summary.json`.
 
 | Measure | kimi-k3.1-pro | glm | deepseek-v4.1-flash |
 |---|---:|---:|---:|
@@ -51,7 +53,8 @@ microbiome. Answers that could not be read count as wrong.
 
 ## Files
 
-- `comparison.csv`: every score, one row per model, task, subset and measure. Columns: `model`,
+- `comparison.csv`: one row per model, task and subset. Bioacoustics has one headline measure
+  per sub-task plus the composite. Columns: `model`,
   `task`, `subset`, `measure`, `value`, `n`, `correct`, `unparsed`, `source` (`graded` from the
   raw answers, or `stored`). Written by `scripts/run_grader.py`.
 - `<model>/raw_outputs.jsonl`: every answer the model gave, one per line: `task`, `id`, `model`,
