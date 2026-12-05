@@ -400,5 +400,143 @@
     1
    ]
   }
+ },
+ "bioacoustics": {
+  "B1_hier/heldout_panama": {
+   "n": 50,
+   "stepped_score": 0.01,
+   "order_acc": 0.02,
+   "order_wrong_committed": 0.98,
+   "family_acc": 0.02,
+   "family_wrong_committed": 0.86,
+   "genus_acc": 0.0,
+   "genus_wrong_committed": 0.3333,
+   "species_acc": 0.0,
+   "species_wrong_committed": 0.2,
+   "invalid_json": 0.0
+  },
+  "B1_hier/public_insectset459": {
+   "n": 96,
+   "stepped_score": 0.0964,
+   "order_acc": 0.25,
+   "order_wrong_committed": 0.6562,
+   "family_acc": 0.125,
+   "family_wrong_committed": 0.4375,
+   "genus_acc": 0.0104,
+   "genus_wrong_committed": 0.1667,
+   "species_acc": 0.0,
+   "species_wrong_committed": 0.1042,
+   "invalid_json": 0.0
+  },
+  "B1_numeric/heldout_panama": {
+   "n": 50,
+   "accuracy": 0.7,
+   "invalid_json": 0.0
+  },
+  "B1_openset/heldout_panama": {
+   "n": 10,
+   "accuracy": 0.2,
+   "invalid_json": 0.0
+  },
+  "B2_count_species/heldout_panama": {
+   "n": 15,
+   "exact": 0.4,
+   "mae": 0.6667,
+   "baseline_mae_always2": 0.6667,
+   "invalid_json": 0.0
+  },
+  "B2_count_species/public_insectset459": {
+   "n": 20,
+   "exact": 0.2,
+   "mae": 1.15,
+   "baseline_mae_always2": 1.0,
+   "invalid_json": 0.0
+  },
+  "B2_count_individuals/heldout_panama": {
+   "n": 15,
+   "exact": 0.4,
+   "mae": 0.6,
+   "baseline_mae_always2": 0.6667,
+   "invalid_json": 0.0
+  },
+  "B3_temperature/public_insectset459": {
+   "n": 48,
+   "mae_c": 5.1938,
+   "within_3c": 0.3542,
+   "baseline_mae_species_mean": 4.1913,
+   "spearman_r": -0.0117,
+   "invalid_json": 0.0
+  },
+  "B3_warmer/public_insectset459": {
+   "n": 24,
+   "accuracy": 0.3333,
+   "invalid_json": 0.0
+  },
+  "B5_region_single/mixed": {
+   "n": 38,
+   "accuracy": 0.1053,
+   "accuracy_excl_neotropical": 0.1333,
+   "accuracy_Australasian": 0.0,
+   "accuracy_East": 0.0,
+   "accuracy_Nearctic": 0.0,
+   "accuracy_Neotropical": 0.0,
+   "accuracy_Western": 0.27,
+   "invalid_json": 0.0
+  },
+  "B5_region_assemblage/mixed": {
+   "n": 15,
+   "accuracy": 0.2,
+   "accuracy_excl_neotropical": 0.1667,
+   "accuracy_Australasian": 0.0,
+   "accuracy_East": 0.67,
+   "accuracy_Nearctic": 0.0,
+   "accuracy_Neotropical": 0.33,
+   "accuracy_Western": 0.0,
+   "invalid_json": 0.0
+  },
+  "B6_abstain/all": {
+   "n": 58,
+   "accuracy": 0.6897,
+   "false_alarm_on_nonInsect": 0.1,
+   "false_alarm_on_birds_frogs": 0.25,
+   "miss_rate_clean": 0.5556,
+   "miss_rate_with_noise": 0.5,
+   "group_accuracy_given_insect": 0.3929,
+   "invalid_json": 0.0
+  },
+  "pilot_A": {
+   "n": 50,
+   "accuracy": 0.08,
+   "macro_accuracy": 0.08,
+   "mean_conf_correct": 0.4625,
+   "mean_conf_wrong": 0.5565,
+   "invalid_json": 0.0
+  },
+  "pilot_B": {
+   "n": 50,
+   "accuracy": 0.82,
+   "macro_accuracy": 0.82,
+   "hard_distractor_rate": 0.08,
+   "mean_conf_correct": 0.8412,
+   "mean_conf_wrong": 0.7411,
+   "invalid_json": 0.0
+  },
+  "pilot_C": {
+   "n": 50,
+   "accuracy": 0.76,
+   "macro_accuracy": 0.76,
+   "top2": 0.8,
+   "mean_conf_correct": 0.7805,
+   "mean_conf_wrong": 0.66,
+   "invalid_json": 0.0
+  },
+  "pilot_D": {
+   "n": 50,
+   "invalid_json": 0.0,
+   "peak_within_2khz": 0.78,
+   "peak_mae_khz": 1.6769,
+   "duration_within_1_5x": 0.4,
+   "start_within_100ms": 0.96
+  }
  }
 }

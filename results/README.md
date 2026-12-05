@@ -8,20 +8,22 @@ Every model has one folder with the same files, and `comparison.csv` holds every
 |---|---:|---:|---:|---:|---:|
 | kimi-k3.1-pro | 76.5% | 87.0% | 27.6% | 32.2 | 639 of 639 |
 | deepseek-v4.1-flash | 72.9% | 85.0% | 23.2% | 23.4 | 639 of 639 |
-| glm-5.3-flash | 76.5% | 81.0% | 18.4% | – | – |
+| glm | 76.5% | 81.0% | 18.4% | 27.3 | 639 of 639 |
 | qwen3.8-2.4t | 75.3% | 81.0% | 12.8% | – | – |
-| glm-5.4 | – | – | – | 27.3 | 639 of 639 |
 | inkling-2-small | – | – | – | – | 100 of 639 |
 
 – means the model was not run on that task. Chance is 20% on epigenetics, cancer dependency and
 microbiome. Answers that could not be read count as wrong.
 
-- **Not every model ran every task.** Bioacoustics was run with GLM-5.4, not GLM-5.3-Flash, and
-  not with Qwen. inkling-2-small answered only a 100-case bioacoustics subset, so it has no
-  composite; its like-for-like comparison is in `bioacoustics_extra/trackb-v0_subset100_scores.csv`.
-- **deepseek-v4.1-flash** combines two model IDs served from the same endpoint:
-  `deepseek-ai/DeepSeek-V4.1-Flash` (epigenetics, cancer dependency, microbiome) and
-  `deepseek-ai/DeepSeek-V4.1-Flash-1017` (bioacoustics). Each answer row records its model ID.
+- **Not every model ran every task.** Bioacoustics was not run with Qwen. inkling-2-small
+  answered only a 100-case bioacoustics subset, so it has no composite; its like-for-like
+  comparison is in `bioacoustics_extra/trackb-v0_subset100_scores.csv`.
+- **Two rows combine model versions.** Bioacoustics was run with a different version than the
+  other three tasks. Each answer in `raw_outputs.jsonl` records the exact model ID.
+  - `glm`: `zai-org/GLM-5.3-Flash` (epigenetics, cancer dependency, microbiome) and
+    `zai-org/GLM-5.4` (bioacoustics).
+  - `deepseek-v4.1-flash`: `deepseek-ai/DeepSeek-V4.1-Flash` and, for bioacoustics,
+    `deepseek-ai/DeepSeek-V4.1-Flash-1017`.
 - **Microbiome** scores are from a 250-profile run (50 per class) whose raw answers were not
   kept. They are marked `stored` in `comparison.csv` and cannot be regraded.
 - **Bioacoustics composite** weights four skill groups (identification 35, reference matching
@@ -35,7 +37,7 @@ microbiome. Answers that could not be read count as wrong.
 
 639 cases per model (439 Track B, 200 pilot). All measures are in `comparison.csv`.
 
-| Measure | kimi-k3.1-pro | glm-5.4 | deepseek-v4.1-flash |
+| Measure | kimi-k3.1-pro | glm | deepseek-v4.1-flash |
 |---|---:|---:|---:|
 | Stepped ID score, Panama (held-out) | 29.8% | 1.0% | 0.0% |
 | Stepped ID score, InsectSet459 (public) | 23.4% | 9.6% | 2.3% |
