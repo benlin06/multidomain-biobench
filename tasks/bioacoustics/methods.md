@@ -8,7 +8,7 @@
 - roughly where on Earth the recording was made
 - whether there is an insect in it at all
 
-All of this is scored against ground truth that does not depend on any model. Every answer in `answer_key.csv` is built by the build script (not in this repo) directly from the human labels (Panama Raven annotations, InsectSet459 uploader labels and recordist temperatures) plus our own `taxonomy.csv`. No classifier is used anywhere.
+All of this is scored against ground truth that does not depend on any model. Every answer in `answer_key.csv` is built by `build/build_trackb.py` directly from the human labels (Panama Raven annotations, InsectSet459 uploader labels and recordist temperatures) plus our own `taxonomy.csv`. No classifier is used anywhere.
 
 **What the benchmark adds.** Bioacoustic benchmarks already exist; they are listed under prior work below. This one adds four things:
 
@@ -95,7 +95,7 @@ These baselines come from the answer key itself, not from any model. They are th
 
 This repository contains the runner and graders, task definitions (`input.jsonl`), answer keys, taxonomy, selection lists and model scores. It does **not** contain the spectrogram images or the audio:
 
-- **Spectrogram images** (`trackb_v0/images/`, `pilot_v0/images/`) are not included. They are rebuilt from the audio by build scripts that are not in this repo.
+- **Spectrogram images** (`trackb_v0/images/`, `pilot_v0/images/`) are not included. They are rebuilt from the audio by `build/build_trackb.py` and `build/build_pilot.py`.
 - **Panamanian katydid recordings** (Symes lab) are unpublished and are not distributed here.
 - **InsectSet459** (Faiß, Ghani & Stowell 2026) and **ESC-50** are public; the exact files used are listed in `trackb_v0/trackb_iss_selection.csv` and `trackb_v0/trackb_insectset459_files.csv`.
 

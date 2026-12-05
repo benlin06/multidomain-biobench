@@ -27,6 +27,10 @@ only numbers) and replies in the JSON format the case asks for.
 - `<set>/answer_key.csv`: the correct answers. Never sent to the model.
 - `trackb_v0/taxonomy.csv`: the taxonomy used to grade `B1_hier`.
 - `trackb_v0/provenance.csv`, `trackb_v0/trackb_*.csv`: which source recordings each case uses. Never sent to the model.
+- `pilot_v0/reference_cards.csv`: which recording each pilot reference card came from.
+- `build/`: the scripts that built the cases, images and answer keys from the audio. They are kept
+  as written, for the record: they need the source audio, which is not in this repo, and their
+  default paths are from the original folder layout.
 - `methods.md`: data sources, how ground truth was built, grading rules and baselines.
 
 The spectrogram images are not in this repo (too large). `scripts/run_bioacoustics.py` expects
