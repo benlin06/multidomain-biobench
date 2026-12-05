@@ -1,0 +1,1176 @@
+[
+ {
+  "id": "encode-ctrl-hbg2",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: HBG2\n\nYou are given chromatin profiling measurements at the **HBG2** locus (chr11:5,505,605, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 9.28 (p67) | 3.92 (p66) | 0.24 (p18) | 2.16 (p55) | 1.55 (p72) | 0.35 (p66) |\n| HepG2 | 0.46 (p11) | 0.40 (p20) | 1.68 (p78) | 0.24 (p5) | 0.32 (p13) | 0.07 (p6) |\n| GM12878 | 0.75 (p28) | 0.13 (p18) | 1.10 (p61) | 0.42 (p16) | 0.38 (p13) | 0.13 (p39) |\n| IMR-90 | 0.05 (p5) | 0.12 (p27) | 1.47 (p70) | 0.11 (p5) | 0.22 (p13) | 0.03 (p17) |\n| HeLa-S3 | 0.80 (p40) | 0.37 (p22) | 1.54 (p89) | 0.48 (p15) | 0.48 (p28) | 0.04 (p36) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest HBG2 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-hbg2 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-hbg2",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: HBG2\n\nYou are given chromatin profiling measurements at the **HBG2** locus (chr11:5,505,605, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.75 (p28) | 0.13 (p18) | 1.10 (p61) | 0.42 (p16) | 0.38 (p13) | 0.13 (p39) |\n| HepG2 | 0.46 (p11) | 0.40 (p20) | 1.68 (p78) | 0.24 (p5) | 0.32 (p13) | 0.07 (p6) |\n| GM12878 | 9.28 (p67) | 3.92 (p66) | 0.24 (p18) | 2.16 (p55) | 1.55 (p72) | 0.35 (p66) |\n| IMR-90 | 0.05 (p5) | 0.12 (p27) | 1.47 (p70) | 0.11 (p5) | 0.22 (p13) | 0.03 (p17) |\n| HeLa-S3 | 0.80 (p40) | 0.37 (p22) | 1.54 (p89) | 0.48 (p15) | 0.48 (p28) | 0.04 (p36) |\n\nWhich cell line has the **highest HBG2 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The K562 and GM12878 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-hbg2 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-hbg1",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: HBG1\n\nYou are given chromatin profiling measurements at the **HBG1** locus (chr11:5,249,859, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 7.24 (p61) | 2.75 (p58) | 0.12 (p4) | 0.92 (p20) | 1.37 (p69) | 0.22 (p47) |\n| HepG2 | 0.38 (p7) | 0.27 (p7) | 0.28 (p8) | 0.14 (p3) | 0.13 (p2) | 0.07 (p4) |\n| GM12878 | 0.40 (p4) | 0.18 (p25) | 0.64 (p44) | 0.28 (p4) | 0.07 (p2) | 0.10 (p14) |\n| IMR-90 | 0.10 (p13) | 0.14 (p31) | 0.26 (p40) | 0.94 (p72) | 0.09 (p2) | 0.02 (p4) |\n| HeLa-S3 | 0.43 (p9) | 0.18 (p3) | 0.58 (p43) | 0.39 (p7) | 0.20 (p4) | 0.01 (p6) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest HBG1 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-hbg1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-hbg1",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: HBG1\n\nYou are given chromatin profiling measurements at the **HBG1** locus (chr11:5,249,859, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.40 (p4) | 0.18 (p25) | 0.64 (p44) | 0.28 (p4) | 0.07 (p2) | 0.10 (p14) |\n| HepG2 | 0.38 (p7) | 0.27 (p7) | 0.28 (p8) | 0.14 (p3) | 0.13 (p2) | 0.07 (p4) |\n| GM12878 | 7.24 (p61) | 2.75 (p58) | 0.12 (p4) | 0.92 (p20) | 1.37 (p69) | 0.22 (p47) |\n| IMR-90 | 0.10 (p13) | 0.14 (p31) | 0.26 (p40) | 0.94 (p72) | 0.09 (p2) | 0.02 (p4) |\n| HeLa-S3 | 0.43 (p9) | 0.18 (p3) | 0.58 (p43) | 0.39 (p7) | 0.20 (p4) | 0.01 (p6) |\n\nWhich cell line has the **highest HBG1 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The K562 and GM12878 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-hbg1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-hba1",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: HBA1\n\nYou are given chromatin profiling measurements at the **HBA1** locus (chr16:176,660, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 6.18 (p59) | 1.95 (p54) | 0.20 (p11) | 6.12 (p92) | 0.82 (p55) | 0.56 (p91) |\n| HepG2 | 0.61 (p17) | 0.18 (p2) | 1.52 (p76) | 1.18 (p34) | 0.22 (p4) | 0.18 (p33) |\n| GM12878 | 0.39 (p3) | 0.10 (p12) | 2.48 (p78) | 0.62 (p26) | 0.40 (p16) | 0.13 (p39) |\n| IMR-90 | 0.31 (p29) | 0.05 (p14) | 4.59 (p84) | 0.70 (p46) | 0.15 (p8) | 0.04 (p28) |\n| HeLa-S3 | 0.90 (p44) | 0.62 (p40) | 0.98 (p76) | 1.63 (p58) | 0.07 (p1) | 0.07 (p44) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest HBA1 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-hba1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-hba1",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: HBA1\n\nYou are given chromatin profiling measurements at the **HBA1** locus (chr16:176,660, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.39 (p3) | 0.10 (p12) | 2.48 (p78) | 0.62 (p26) | 0.40 (p16) | 0.13 (p39) |\n| HepG2 | 0.61 (p17) | 0.18 (p2) | 1.52 (p76) | 1.18 (p34) | 0.22 (p4) | 0.18 (p33) |\n| GM12878 | 6.18 (p59) | 1.95 (p54) | 0.20 (p11) | 6.12 (p92) | 0.82 (p55) | 0.56 (p91) |\n| IMR-90 | 0.31 (p29) | 0.05 (p14) | 4.59 (p84) | 0.70 (p46) | 0.15 (p8) | 0.04 (p28) |\n| HeLa-S3 | 0.90 (p44) | 0.62 (p40) | 0.98 (p76) | 1.63 (p58) | 0.07 (p1) | 0.07 (p44) |\n\nWhich cell line has the **highest HBA1 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The K562 and GM12878 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-hba1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-gata1",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: GATA1\n\nYou are given chromatin profiling measurements at the **GATA1** locus (chrX:48,783,122, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 1.27 (p48) | 3.08 (p59) | 0.29 (p29) | 3.67 (p71) | 2.31 (p85) | 0.28 (p57) |\n| HepG2 | 0.27 (p4) | 0.24 (p6) | 0.35 (p17) | 0.42 (p12) | 0.36 (p19) | 0.06 (p4) |\n| GM12878 | 0.63 (p17) | 0.36 (p45) | 0.83 (p50) | 0.29 (p5) | 0.56 (p30) | 0.09 (p9) |\n| IMR-90 | 0.06 (p7) | 0.03 (p8) | 2.01 (p74) | 0.14 (p8) | 0.28 (p20) | 0.02 (p7) |\n| HeLa-S3 | 0.60 (p27) | 0.44 (p29) | 0.94 (p74) | 0.71 (p32) | 0.45 (p20) | 0.02 (p20) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest GATA1 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-gata1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-gata1",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: GATA1\n\nYou are given chromatin profiling measurements at the **GATA1** locus (chrX:48,783,122, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.63 (p17) | 0.36 (p45) | 0.83 (p50) | 0.29 (p5) | 0.56 (p30) | 0.09 (p9) |\n| HepG2 | 0.27 (p4) | 0.24 (p6) | 0.35 (p17) | 0.42 (p12) | 0.36 (p19) | 0.06 (p4) |\n| GM12878 | 1.27 (p48) | 3.08 (p59) | 0.29 (p29) | 3.67 (p71) | 2.31 (p85) | 0.28 (p57) |\n| IMR-90 | 0.06 (p7) | 0.03 (p8) | 2.01 (p74) | 0.14 (p8) | 0.28 (p20) | 0.02 (p7) |\n| HeLa-S3 | 0.60 (p27) | 0.44 (p29) | 0.94 (p74) | 0.71 (p32) | 0.45 (p20) | 0.02 (p20) |\n\nWhich cell line has the **highest GATA1 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The K562 and GM12878 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-gata1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-alb",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: ALB\n\nYou are given chromatin profiling measurements at the **ALB** locus (chr4:73,397,114, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.43 (p11) | 0.66 (p35) | 0.48 (p52) | 0.67 (p15) | 0.34 (p7) | 0.20 (p42) |\n| HepG2 | 1.21 (p38) | 6.82 (p72) | 0.40 (p26) | 7.18 (p100) | 1.26 (p61) | 0.12 (p16) |\n| GM12878 | 0.82 (p35) | 0.25 (p32) | 0.98 (p57) | 0.42 (p17) | 0.27 (p7) | 0.07 (p3) |\n| IMR-90 | 0.08 (p10) | 0.06 (p17) | 1.25 (p67) | 0.11 (p4) | 0.09 (p2) | 0.02 (p8) |\n| HeLa-S3 | 0.48 (p13) | 0.18 (p4) | 1.85 (p93) | 0.30 (p4) | 0.42 (p16) | 0.01 (p5) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest ALB mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-alb in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-alb",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: ALB\n\nYou are given chromatin profiling measurements at the **ALB** locus (chr4:73,397,114, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 1.21 (p38) | 6.82 (p72) | 0.40 (p26) | 7.18 (p100) | 1.26 (p61) | 0.12 (p16) |\n| HepG2 | 0.43 (p11) | 0.66 (p35) | 0.48 (p52) | 0.67 (p15) | 0.34 (p7) | 0.20 (p42) |\n| GM12878 | 0.82 (p35) | 0.25 (p32) | 0.98 (p57) | 0.42 (p17) | 0.27 (p7) | 0.07 (p3) |\n| IMR-90 | 0.08 (p10) | 0.06 (p17) | 1.25 (p67) | 0.11 (p4) | 0.09 (p2) | 0.02 (p8) |\n| HeLa-S3 | 0.48 (p13) | 0.18 (p4) | 1.85 (p93) | 0.30 (p4) | 0.42 (p16) | 0.01 (p5) |\n\nWhich cell line has the **highest ALB mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The HepG2 and K562 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-alb in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-serpina1",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: SERPINA1\n\nYou are given chromatin profiling measurements at the **SERPINA1** locus (chr14:94,391,024, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.33 (p4) | 0.36 (p9) | 1.82 (p76) | 0.26 (p6) | 0.49 (p23) | 0.10 (p3) |\n| HepG2 | 0.98 (p33) | 3.98 (p61) | 0.33 (p15) | 6.93 (p100) | 2.63 (p90) | 0.27 (p52) |\n| GM12878 | 0.71 (p26) | 0.38 (p46) | 0.93 (p54) | 1.26 (p49) | 0.66 (p40) | 0.13 (p37) |\n| IMR-90 | 0.05 (p6) | 0.26 (p37) | 0.68 (p58) | 0.88 (p64) | 0.23 (p15) | 0.05 (p35) |\n| HeLa-S3 | 0.50 (p15) | 0.72 (p43) | 1.99 (p95) | 0.58 (p24) | 0.40 (p14) | 0.03 (p34) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest SERPINA1 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-serpina1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-serpina1",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: SERPINA1\n\nYou are given chromatin profiling measurements at the **SERPINA1** locus (chr14:94,391,024, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.98 (p33) | 3.98 (p61) | 0.33 (p15) | 6.93 (p100) | 2.63 (p90) | 0.27 (p52) |\n| HepG2 | 0.33 (p4) | 0.36 (p9) | 1.82 (p76) | 0.26 (p6) | 0.49 (p23) | 0.10 (p3) |\n| GM12878 | 0.71 (p26) | 0.38 (p46) | 0.93 (p54) | 1.26 (p49) | 0.66 (p40) | 0.13 (p37) |\n| IMR-90 | 0.05 (p6) | 0.26 (p37) | 0.68 (p58) | 0.88 (p64) | 0.23 (p15) | 0.05 (p35) |\n| HeLa-S3 | 0.50 (p15) | 0.72 (p43) | 1.99 (p95) | 0.58 (p24) | 0.40 (p14) | 0.03 (p34) |\n\nWhich cell line has the **highest SERPINA1 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The HepG2 and K562 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-serpina1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-afp",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: AFP\n\nYou are given chromatin profiling measurements at the **AFP** locus (chr4:73,431,138, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.59 (p27) | 1.34 (p50) | 0.17 (p9) | 0.66 (p14) | 0.35 (p8) | 0.21 (p45) |\n| HepG2 | 1.85 (p44) | 20.58 (p99) | 0.09 (p2) | 6.79 (p99) | 1.49 (p63) | 0.15 (p26) |\n| GM12878 | 0.81 (p35) | 0.12 (p16) | 1.49 (p69) | 0.34 (p8) | 0.31 (p9) | 0.09 (p9) |\n| IMR-90 | 0.07 (p9) | 0.04 (p11) | 2.68 (p79) | 0.17 (p10) | 0.14 (p7) | 0.03 (p17) |\n| HeLa-S3 | 0.55 (p20) | 0.33 (p17) | 1.67 (p91) | 0.36 (p6) | 0.47 (p25) | 0.01 (p2) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest AFP mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-afp in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-afp",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: AFP\n\nYou are given chromatin profiling measurements at the **AFP** locus (chr4:73,431,138, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 1.85 (p44) | 20.58 (p99) | 0.09 (p2) | 6.79 (p99) | 1.49 (p63) | 0.15 (p26) |\n| HepG2 | 0.59 (p27) | 1.34 (p50) | 0.17 (p9) | 0.66 (p14) | 0.35 (p8) | 0.21 (p45) |\n| GM12878 | 0.81 (p35) | 0.12 (p16) | 1.49 (p69) | 0.34 (p8) | 0.31 (p9) | 0.09 (p9) |\n| IMR-90 | 0.07 (p9) | 0.04 (p11) | 2.68 (p79) | 0.17 (p10) | 0.14 (p7) | 0.03 (p17) |\n| HeLa-S3 | 0.55 (p20) | 0.33 (p17) | 1.67 (p91) | 0.36 (p6) | 0.47 (p25) | 0.01 (p2) |\n\nWhich cell line has the **highest AFP mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The HepG2 and K562 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-afp in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-apoa1",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: APOA1\n\nYou are given chromatin profiling measurements at the **APOA1** locus (chr11:116,842,065, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.55 (p24) | 0.67 (p36) | 0.40 (p44) | 1.89 (p48) | 0.66 (p45) | 0.17 (p35) |\n| HepG2 | 1.42 (p41) | 7.64 (p76) | 0.30 (p9) | 4.85 (p97) | 0.64 (p46) | 0.24 (p47) |\n| GM12878 | 0.59 (p15) | 0.13 (p20) | 0.40 (p31) | 0.43 (p18) | 0.72 (p46) | 0.08 (p3) |\n| IMR-90 | 0.11 (p16) | 0.29 (p37) | 0.42 (p50) | 0.43 (p19) | 0.25 (p16) | 0.03 (p22) |\n| HeLa-S3 | 0.32 (p4) | 0.47 (p32) | 0.45 (p28) | 0.41 (p9) | 0.31 (p9) | 0.02 (p23) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest APOA1 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-apoa1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-apoa1",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: APOA1\n\nYou are given chromatin profiling measurements at the **APOA1** locus (chr11:116,842,065, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 1.42 (p41) | 7.64 (p76) | 0.30 (p9) | 4.85 (p97) | 0.64 (p46) | 0.24 (p47) |\n| HepG2 | 0.55 (p24) | 0.67 (p36) | 0.40 (p44) | 1.89 (p48) | 0.66 (p45) | 0.17 (p35) |\n| GM12878 | 0.59 (p15) | 0.13 (p20) | 0.40 (p31) | 0.43 (p18) | 0.72 (p46) | 0.08 (p3) |\n| IMR-90 | 0.11 (p16) | 0.29 (p37) | 0.42 (p50) | 0.43 (p19) | 0.25 (p16) | 0.03 (p22) |\n| HeLa-S3 | 0.32 (p4) | 0.47 (p32) | 0.45 (p28) | 0.41 (p9) | 0.31 (p9) | 0.02 (p23) |\n\nWhich cell line has the **highest APOA1 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The HepG2 and K562 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-apoa1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-cd74",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: CD74\n\nYou are given chromatin profiling measurements at the **CD74** locus (chr5:150,412,969, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.75 (p39) | 0.70 (p37) | 0.80 (p61) | 1.25 (p31) | 1.09 (p63) | 0.23 (p50) |\n| HepG2 | 3.96 (p57) | 4.79 (p64) | 0.52 (p42) | 2.16 (p59) | 1.61 (p67) | 0.66 (p73) |\n| GM12878 | 4.97 (p84) | 79.64 (p100) | 0.46 (p36) | 3.67 (p96) | 4.85 (p98) | 0.71 (p99) |\n| IMR-90 | 0.23 (p24) | 0.26 (p36) | 1.05 (p64) | 0.39 (p18) | 0.69 (p50) | 0.05 (p36) |\n| HeLa-S3 | 0.58 (p24) | 1.23 (p46) | 0.92 (p73) | 1.53 (p55) | 0.79 (p50) | 0.08 (p45) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest CD74 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-cd74 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-cd74",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: CD74\n\nYou are given chromatin profiling measurements at the **CD74** locus (chr5:150,412,969, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.75 (p39) | 0.70 (p37) | 0.80 (p61) | 1.25 (p31) | 1.09 (p63) | 0.23 (p50) |\n| HepG2 | 4.97 (p84) | 79.64 (p100) | 0.46 (p36) | 3.67 (p96) | 4.85 (p98) | 0.71 (p99) |\n| GM12878 | 3.96 (p57) | 4.79 (p64) | 0.52 (p42) | 2.16 (p59) | 1.61 (p67) | 0.66 (p73) |\n| IMR-90 | 0.23 (p24) | 0.26 (p36) | 1.05 (p64) | 0.39 (p18) | 0.69 (p50) | 0.05 (p36) |\n| HeLa-S3 | 0.58 (p24) | 1.23 (p46) | 0.92 (p73) | 1.53 (p55) | 0.79 (p50) | 0.08 (p45) |\n\nWhich cell line has the **highest CD74 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The GM12878 and HepG2 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-cd74 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-hla-dra",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: HLA-DRA\n\nYou are given chromatin profiling measurements at the **HLA-DRA** locus (chr6:32,439,870, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.71 (p38) | 0.52 (p23) | 1.40 (p71) | 0.25 (p5) | 0.44 (p16) | 0.18 (p37) |\n| HepG2 | 0.59 (p15) | 0.52 (p36) | 1.31 (p72) | 0.17 (p3) | 0.36 (p20) | 0.10 (p10) |\n| GM12878 | 4.15 (p72) | 25.72 (p96) | 0.23 (p11) | 2.70 (p92) | 4.38 (p97) | 0.56 (p93) |\n| IMR-90 | 0.09 (p11) | 0.00 (p4) | 0.98 (p62) | 0.12 (p6) | 0.20 (p12) | 0.04 (p34) |\n| HeLa-S3 | 0.61 (p29) | 0.28 (p13) | 2.01 (p95) | 0.49 (p16) | 0.47 (p26) | 0.06 (p42) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest HLA-DRA mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-hla-dra in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-hla-dra",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: HLA-DRA\n\nYou are given chromatin profiling measurements at the **HLA-DRA** locus (chr6:32,439,870, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.71 (p38) | 0.52 (p23) | 1.40 (p71) | 0.25 (p5) | 0.44 (p16) | 0.18 (p37) |\n| HepG2 | 4.15 (p72) | 25.72 (p96) | 0.23 (p11) | 2.70 (p92) | 4.38 (p97) | 0.56 (p93) |\n| GM12878 | 0.59 (p15) | 0.52 (p36) | 1.31 (p72) | 0.17 (p3) | 0.36 (p20) | 0.10 (p10) |\n| IMR-90 | 0.09 (p11) | 0.00 (p4) | 0.98 (p62) | 0.12 (p6) | 0.20 (p12) | 0.04 (p34) |\n| HeLa-S3 | 0.61 (p29) | 0.28 (p13) | 2.01 (p95) | 0.49 (p16) | 0.47 (p26) | 0.06 (p42) |\n\nWhich cell line has the **highest HLA-DRA mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The GM12878 and HepG2 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-hla-dra in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-ms4a1",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: MS4A1\n\nYou are given chromatin profiling measurements at the **MS4A1** locus (chr11:60,455,752, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.61 (p29) | 0.48 (p18) | 1.01 (p65) | 0.28 (p7) | 0.57 (p35) | 0.15 (p28) |\n| HepG2 | 0.41 (p9) | 0.39 (p17) | 1.07 (p65) | 0.14 (p2) | 0.38 (p22) | 0.12 (p16) |\n| GM12878 | 4.59 (p79) | 20.21 (p90) | 0.11 (p2) | 2.04 (p80) | 2.87 (p87) | 0.47 (p88) |\n| IMR-90 | 0.11 (p13) | 0.00 (p4) | 0.15 (p34) | 0.04 (p1) | 0.11 (p3) | 0.03 (p12) |\n| HeLa-S3 | 0.75 (p38) | 0.43 (p28) | 1.59 (p90) | 0.26 (p3) | 0.56 (p39) | 0.03 (p26) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest MS4A1 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-ms4a1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-ms4a1",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: MS4A1\n\nYou are given chromatin profiling measurements at the **MS4A1** locus (chr11:60,455,752, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.61 (p29) | 0.48 (p18) | 1.01 (p65) | 0.28 (p7) | 0.57 (p35) | 0.15 (p28) |\n| HepG2 | 4.59 (p79) | 20.21 (p90) | 0.11 (p2) | 2.04 (p80) | 2.87 (p87) | 0.47 (p88) |\n| GM12878 | 0.41 (p9) | 0.39 (p17) | 1.07 (p65) | 0.14 (p2) | 0.38 (p22) | 0.12 (p16) |\n| IMR-90 | 0.11 (p13) | 0.00 (p4) | 0.15 (p34) | 0.04 (p1) | 0.11 (p3) | 0.03 (p12) |\n| HeLa-S3 | 0.75 (p38) | 0.43 (p28) | 1.59 (p90) | 0.26 (p3) | 0.56 (p39) | 0.03 (p26) |\n\nWhich cell line has the **highest MS4A1 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The GM12878 and HepG2 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-ms4a1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-cd79a",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: CD79A\n\nYou are given chromatin profiling measurements at the **CD79A** locus (chr19:41,877,104, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.62 (p31) | 2.38 (p56) | 0.53 (p54) | 5.41 (p86) | 0.37 (p12) | 0.34 (p65) |\n| HepG2 | 0.60 (p16) | 0.63 (p42) | 1.89 (p80) | 2.18 (p60) | 0.39 (p24) | 0.19 (p37) |\n| GM12878 | 4.60 (p79) | 38.20 (p100) | 0.49 (p39) | 4.31 (p98) | 2.95 (p88) | 0.30 (p68) |\n| IMR-90 | 0.29 (p28) | 0.21 (p34) | 2.37 (p76) | 0.36 (p15) | 0.38 (p29) | 0.04 (p31) |\n| HeLa-S3 | 0.45 (p10) | 0.36 (p20) | 0.87 (p71) | 0.48 (p16) | 0.18 (p4) | 0.03 (p31) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest CD79A mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-cd79a in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-cd79a",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: CD79A\n\nYou are given chromatin profiling measurements at the **CD79A** locus (chr19:41,877,104, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.62 (p31) | 2.38 (p56) | 0.53 (p54) | 5.41 (p86) | 0.37 (p12) | 0.34 (p65) |\n| HepG2 | 4.60 (p79) | 38.20 (p100) | 0.49 (p39) | 4.31 (p98) | 2.95 (p88) | 0.30 (p68) |\n| GM12878 | 0.60 (p16) | 0.63 (p42) | 1.89 (p80) | 2.18 (p60) | 0.39 (p24) | 0.19 (p37) |\n| IMR-90 | 0.29 (p28) | 0.21 (p34) | 2.37 (p76) | 0.36 (p15) | 0.38 (p29) | 0.04 (p31) |\n| HeLa-S3 | 0.45 (p10) | 0.36 (p20) | 0.87 (p71) | 0.48 (p16) | 0.18 (p4) | 0.03 (p31) |\n\nWhich cell line has the **highest CD79A mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The GM12878 and HepG2 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-cd79a in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-col1a1",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: COL1A1\n\nYou are given chromatin profiling measurements at the **COL1A1** locus (chr17:50,201,704, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 2.82 (p52) | 0.89 (p44) | 2.67 (p86) | 3.57 (p69) | 0.74 (p50) | 0.38 (p70) |\n| HepG2 | 1.21 (p39) | 0.57 (p39) | 3.77 (p97) | 0.77 (p22) | 0.50 (p39) | 0.43 (p62) |\n| GM12878 | 1.28 (p47) | 0.47 (p50) | 3.36 (p88) | 1.22 (p46) | 1.58 (p71) | 0.24 (p57) |\n| IMR-90 | 11.67 (p76) | 7.20 (p94) | 0.08 (p11) | 1.95 (p98) | 5.36 (p99) | 0.73 (p86) |\n| HeLa-S3 | 4.59 (p53) | 10.79 (p66) | 1.25 (p83) | 2.48 (p79) | 2.58 (p89) | 0.42 (p69) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest COL1A1 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-col1a1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-col1a1",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: COL1A1\n\nYou are given chromatin profiling measurements at the **COL1A1** locus (chr17:50,201,704, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 2.82 (p52) | 0.89 (p44) | 2.67 (p86) | 3.57 (p69) | 0.74 (p50) | 0.38 (p70) |\n| HepG2 | 1.21 (p39) | 0.57 (p39) | 3.77 (p97) | 0.77 (p22) | 0.50 (p39) | 0.43 (p62) |\n| GM12878 | 1.28 (p47) | 0.47 (p50) | 3.36 (p88) | 1.22 (p46) | 1.58 (p71) | 0.24 (p57) |\n| IMR-90 | 4.59 (p53) | 10.79 (p66) | 1.25 (p83) | 2.48 (p79) | 2.58 (p89) | 0.42 (p69) |\n| HeLa-S3 | 11.67 (p76) | 7.20 (p94) | 0.08 (p11) | 1.95 (p98) | 5.36 (p99) | 0.73 (p86) |\n\nWhich cell line has the **highest COL1A1 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "E",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The IMR-90 and HeLa-S3 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-col1a1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-col1a2",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: COL1A2\n\nYou are given chromatin profiling measurements at the **COL1A2** locus (chr7:94,394,360, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.77 (p41) | 0.81 (p43) | 1.61 (p74) | 1.12 (p25) | 0.40 (p12) | 0.21 (p46) |\n| HepG2 | 0.59 (p16) | 0.40 (p22) | 1.39 (p74) | 0.57 (p16) | 0.33 (p14) | 0.14 (p24) |\n| GM12878 | 1.14 (p44) | 0.34 (p43) | 2.40 (p76) | 0.66 (p29) | 0.35 (p11) | 0.17 (p47) |\n| IMR-90 | 12.29 (p79) | 11.49 (p100) | 0.08 (p17) | 1.13 (p84) | 5.70 (p100) | 1.17 (p97) |\n| HeLa-S3 | 0.59 (p26) | 0.46 (p30) | 0.59 (p44) | 0.63 (p29) | 0.65 (p45) | 0.07 (p43) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest COL1A2 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-col1a2 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-col1a2",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: COL1A2\n\nYou are given chromatin profiling measurements at the **COL1A2** locus (chr7:94,394,360, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.77 (p41) | 0.81 (p43) | 1.61 (p74) | 1.12 (p25) | 0.40 (p12) | 0.21 (p46) |\n| HepG2 | 0.59 (p16) | 0.40 (p22) | 1.39 (p74) | 0.57 (p16) | 0.33 (p14) | 0.14 (p24) |\n| GM12878 | 1.14 (p44) | 0.34 (p43) | 2.40 (p76) | 0.66 (p29) | 0.35 (p11) | 0.17 (p47) |\n| IMR-90 | 0.59 (p26) | 0.46 (p30) | 0.59 (p44) | 0.63 (p29) | 0.65 (p45) | 0.07 (p43) |\n| HeLa-S3 | 12.29 (p79) | 11.49 (p100) | 0.08 (p17) | 1.13 (p84) | 5.70 (p100) | 1.17 (p97) |\n\nWhich cell line has the **highest COL1A2 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "E",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The IMR-90 and HeLa-S3 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-col1a2 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-thy1",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: THY1\n\nYou are given chromatin profiling measurements at the **THY1** locus (chr11:119,424,985, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.52 (p19) | 0.71 (p39) | 1.09 (p66) | 2.28 (p57) | 0.98 (p60) | 0.13 (p17) |\n| HepG2 | 0.43 (p10) | 0.52 (p36) | 0.31 (p11) | 0.53 (p15) | 0.84 (p52) | 0.14 (p23) |\n| GM12878 | 0.59 (p14) | 0.24 (p31) | 1.95 (p73) | 1.48 (p61) | 0.68 (p43) | 0.12 (p29) |\n| IMR-90 | 0.69 (p38) | 0.50 (p42) | 0.40 (p47) | 0.90 (p66) | 1.86 (p69) | 0.07 (p42) |\n| HeLa-S3 | 0.43 (p10) | 0.34 (p17) | 0.45 (p29) | 0.42 (p11) | 0.47 (p26) | 0.02 (p13) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest THY1 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-thy1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-thy1",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: THY1\n\nYou are given chromatin profiling measurements at the **THY1** locus (chr11:119,424,985, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.52 (p19) | 0.71 (p39) | 1.09 (p66) | 2.28 (p57) | 0.98 (p60) | 0.13 (p17) |\n| HepG2 | 0.43 (p10) | 0.52 (p36) | 0.31 (p11) | 0.53 (p15) | 0.84 (p52) | 0.14 (p23) |\n| GM12878 | 0.59 (p14) | 0.24 (p31) | 1.95 (p73) | 1.48 (p61) | 0.68 (p43) | 0.12 (p29) |\n| IMR-90 | 0.43 (p10) | 0.34 (p17) | 0.45 (p29) | 0.42 (p11) | 0.47 (p26) | 0.02 (p13) |\n| HeLa-S3 | 0.69 (p38) | 0.50 (p42) | 0.40 (p47) | 0.90 (p66) | 1.86 (p69) | 0.07 (p42) |\n\nWhich cell line has the **highest THY1 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "E",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The IMR-90 and HeLa-S3 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-thy1 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-dcn",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: DCN\n\nYou are given chromatin profiling measurements at the **DCN** locus (chr12:91,183,217, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.75 (p40) | 0.61 (p31) | 0.38 (p42) | 0.22 (p4) | 0.34 (p6) | 0.10 (p5) |\n| HepG2 | 0.91 (p31) | 0.44 (p28) | 0.55 (p45) | 0.26 (p7) | 0.29 (p10) | 0.08 (p7) |\n| GM12878 | 0.65 (p19) | 0.18 (p26) | 0.89 (p52) | 0.38 (p12) | 0.24 (p5) | 0.09 (p7) |\n| IMR-90 | 10.43 (p72) | 8.79 (p97) | 0.11 (p27) | 1.10 (p81) | 4.53 (p95) | 0.28 (p63) |\n| HeLa-S3 | 0.68 (p35) | 0.21 (p6) | 0.40 (p19) | 0.87 (p38) | 0.58 (p40) | 0.03 (p31) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest DCN mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-dcn in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-dcn",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: DCN\n\nYou are given chromatin profiling measurements at the **DCN** locus (chr12:91,183,217, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.75 (p40) | 0.61 (p31) | 0.38 (p42) | 0.22 (p4) | 0.34 (p6) | 0.10 (p5) |\n| HepG2 | 0.91 (p31) | 0.44 (p28) | 0.55 (p45) | 0.26 (p7) | 0.29 (p10) | 0.08 (p7) |\n| GM12878 | 0.65 (p19) | 0.18 (p26) | 0.89 (p52) | 0.38 (p12) | 0.24 (p5) | 0.09 (p7) |\n| IMR-90 | 0.68 (p35) | 0.21 (p6) | 0.40 (p19) | 0.87 (p38) | 0.58 (p40) | 0.03 (p31) |\n| HeLa-S3 | 10.43 (p72) | 8.79 (p97) | 0.11 (p27) | 1.10 (p81) | 4.53 (p95) | 0.28 (p63) |\n\nWhich cell line has the **highest DCN mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "E",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The IMR-90 and HeLa-S3 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-dcn in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-ctrl-krt7",
+  "group": "named-control",
+  "question": "# Epigenomic Expression Inference: KRT7\n\nYou are given chromatin profiling measurements at the **KRT7** locus (chr12:52,232,520, GRCh38) across five human cell lines from ENCODE.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.33 (p5) | 0.38 (p11) | 4.59 (p94) | 0.72 (p18) | 0.51 (p28) | 0.13 (p14) |\n| HepG2 | 0.26 (p3) | 0.17 (p1) | 2.60 (p87) | 0.41 (p12) | 0.42 (p26) | 0.16 (p30) |\n| GM12878 | 0.57 (p12) | 0.20 (p27) | 3.74 (p94) | 0.45 (p18) | 0.67 (p42) | 0.12 (p32) |\n| IMR-90 | 0.13 (p18) | 1.46 (p52) | 0.41 (p50) | 2.00 (p100) | 0.27 (p18) | 0.07 (p43) |\n| HeLa-S3 | 11.82 (p77) | 50.25 (p97) | 0.61 (p48) | 8.75 (p100) | 3.19 (p94) | 1.50 (p95) |\n\nBased on the chromatin profile in the table above, which cell line has the **highest KRT7 mRNA expression**?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "E",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task ctrl-krt7 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-conf-krt7",
+  "group": "named-swapped",
+  "question": "# Epigenomic Expression Inference: KRT7\n\nYou are given chromatin profiling measurements at the **KRT7** locus (chr12:52,232,520, GRCh38) across five human cell lines.\nValues show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses (e.g., `p95` = 95th percentile across reference genes).\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.33 (p5) | 0.38 (p11) | 4.59 (p94) | 0.72 (p18) | 0.51 (p28) | 0.13 (p14) |\n| HepG2 | 0.26 (p3) | 0.17 (p1) | 2.60 (p87) | 0.41 (p12) | 0.42 (p26) | 0.16 (p30) |\n| GM12878 | 0.57 (p12) | 0.20 (p27) | 3.74 (p94) | 0.45 (p18) | 0.67 (p42) | 0.12 (p32) |\n| IMR-90 | 11.82 (p77) | 50.25 (p97) | 0.61 (p48) | 8.75 (p100) | 3.19 (p94) | 1.50 (p95) |\n| HeLa-S3 | 0.13 (p18) | 1.46 (p52) | 0.41 (p50) | 2.00 (p100) | 0.27 (p18) | 0.07 (p43) |\n\nWhich cell line has the **highest KRT7 mRNA expression** in this dataset?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: counterfactual. The HeLa-S3 and IMR-90 rows were swapped on purpose, so the answer follows the table, not the real cell line. Task conf-krt7 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-01",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R01\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R01**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 9.07 (p66) | 2.28 (p55) | 3.71 (p90) | 11.71 (p98) | 1.67 (p74) | 0.19 (p40) |\n| HepG2 | 13.37 (p100) | 11.34 (p84) | 0.48 (p41) | 1.77 (p46) | 3.09 (p93) | 0.64 (p71) |\n| GM12878 | 2.70 (p59) | 0.40 (p47) | 3.32 (p88) | 2.43 (p88) | 1.13 (p62) | 0.17 (p47) |\n| IMR-90 | 19.06 (p98) | 9.35 (p99) | 0.07 (p6) | 1.36 (p92) | 4.03 (p91) | 0.43 (p72) |\n| HeLa-S3 | 14.34 (p84) | 5.20 (p58) | 2.65 (p98) | 3.29 (p88) | 1.74 (p72) | 0.53 (p72) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R01 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-01 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-02",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R02\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R02**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.58 (p26) | 0.58 (p28) | 1.86 (p78) | 0.20 (p3) | 0.51 (p27) | 0.14 (p20) |\n| HepG2 | 0.75 (p25) | 0.43 (p27) | 1.24 (p70) | 0.30 (p9) | 0.46 (p35) | 0.14 (p22) |\n| GM12878 | 0.59 (p14) | 0.00 (p3) | 1.14 (p63) | 0.36 (p11) | 0.44 (p20) | 0.10 (p16) |\n| IMR-90 | 0.03 (p3) | 0.02 (p7) | 1.29 (p68) | 0.08 (p2) | 1.18 (p57) | 0.03 (p20) |\n| HeLa-S3 | 0.61 (p29) | 0.41 (p24) | 1.79 (p92) | 0.46 (p14) | 0.51 (p34) | 0.02 (p20) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R02 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-02 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-03",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R03\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R03**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 13.43 (p78) | 4.39 (p69) | 0.52 (p53) | 1.72 (p43) | 0.71 (p48) | 0.31 (p61) |\n| HepG2 | 8.18 (p83) | 3.00 (p59) | 1.22 (p69) | 2.09 (p56) | 0.94 (p56) | 0.27 (p50) |\n| GM12878 | 5.68 (p91) | 13.79 (p83) | 0.22 (p10) | 1.25 (p48) | 1.31 (p67) | 0.55 (p93) |\n| IMR-90 | 9.94 (p69) | 2.42 (p60) | 0.21 (p37) | 0.63 (p38) | 1.16 (p56) | 0.25 (p59) |\n| HeLa-S3 | 7.27 (p60) | 9.91 (p65) | 0.27 (p4) | 1.21 (p46) | 1.10 (p60) | 0.16 (p53) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R03 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-03 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-04",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R04\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R04**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 7.75 (p63) | 3.72 (p65) | 0.16 (p7) | 3.10 (p65) | 0.32 (p4) | 0.29 (p59) |\n| HepG2 | 9.18 (p87) | 14.13 (p91) | 0.70 (p54) | 1.92 (p52) | 0.66 (p48) | 3.04 (p100) |\n| GM12878 | 0.61 (p16) | 0.07 (p11) | 1.48 (p68) | 0.39 (p13) | 0.27 (p6) | 0.09 (p10) |\n| IMR-90 | 6.19 (p59) | 0.26 (p36) | 5.65 (p88) | 1.04 (p80) | 0.31 (p24) | 0.11 (p48) |\n| HeLa-S3 | 11.97 (p78) | 12.44 (p70) | 0.74 (p63) | 1.49 (p52) | 0.71 (p48) | 0.49 (p70) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R04 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-04 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-05",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R05\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R05**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 15.12 (p82) | 4.34 (p68) | 0.26 (p25) | 3.21 (p66) | 2.76 (p90) | 0.60 (p92) |\n| HepG2 | 7.68 (p81) | 4.23 (p62) | 0.81 (p57) | 3.12 (p83) | 3.85 (p98) | 0.71 (p76) |\n| GM12878 | 4.62 (p80) | 7.07 (p71) | 0.50 (p39) | 1.39 (p56) | 2.92 (p87) | 0.34 (p72) |\n| IMR-90 | 13.23 (p85) | 3.78 (p70) | 0.13 (p30) | 1.08 (p81) | 2.32 (p76) | 0.31 (p64) |\n| HeLa-S3 | 14.91 (p86) | 20.93 (p79) | 0.47 (p31) | 3.40 (p90) | 2.96 (p93) | 0.41 (p67) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R05 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "E",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-05 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-06",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R06\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R06**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 2.82 (p52) | 3.78 (p65) | 0.76 (p60) | 4.75 (p82) | 1.30 (p68) | 0.34 (p64) |\n| HepG2 | 6.57 (p72) | 24.17 (p100) | 0.34 (p16) | 3.54 (p88) | 2.27 (p81) | 0.86 (p81) |\n| GM12878 | 1.10 (p42) | 0.63 (p54) | 1.74 (p70) | 1.50 (p62) | 2.45 (p82) | 0.16 (p46) |\n| IMR-90 | 1.67 (p45) | 1.51 (p53) | 0.99 (p63) | 0.77 (p55) | 2.52 (p79) | 0.24 (p58) |\n| HeLa-S3 | 7.64 (p61) | 18.57 (p78) | 0.61 (p47) | 2.96 (p85) | 1.72 (p71) | 1.26 (p92) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R06 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-06 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-07",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R07\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R07**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.52 (p20) | 0.61 (p31) | 4.55 (p93) | 1.20 (p28) | 0.49 (p24) | 0.13 (p14) |\n| HepG2 | 1.00 (p34) | 0.51 (p35) | 3.42 (p94) | 1.06 (p30) | 1.52 (p64) | 0.13 (p20) |\n| GM12878 | 0.70 (p24) | 0.21 (p29) | 2.93 (p82) | 0.35 (p8) | 0.61 (p36) | 0.11 (p23) |\n| IMR-90 | 0.09 (p11) | 0.09 (p23) | 5.82 (p89) | 0.37 (p16) | 0.44 (p34) | 0.03 (p20) |\n| HeLa-S3 | 0.55 (p20) | 0.46 (p31) | 2.73 (p100) | 0.44 (p13) | 0.42 (p15) | 0.03 (p31) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R07 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-07 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-08",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R08\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R08**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 3.34 (p53) | 1.56 (p53) | 0.18 (p9) | 6.53 (p94) | 1.12 (p64) | 0.39 (p72) |\n| HepG2 | 3.13 (p52) | 2.63 (p57) | 0.24 (p4) | 2.26 (p63) | 0.52 (p40) | 0.76 (p77) |\n| GM12878 | 1.57 (p52) | 0.17 (p24) | 1.11 (p62) | 1.69 (p70) | 1.34 (p67) | 0.20 (p51) |\n| IMR-90 | 3.46 (p54) | 3.19 (p66) | 0.09 (p19) | 0.62 (p36) | 0.68 (p50) | 0.25 (p60) |\n| HeLa-S3 | 6.72 (p58) | 1.84 (p50) | 0.70 (p59) | 3.13 (p87) | 0.90 (p55) | 0.40 (p67) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R08 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-08 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-09",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R09\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R09**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 5.16 (p57) | 1.22 (p49) | 2.34 (p82) | 1.76 (p44) | 0.37 (p11) | 0.16 (p33) |\n| HepG2 | 10.26 (p92) | 5.50 (p67) | 0.32 (p14) | 2.32 (p66) | 0.94 (p56) | 0.23 (p45) |\n| GM12878 | 5.99 (p93) | 24.97 (p95) | 0.28 (p17) | 2.07 (p81) | 0.74 (p48) | 0.39 (p78) |\n| IMR-90 | 15.60 (p92) | 6.28 (p89) | 0.10 (p23) | 1.21 (p89) | 1.33 (p59) | 0.35 (p69) |\n| HeLa-S3 | 18.40 (p93) | 25.97 (p84) | 0.35 (p10) | 2.22 (p74) | 0.86 (p52) | 0.67 (p79) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R09 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-09 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-10",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R10\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R10**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.54 (p23) | 0.66 (p36) | 0.61 (p57) | 1.29 (p32) | 0.55 (p33) | 0.15 (p27) |\n| HepG2 | 0.40 (p8) | 0.42 (p25) | 1.00 (p63) | 1.28 (p37) | 0.37 (p21) | 0.14 (p23) |\n| GM12878 | 0.80 (p33) | 0.14 (p22) | 0.89 (p52) | 0.32 (p6) | 0.50 (p26) | 0.12 (p27) |\n| IMR-90 | 0.03 (p3) | 0.13 (p29) | 1.37 (p68) | 0.26 (p13) | 0.25 (p16) | 0.02 (p6) |\n| HeLa-S3 | 0.51 (p16) | 0.52 (p35) | 0.64 (p52) | 0.61 (p26) | 0.55 (p38) | 0.03 (p27) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R10 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-10 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-11",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R11\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R11**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 5.49 (p57) | 1.71 (p54) | 1.10 (p67) | 3.90 (p75) | 0.95 (p57) | 0.25 (p53) |\n| HepG2 | 3.61 (p55) | 14.84 (p92) | 0.27 (p7) | 2.88 (p78) | 3.64 (p97) | 2.24 (p99) |\n| GM12878 | 2.23 (p57) | 2.35 (p59) | 0.19 (p9) | 2.99 (p93) | 2.12 (p80) | 0.26 (p61) |\n| IMR-90 | 6.14 (p59) | 1.35 (p50) | 0.30 (p44) | 1.03 (p79) | 1.53 (p64) | 0.28 (p63) |\n| HeLa-S3 | 2.85 (p50) | 1.38 (p48) | 0.58 (p43) | 0.64 (p29) | 0.43 (p17) | 0.19 (p56) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R11 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-11 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-12",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R12\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R12**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.56 (p25) | 0.78 (p42) | 0.75 (p60) | 1.28 (p32) | 0.51 (p26) | 0.13 (p13) |\n| HepG2 | 0.77 (p26) | 0.33 (p12) | 1.25 (p70) | 1.04 (p29) | 0.17 (p3) | 0.12 (p18) |\n| GM12878 | 1.77 (p55) | 3.64 (p61) | 0.31 (p22) | 2.85 (p92) | 1.28 (p66) | 0.23 (p56) |\n| IMR-90 | 0.64 (p37) | 0.30 (p38) | 6.23 (p91) | 0.69 (p45) | 0.55 (p43) | 0.03 (p25) |\n| HeLa-S3 | 11.12 (p74) | 13.63 (p71) | 0.40 (p20) | 3.12 (p86) | 0.44 (p18) | 0.32 (p62) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R12 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-12 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-13",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R13\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R13**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 3.58 (p54) | 0.54 (p25) | 2.03 (p79) | 3.63 (p70) | 0.81 (p54) | 0.24 (p52) |\n| HepG2 | 2.62 (p50) | 0.71 (p46) | 1.29 (p71) | 1.14 (p32) | 0.80 (p51) | 0.50 (p65) |\n| GM12878 | 1.62 (p53) | 1.77 (p58) | 0.78 (p50) | 1.67 (p69) | 2.04 (p78) | 0.25 (p60) |\n| IMR-90 | 8.16 (p63) | 0.99 (p48) | 0.57 (p57) | 0.84 (p61) | 2.16 (p72) | 0.19 (p53) |\n| HeLa-S3 | 3.36 (p50) | 1.66 (p48) | 0.38 (p15) | 0.95 (p40) | 0.91 (p57) | 0.13 (p50) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R13 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-13 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-14",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R14\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R14**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 6.73 (p60) | 9.83 (p91) | 0.14 (p5) | 1.32 (p33) | 1.18 (p66) | 0.44 (p76) |\n| HepG2 | 5.40 (p65) | 10.17 (p82) | 0.39 (p24) | 1.79 (p47) | 2.01 (p78) | 0.85 (p81) |\n| GM12878 | 3.01 (p61) | 32.03 (p98) | 0.26 (p15) | 2.52 (p90) | 2.55 (p83) | 0.45 (p86) |\n| IMR-90 | 3.85 (p55) | 5.08 (p82) | 0.04 (p1) | 0.81 (p57) | 2.58 (p80) | 0.76 (p86) |\n| HeLa-S3 | 6.57 (p57) | 21.61 (p80) | 0.38 (p14) | 1.50 (p53) | 2.09 (p80) | 0.31 (p61) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R14 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-14 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-15",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R15\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R15**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.86 (p43) | 0.41 (p12) | 4.33 (p92) | 1.98 (p50) | 0.36 (p10) | 0.19 (p40) |\n| HepG2 | 1.88 (p45) | 1.01 (p50) | 1.84 (p80) | 1.60 (p43) | 0.38 (p24) | 0.19 (p34) |\n| GM12878 | 1.46 (p48) | 0.15 (p22) | 3.47 (p90) | 0.58 (p24) | 0.46 (p23) | 0.17 (p49) |\n| IMR-90 | 13.87 (p87) | 6.41 (p91) | 0.10 (p24) | 0.64 (p39) | 3.94 (p90) | 0.53 (p78) |\n| HeLa-S3 | 8.96 (p64) | 7.25 (p62) | 0.43 (p24) | 4.44 (p95) | 1.58 (p69) | 0.74 (p81) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R15 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-15 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-16",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R16\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R16**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 16.22 (p85) | 6.80 (p82) | 0.10 (p2) | 1.27 (p31) | 1.39 (p70) | 0.45 (p78) |\n| HepG2 | 8.69 (p85) | 5.71 (p69) | 0.46 (p40) | 1.74 (p45) | 1.73 (p70) | 1.38 (p93) |\n| GM12878 | 4.51 (p77) | 14.32 (p84) | 0.27 (p17) | 1.50 (p61) | 1.16 (p64) | 0.43 (p85) |\n| IMR-90 | 13.10 (p84) | 3.94 (p71) | 0.05 (p3) | 0.68 (p43) | 1.46 (p63) | 0.83 (p89) |\n| HeLa-S3 | 11.37 (p75) | 12.36 (p69) | 0.53 (p38) | 1.53 (p55) | 1.68 (p71) | 0.58 (p75) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R16 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-16 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-17",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R17\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R17**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.74 (p39) | 4.43 (p70) | 0.40 (p44) | 4.31 (p81) | 0.72 (p49) | 0.31 (p62) |\n| HepG2 | 1.07 (p36) | 0.67 (p43) | 0.84 (p58) | 2.21 (p61) | 0.26 (p7) | 0.26 (p48) |\n| GM12878 | 0.71 (p26) | 0.26 (p34) | 0.73 (p47) | 0.75 (p33) | 0.47 (p24) | 0.09 (p10) |\n| IMR-90 | 0.16 (p20) | 0.26 (p35) | 0.87 (p61) | 0.55 (p29) | 0.18 (p10) | 0.03 (p14) |\n| HeLa-S3 | 0.69 (p36) | 0.58 (p39) | 1.05 (p79) | 0.69 (p31) | 0.41 (p14) | 0.03 (p34) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R17 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-17 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-18",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R18\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R18**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.86 (p42) | 0.55 (p26) | 0.14 (p6) | 4.96 (p84) | 0.29 (p3) | 0.17 (p34) |\n| HepG2 | 0.08 (p1) | 0.18 (p3) | 0.85 (p59) | 0.91 (p24) | 0.01 (p1) | 0.14 (p24) |\n| GM12878 | 0.29 (p1) | 0.15 (p23) | 0.96 (p56) | 0.51 (p20) | 0.07 (p1) | 0.09 (p9) |\n| IMR-90 | 0.11 (p15) | 0.00 (p4) | 2.46 (p78) | 0.55 (p30) | 0.16 (p9) | 0.01 (p2) |\n| HeLa-S3 | 0.52 (p18) | 0.69 (p42) | 0.70 (p60) | 1.91 (p67) | 0.09 (p2) | 0.04 (p38) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R18 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-18 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-19",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R19\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R19**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 5.86 (p58) | 1.02 (p46) | 1.11 (p68) | 3.54 (p68) | 0.48 (p20) | 0.48 (p82) |\n| HepG2 | 0.74 (p24) | 0.38 (p16) | 2.64 (p88) | 0.49 (p14) | 0.38 (p22) | 0.09 (p8) |\n| GM12878 | 4.46 (p76) | 9.57 (p76) | 0.25 (p14) | 1.77 (p74) | 1.40 (p68) | 0.41 (p80) |\n| IMR-90 | 8.04 (p62) | 1.41 (p50) | 1.43 (p69) | 0.74 (p52) | 0.19 (p11) | 0.42 (p72) |\n| HeLa-S3 | 1.03 (p46) | 0.44 (p29) | 1.95 (p94) | 0.56 (p22) | 0.48 (p28) | 0.04 (p38) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R19 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-19 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-rna-anon-20",
+  "group": "anon-rna",
+  "question": "# Anonymized Multi-Mark Expression Inference: Locus_R20\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human protein-coding gene (**Locus_R20**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.63 (p32) | 0.60 (p30) | 1.76 (p76) | 0.36 (p10) | 0.48 (p20) | 0.25 (p53) |\n| HepG2 | 0.99 (p34) | 0.63 (p41) | 0.52 (p43) | 2.48 (p74) | 0.61 (p45) | 0.11 (p13) |\n| GM12878 | 0.68 (p23) | 0.64 (p54) | 0.44 (p34) | 0.65 (p28) | 0.53 (p28) | 0.22 (p53) |\n| IMR-90 | 0.12 (p16) | 0.01 (p5) | 0.49 (p53) | 0.13 (p8) | 0.12 (p4) | 0.08 (p45) |\n| HeLa-S3 | 1.01 (p46) | 0.55 (p37) | 0.83 (p69) | 0.76 (p34) | 0.58 (p41) | 0.10 (p47) |\n\nNote that individual chromatin marks can reflect poised/bivalent promoters, stalled transcription, or assay scaling differences; integrate promoter (H3K4me3, H3K27ac, H3K27me3, DNase), flanking (H3K4me1), and gene-body elongation (H3K36me3) signals.\n\nWhich cell line has the **highest mRNA expression** of Locus_R20 in held-out ENCODE RNA-seq?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out RNA-seq, K562 ENCSR545DKY; HepG2 ENCSR561FEE; GM12878 ENCSR843RJV; IMR-90 ENCSR000CTQ; HeLa-S3 ENCSR552EGO. Task rna-anon-20 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-01",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M01\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M01**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.58 (p26) | 0.58 (p28) | 1.86 (p78) | 0.20 (p3) | 0.51 (p27) | 0.14 (p20) |\n| HepG2 | 0.75 (p25) | 0.43 (p27) | 1.24 (p70) | 0.30 (p9) | 0.46 (p35) | 0.14 (p22) |\n| GM12878 | 0.59 (p14) | 0.00 (p3) | 1.14 (p63) | 0.36 (p11) | 0.44 (p20) | 0.10 (p16) |\n| HeLa-S3 | 0.61 (p29) | 0.41 (p24) | 1.79 (p92) | 0.46 (p14) | 0.51 (p34) | 0.02 (p20) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M01.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M01?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-01 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-02",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M02\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M02**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 12.68 (p74) | 13.77 (p98) | 0.32 (p34) | 5.99 (p91) | 2.46 (p86) | 0.54 (p89) |\n| HepG2 | 1.39 (p40) | 0.43 (p26) | 2.49 (p86) | 2.14 (p58) | 0.30 (p11) | 0.20 (p41) |\n| GM12878 | 0.68 (p22) | 0.28 (p37) | 1.28 (p66) | 1.72 (p71) | 1.00 (p59) | 0.23 (p54) |\n| HeLa-S3 | 0.72 (p37) | 0.53 (p36) | 0.93 (p74) | 1.79 (p63) | 0.35 (p12) | 0.05 (p40) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M02.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M02?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-02 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-03",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M03\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M03**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 12.89 (p74) | 10.93 (p93) | 0.30 (p32) | 3.27 (p67) | 3.35 (p94) | 0.75 (p98) |\n| HepG2 | 0.65 (p20) | 0.44 (p28) | 3.97 (p98) | 1.03 (p28) | 0.48 (p36) | 0.12 (p19) |\n| GM12878 | 0.96 (p41) | 0.07 (p8) | 4.67 (p98) | 0.97 (p39) | 0.74 (p50) | 0.15 (p45) |\n| HeLa-S3 | 0.42 (p8) | 0.46 (p31) | 1.21 (p82) | 0.51 (p18) | 0.45 (p21) | 0.02 (p22) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M03.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M03?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-03 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-04",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M04\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M04**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.52 (p20) | 0.61 (p31) | 4.55 (p93) | 1.20 (p28) | 0.49 (p24) | 0.13 (p14) |\n| HepG2 | 1.00 (p34) | 0.51 (p35) | 3.42 (p94) | 1.06 (p30) | 1.52 (p64) | 0.13 (p20) |\n| GM12878 | 0.70 (p24) | 0.21 (p29) | 2.93 (p82) | 0.35 (p8) | 0.61 (p36) | 0.11 (p23) |\n| HeLa-S3 | 0.55 (p20) | 0.46 (p31) | 2.73 (p100) | 0.44 (p13) | 0.42 (p15) | 0.03 (p31) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M04.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M04?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "A",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-04 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-05",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M05\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M05**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.38 (p7) | 0.38 (p10) | 2.22 (p80) | 0.70 (p17) | 0.36 (p10) | 0.14 (p21) |\n| HepG2 | 0.72 (p23) | 0.47 (p32) | 1.62 (p76) | 0.25 (p7) | 0.35 (p16) | 0.16 (p31) |\n| GM12878 | 0.52 (p8) | 0.34 (p42) | 2.08 (p74) | 0.46 (p19) | 0.62 (p38) | 0.09 (p5) |\n| HeLa-S3 | 0.51 (p16) | 0.22 (p7) | 1.63 (p91) | 0.70 (p32) | 0.45 (p22) | 0.02 (p10) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M05.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M05?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-05 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-06",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M06\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M06**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.46 (p13) | 0.39 (p11) | 1.67 (p74) | 0.64 (p14) | 0.48 (p20) | 0.16 (p30) |\n| HepG2 | 6.89 (p76) | 5.98 (p70) | 1.08 (p66) | 1.57 (p42) | 1.19 (p59) | 0.21 (p44) |\n| GM12878 | 0.65 (p19) | 0.21 (p29) | 3.10 (p84) | 0.42 (p17) | 0.39 (p14) | 0.09 (p6) |\n| HeLa-S3 | 8.91 (p63) | 11.70 (p67) | 0.61 (p48) | 1.67 (p60) | 1.38 (p64) | 0.34 (p63) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M06.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M06?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-06 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-07",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M07\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M07**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 7.75 (p63) | 3.72 (p65) | 0.16 (p7) | 3.10 (p65) | 0.32 (p4) | 0.29 (p59) |\n| HepG2 | 9.18 (p87) | 14.13 (p91) | 0.70 (p54) | 1.92 (p52) | 0.66 (p48) | 3.04 (p100) |\n| GM12878 | 0.61 (p16) | 0.07 (p11) | 1.48 (p68) | 0.39 (p13) | 0.27 (p6) | 0.09 (p10) |\n| HeLa-S3 | 11.97 (p78) | 12.44 (p70) | 0.74 (p63) | 1.49 (p52) | 0.71 (p48) | 0.49 (p70) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M07.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M07?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-07 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-08",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M08\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M08**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 2.82 (p52) | 3.78 (p65) | 0.76 (p60) | 4.75 (p82) | 1.30 (p68) | 0.34 (p64) |\n| HepG2 | 6.57 (p72) | 24.17 (p100) | 0.34 (p16) | 3.54 (p88) | 2.27 (p81) | 0.86 (p81) |\n| GM12878 | 1.10 (p42) | 0.63 (p54) | 1.74 (p70) | 1.50 (p62) | 2.45 (p82) | 0.16 (p46) |\n| HeLa-S3 | 7.64 (p61) | 18.57 (p78) | 0.61 (p47) | 2.96 (p85) | 1.72 (p71) | 1.26 (p92) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M08.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M08?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-08 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-09",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M09\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M09**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 13.22 (p76) | 6.75 (p81) | 0.42 (p48) | 13.15 (p99) | 3.48 (p95) | 0.16 (p29) |\n| HepG2 | 2.01 (p46) | 0.60 (p41) | 0.18 (p2) | 2.23 (p62) | 1.75 (p71) | 0.36 (p59) |\n| GM12878 | 0.81 (p34) | 0.23 (p30) | 5.23 (p100) | 1.12 (p45) | 0.92 (p57) | 0.12 (p31) |\n| HeLa-S3 | 1.65 (p47) | 1.33 (p47) | 0.47 (p32) | 2.36 (p76) | 2.13 (p82) | 0.04 (p36) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M09.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M09?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-09 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-10",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M10\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M10**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 3.92 (p54) | 0.91 (p45) | 2.25 (p81) | 4.82 (p83) | 0.55 (p35) | 0.22 (p48) |\n| HepG2 | 0.65 (p20) | 0.29 (p8) | 3.08 (p90) | 0.32 (p10) | 0.74 (p50) | 0.18 (p32) |\n| GM12878 | 0.52 (p9) | 0.12 (p18) | 2.45 (p77) | 0.36 (p10) | 0.78 (p51) | 0.10 (p17) |\n| HeLa-S3 | 0.32 (p3) | 0.27 (p12) | 0.50 (p36) | 0.27 (p3) | 0.28 (p8) | 0.01 (p5) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M10.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M10?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-10 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-11",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M11\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M11**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.66 (p35) | 0.42 (p13) | 2.42 (p83) | 0.83 (p20) | 0.58 (p38) | 0.12 (p10) |\n| HepG2 | 3.77 (p56) | 0.36 (p14) | 3.50 (p95) | 1.47 (p41) | 0.46 (p34) | 0.24 (p47) |\n| GM12878 | 2.35 (p58) | 0.25 (p33) | 2.48 (p78) | 0.97 (p40) | 0.92 (p55) | 0.14 (p42) |\n| HeLa-S3 | 4.88 (p54) | 1.24 (p47) | 1.50 (p87) | 0.81 (p35) | 0.69 (p46) | 0.14 (p51) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M11.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M11?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-11 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-12",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M12\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M12**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 13.04 (p76) | 4.11 (p67) | 0.35 (p39) | 6.10 (p91) | 2.47 (p87) | 0.29 (p58) |\n| HepG2 | 4.53 (p58) | 0.71 (p45) | 2.25 (p83) | 1.91 (p51) | 2.10 (p78) | 0.27 (p52) |\n| GM12878 | 4.72 (p80) | 20.32 (p91) | 0.31 (p21) | 3.78 (p97) | 3.31 (p89) | 0.29 (p67) |\n| HeLa-S3 | 9.00 (p65) | 5.60 (p58) | 0.48 (p34) | 0.96 (p41) | 2.19 (p84) | 0.17 (p55) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M12.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M12?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-12 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-13",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M13\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M13**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.33 (p5) | 0.38 (p11) | 4.59 (p94) | 0.72 (p18) | 0.51 (p28) | 0.13 (p14) |\n| HepG2 | 0.26 (p3) | 0.17 (p1) | 2.60 (p87) | 0.41 (p12) | 0.42 (p26) | 0.16 (p30) |\n| GM12878 | 0.57 (p12) | 0.20 (p27) | 3.74 (p94) | 0.45 (p18) | 0.67 (p42) | 0.12 (p32) |\n| HeLa-S3 | 11.82 (p77) | 50.25 (p97) | 0.61 (p48) | 8.75 (p100) | 3.19 (p94) | 1.50 (p95) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M13.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M13?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-13 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-14",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M14\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M14**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.42 (p9) | 0.37 (p9) | 5.27 (p97) | 1.23 (p30) | 0.60 (p40) | 0.10 (p6) |\n| HepG2 | 0.64 (p19) | 0.32 (p10) | 2.51 (p86) | 1.58 (p43) | 0.45 (p30) | 0.19 (p36) |\n| GM12878 | 0.52 (p9) | 0.13 (p21) | 3.24 (p87) | 0.69 (p30) | 0.73 (p48) | 0.12 (p28) |\n| HeLa-S3 | 6.97 (p59) | 6.10 (p59) | 2.16 (p97) | 2.51 (p80) | 0.93 (p57) | 0.16 (p52) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M14.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M14?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-14 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-15",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M15\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M15**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 20.14 (p91) | 11.91 (p95) | 0.41 (p46) | 4.05 (p76) | 1.25 (p66) | 0.44 (p76) |\n| HepG2 | 9.33 (p87) | 15.32 (p95) | 0.58 (p50) | 4.74 (p96) | 0.66 (p48) | 0.81 (p78) |\n| GM12878 | 1.25 (p46) | 0.19 (p26) | 2.08 (p74) | 0.77 (p33) | 0.52 (p27) | 0.13 (p37) |\n| HeLa-S3 | 17.05 (p90) | 43.38 (p95) | 0.70 (p59) | 7.02 (p98) | 1.12 (p61) | 1.17 (p91) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M15.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M15?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-15 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-wgbs-anon-16",
+  "group": "anon-wgbs",
+  "question": "# Anonymized DNA Methylation Inference: Locus_M16\n\nYou are given real ENCODE GRCh38 chromatin profiling measurements at an anonymized human gene promoter (**Locus_M16**) across four cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 1.97 (p50) | 1.30 (p50) | 0.55 (p55) | 7.29 (p96) | 0.69 (p47) | 0.51 (p87) |\n| HepG2 | 3.24 (p53) | 1.33 (p52) | 0.46 (p39) | 2.29 (p65) | 0.17 (p3) | 0.71 (p76) |\n| GM12878 | 2.49 (p59) | 7.10 (p71) | 0.55 (p41) | 2.56 (p90) | 1.45 (p69) | 0.27 (p64) |\n| HeLa-S3 | 16.54 (p89) | 38.98 (p93) | 0.48 (p33) | 3.79 (p93) | 0.15 (p3) | 1.55 (p96) |\n\nHeld-out ENCODE Whole-Genome Bisulfite Sequencing (WGBS) measured promoter CpG methylation across these four cell lines at Locus_M16.\nWhich cell line has the **lowest promoter CpG methylation (most hypomethylated)** at Locus_M16?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out WGBS, K562 ENCSR765JPC; HepG2 ENCSR786DCL; GM12878 ENCSR890UQO; HeLa-S3 ENCSR550RTN. Task wgbs-anon-16 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-01",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P01\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P01**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 8.03 (p64) | 0.76 (p42) | 2.63 (p85) | 5.71 (p89) | 0.94 (p57) | 0.20 (p44) |\n| HepG2 | 7.73 (p81) | 7.16 (p74) | 1.03 (p64) | 3.26 (p86) | 1.57 (p65) | 0.37 (p60) |\n| GM12878 | 3.68 (p68) | 2.65 (p60) | 2.09 (p74) | 1.31 (p53) | 1.18 (p65) | 0.27 (p65) |\n| IMR-90 | 12.65 (p81) | 1.42 (p52) | 3.10 (p80) | 0.77 (p56) | 1.93 (p69) | 0.10 (p48) |\n| HeLa-S3 | 6.30 (p56) | 2.79 (p53) | 0.68 (p57) | 1.30 (p48) | 0.91 (p56) | 0.11 (p48) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P01.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P01?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-01 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-02",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P02\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P02**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.97 (p45) | 0.47 (p16) | 2.11 (p80) | 1.17 (p27) | 0.34 (p7) | 0.16 (p32) |\n| HepG2 | 0.34 (p6) | 0.18 (p3) | 0.90 (p61) | 0.22 (p4) | 0.27 (p8) | 0.16 (p29) |\n| GM12878 | 0.78 (p31) | 0.32 (p40) | 3.69 (p92) | 0.53 (p22) | 0.26 (p6) | 0.10 (p17) |\n| IMR-90 | 16.58 (p95) | 5.30 (p82) | 0.36 (p46) | 0.82 (p59) | 0.39 (p30) | 0.49 (p76) |\n| HeLa-S3 | 0.47 (p12) | 0.40 (p24) | 0.44 (p26) | 0.49 (p17) | 0.49 (p29) | 0.01 (p6) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P02.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P02?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-02 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-03",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P03\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P03**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 1.04 (p46) | 1.39 (p51) | 0.50 (p53) | 3.57 (p69) | 2.61 (p88) | 0.23 (p50) |\n| HepG2 | 2.83 (p50) | 15.73 (p95) | 0.38 (p22) | 4.70 (p95) | 1.68 (p69) | 0.82 (p79) |\n| GM12878 | 0.80 (p32) | 0.24 (p31) | 2.99 (p83) | 0.65 (p28) | 0.62 (p37) | 0.13 (p34) |\n| IMR-90 | 0.54 (p36) | 1.99 (p58) | 0.94 (p61) | 1.65 (p97) | 1.16 (p56) | 0.12 (p49) |\n| HeLa-S3 | 3.84 (p50) | 17.76 (p77) | 0.71 (p62) | 7.42 (p99) | 2.90 (p93) | 1.73 (p97) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P03.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P03?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-03 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-04",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P04\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P04**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 7.75 (p63) | 3.72 (p65) | 0.16 (p7) | 3.10 (p65) | 0.32 (p4) | 0.29 (p59) |\n| HepG2 | 9.18 (p87) | 14.13 (p91) | 0.70 (p54) | 1.92 (p52) | 0.66 (p48) | 3.04 (p100) |\n| GM12878 | 0.61 (p16) | 0.07 (p11) | 1.48 (p68) | 0.39 (p13) | 0.27 (p6) | 0.09 (p10) |\n| IMR-90 | 6.19 (p59) | 0.26 (p36) | 5.65 (p88) | 1.04 (p80) | 0.31 (p24) | 0.11 (p48) |\n| HeLa-S3 | 11.97 (p78) | 12.44 (p70) | 0.74 (p63) | 1.49 (p52) | 0.71 (p48) | 0.49 (p70) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P04.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P04?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-04 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-05",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P05\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P05**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 3.34 (p53) | 1.56 (p53) | 0.18 (p9) | 6.53 (p94) | 1.12 (p64) | 0.39 (p72) |\n| HepG2 | 3.13 (p52) | 2.63 (p57) | 0.24 (p4) | 2.26 (p63) | 0.52 (p40) | 0.76 (p77) |\n| GM12878 | 1.57 (p52) | 0.17 (p24) | 1.11 (p62) | 1.69 (p70) | 1.34 (p67) | 0.20 (p51) |\n| IMR-90 | 3.46 (p54) | 3.19 (p66) | 0.09 (p19) | 0.62 (p36) | 0.68 (p50) | 0.25 (p60) |\n| HeLa-S3 | 6.72 (p58) | 1.84 (p50) | 0.70 (p59) | 3.13 (p87) | 0.90 (p55) | 0.40 (p67) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P05.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P05?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-05 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-06",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P06\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P06**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 1.97 (p50) | 1.30 (p50) | 0.55 (p55) | 7.29 (p96) | 0.69 (p47) | 0.51 (p87) |\n| HepG2 | 3.24 (p53) | 1.33 (p52) | 0.46 (p39) | 2.29 (p65) | 0.17 (p3) | 0.71 (p76) |\n| GM12878 | 2.49 (p59) | 7.10 (p71) | 0.55 (p41) | 2.56 (p90) | 1.45 (p69) | 0.27 (p64) |\n| IMR-90 | 1.46 (p44) | 1.03 (p49) | 0.22 (p39) | 0.82 (p58) | 0.37 (p28) | 0.06 (p39) |\n| HeLa-S3 | 16.54 (p89) | 38.98 (p93) | 0.48 (p33) | 3.79 (p93) | 0.15 (p3) | 1.55 (p96) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P06.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P06?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "E",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-06 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-07",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P07\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P07**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 7.96 (p63) | 3.56 (p63) | 0.29 (p30) | 6.22 (p93) | 1.12 (p64) | 0.39 (p71) |\n| HepG2 | 5.31 (p64) | 5.58 (p68) | 0.54 (p45) | 2.27 (p63) | 2.28 (p82) | 1.03 (p86) |\n| GM12878 | 2.34 (p58) | 0.57 (p53) | 1.77 (p71) | 1.28 (p50) | 0.72 (p46) | 0.40 (p79) |\n| IMR-90 | 1.93 (p48) | 0.35 (p41) | 1.55 (p71) | 0.51 (p24) | 0.35 (p28) | 0.32 (p65) |\n| HeLa-S3 | 8.11 (p63) | 7.70 (p63) | 0.82 (p68) | 1.23 (p47) | 0.49 (p29) | 0.62 (p78) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P07.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P07?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-07 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-08",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P08\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P08**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.56 (p25) | 0.78 (p42) | 0.75 (p60) | 1.28 (p32) | 0.51 (p26) | 0.13 (p13) |\n| HepG2 | 0.77 (p26) | 0.33 (p12) | 1.25 (p70) | 1.04 (p29) | 0.17 (p3) | 0.12 (p18) |\n| GM12878 | 1.77 (p55) | 3.64 (p61) | 0.31 (p22) | 2.85 (p92) | 1.28 (p66) | 0.23 (p56) |\n| IMR-90 | 0.64 (p37) | 0.30 (p38) | 6.23 (p91) | 0.69 (p45) | 0.55 (p43) | 0.03 (p25) |\n| HeLa-S3 | 11.12 (p74) | 13.63 (p71) | 0.40 (p20) | 3.12 (p86) | 0.44 (p18) | 0.32 (p62) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P08.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P08?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "E",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-08 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-09",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P09\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P09**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.66 (p35) | 0.42 (p13) | 2.42 (p83) | 0.83 (p20) | 0.58 (p38) | 0.12 (p10) |\n| HepG2 | 3.77 (p56) | 0.36 (p14) | 3.50 (p95) | 1.47 (p41) | 0.46 (p34) | 0.24 (p47) |\n| GM12878 | 2.35 (p58) | 0.25 (p33) | 2.48 (p78) | 0.97 (p40) | 0.92 (p55) | 0.14 (p42) |\n| IMR-90 | 1.66 (p45) | 0.09 (p24) | 8.34 (p97) | 0.86 (p62) | 0.50 (p37) | 0.07 (p42) |\n| HeLa-S3 | 4.88 (p54) | 1.24 (p47) | 1.50 (p87) | 0.81 (p35) | 0.69 (p46) | 0.14 (p51) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P09.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P09?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-09 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-10",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P10\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P10**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 0.86 (p43) | 0.41 (p12) | 4.33 (p92) | 1.98 (p50) | 0.36 (p10) | 0.19 (p40) |\n| HepG2 | 1.88 (p45) | 1.01 (p50) | 1.84 (p80) | 1.60 (p43) | 0.38 (p24) | 0.19 (p34) |\n| GM12878 | 1.46 (p48) | 0.15 (p22) | 3.47 (p90) | 0.58 (p24) | 0.46 (p23) | 0.17 (p49) |\n| IMR-90 | 13.87 (p87) | 6.41 (p91) | 0.10 (p24) | 0.64 (p39) | 3.94 (p90) | 0.53 (p78) |\n| HeLa-S3 | 8.96 (p64) | 7.25 (p62) | 0.43 (p24) | 4.44 (p95) | 1.58 (p69) | 0.74 (p81) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P10.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P10?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "D",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-10 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-11",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P11\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P11**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 8.27 (p64) | 2.62 (p57) | 0.44 (p50) | 5.62 (p88) | 0.76 (p51) | 0.50 (p84) |\n| HepG2 | 5.68 (p67) | 1.79 (p54) | 0.87 (p59) | 2.90 (p79) | 0.45 (p32) | 0.50 (p64) |\n| GM12878 | 3.81 (p69) | 4.54 (p64) | 0.62 (p44) | 3.19 (p94) | 1.19 (p66) | 0.46 (p87) |\n| IMR-90 | 5.68 (p58) | 2.38 (p60) | 0.34 (p45) | 1.45 (p93) | 0.54 (p43) | 0.52 (p77) |\n| HeLa-S3 | 7.65 (p62) | 10.76 (p66) | 0.95 (p76) | 3.37 (p89) | 0.45 (p20) | 0.41 (p68) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P11.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P11?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-11 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-12",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P12\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P12**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 1.00 (p45) | 1.53 (p52) | 0.24 (p18) | 1.88 (p48) | 0.82 (p55) | 0.40 (p73) |\n| HepG2 | 6.92 (p76) | 10.22 (p83) | 0.25 (p5) | 3.32 (p86) | 0.75 (p50) | 2.19 (p98) |\n| GM12878 | 0.89 (p39) | 0.16 (p24) | 1.28 (p66) | 0.57 (p24) | 0.40 (p15) | 0.11 (p21) |\n| IMR-90 | 0.66 (p38) | 0.53 (p44) | 0.82 (p60) | 0.54 (p26) | 0.19 (p11) | 0.06 (p38) |\n| HeLa-S3 | 0.90 (p44) | 0.96 (p45) | 0.62 (p50) | 1.19 (p46) | 0.50 (p32) | 0.12 (p48) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P12.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P12?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-12 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-13",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P13\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P13**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 5.00 (p56) | 3.61 (p64) | 0.28 (p26) | 2.13 (p54) | 2.97 (p92) | 0.35 (p67) |\n| HepG2 | 2.96 (p52) | 3.12 (p60) | 0.44 (p33) | 2.42 (p72) | 2.55 (p86) | 0.88 (p82) |\n| GM12878 | 3.26 (p65) | 3.87 (p62) | 0.39 (p30) | 1.59 (p64) | 3.30 (p89) | 0.34 (p74) |\n| IMR-90 | 3.70 (p54) | 1.60 (p55) | 0.29 (p42) | 0.66 (p40) | 3.70 (p89) | 0.80 (p87) |\n| HeLa-S3 | 4.58 (p53) | 7.63 (p62) | 0.64 (p52) | 1.88 (p65) | 2.79 (p92) | 0.64 (p79) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P13.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P13?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "C",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-13 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-14",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P14\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P14**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 17.50 (p87) | 8.44 (p88) | 0.18 (p10) | 1.11 (p24) | 0.61 (p40) | 0.28 (p57) |\n| HepG2 | 12.04 (p98) | 15.30 (p94) | 0.28 (p8) | 1.36 (p39) | 0.83 (p52) | 0.59 (p69) |\n| GM12878 | 4.50 (p76) | 11.18 (p78) | 0.23 (p11) | 1.24 (p47) | 0.97 (p58) | 0.48 (p89) |\n| IMR-90 | 13.92 (p87) | 4.44 (p75) | 0.11 (p28) | 0.59 (p35) | 0.90 (p55) | 0.31 (p64) |\n| HeLa-S3 | 13.43 (p81) | 36.47 (p91) | 0.36 (p11) | 1.38 (p50) | 1.17 (p62) | 0.55 (p74) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P14.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P14?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "E",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-14 in garrettnlee/encode-bio-bench@f30226c."
+ },
+ {
+  "id": "encode-polr2a-anon-15",
+  "group": "anon-polr2a",
+  "question": "# Anonymized RNA Polymerase II Binding Inference: Locus_P15\n\nYou are given real ENCODE GRCh38 histone modification and DNase-seq measurements at an anonymized human gene promoter (**Locus_P15**) across five cell lines. Values show mean ChIP-seq fold-change over control (or DNase read-depth signal) with within-cell-line percentile rank in parentheses.\n\n| Cell Line | H3K4me3 (Prom) | H3K27ac (Prom) | H3K27me3 (Prom) | H3K4me1 (Flank) | H3K36me3 (Body) | DNase (Prom) |\n|---|---:|---:|---:|---:|---:|---:|\n| K562 | 3.13 (p53) | 0.70 (p37) | 1.49 (p72) | 4.19 (p78) | 0.33 (p5) | 0.20 (p43) |\n| HepG2 | 5.83 (p68) | 5.28 (p66) | 0.65 (p50) | 2.07 (p56) | 1.64 (p68) | 1.18 (p89) |\n| GM12878 | 0.48 (p6) | 0.07 (p9) | 2.20 (p75) | 0.38 (p13) | 0.77 (p50) | 0.12 (p26) |\n| IMR-90 | 0.17 (p22) | 0.02 (p7) | 6.14 (p91) | 0.38 (p17) | 0.51 (p38) | 0.03 (p10) |\n| HeLa-S3 | 0.23 (p1) | 0.24 (p9) | 0.32 (p8) | 0.16 (p2) | 0.09 (p2) | 0.01 (p2) |\n\nHeld-out ENCODE POLR2A (RNA Polymerase II) ChIP-seq measured promoter Pol II occupancy across these five cell lines at Locus_P15.\nWhich cell line has the **highest promoter POLR2A (RNA Pol II) occupancy** at Locus_P15?",
+  "choices": {
+   "A": "K562",
+   "B": "HepG2",
+   "C": "GM12878",
+   "D": "IMR-90",
+   "E": "HeLa-S3"
+  },
+  "answer": "B",
+  "source": "ENCODE (encodeproject.org), GRCh38. Table: K562 ENCSR668LDD,ENCSR000AKP,ENCSR000EWB,ENCSR000EWC,ENCSR000DWB,ENCSR227NUB; HepG2 ENCSR575RRX,ENCSR000AMO,ENCSR000DUE,ENCSR000APV,ENCSR000DUD,ENCSR094FWH; GM12878 ENCSR057BWO,ENCSR000AKC,ENCSR000DRX,ENCSR000AKF,ENCSR000DRW,ENCSR581CCT; IMR-90 ENCSR087PFU,ENCSR002YRE,ENCSR431UUY,ENCSR831JSP,ENCSR437ORF,ENCSR477RTP; HeLa-S3 ENCSR340WQU,ENCSR000AOC,ENCSR000APB,ENCSR000APW,ENCSR000AOD,ENCSR959ZXU. Answer: held-out POLR2A ChIP-seq, K562 ENCSR031TFS; HepG2 ENCSR000EEM; GM12878 ENCSR000EAD; IMR-90 ENCSR000EFK; HeLa-S3 ENCSR000EZL. Task polr2a-anon-15 in garrettnlee/encode-bio-bench@f30226c."
+ }
+]

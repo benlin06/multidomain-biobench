@@ -26,8 +26,8 @@ def load():
                 errors.append(f"{where}: missing {', '.join(missing)}")
                 continue
             ch = it["choices"]
-            if not isinstance(ch, dict) or not 2 <= len(ch) <= 4 or set(ch) != set("ABCD"[:len(ch)]):
-                errors.append(f"{where}: choices must be A,B (up to D)")
+            if not isinstance(ch, dict) or not 2 <= len(ch) <= 5 or set(ch) != set("ABCDE"[:len(ch)]):
+                errors.append(f"{where}: choices must be A,B (up to E)")
             elif it["answer"] not in ch:
                 errors.append(f"{where}: answer is not one of the choices")
             elif it["id"] in seen:
@@ -71,16 +71,22 @@ def report(items, rows):
     got = {(r["id"], r["digest"]): r["answer"] for r in rows}
     out = ["| Section | Questions | Answered | Correct | Accuracy | Chance |", "|---|---|---|---|---|---|"]
     accs = []
-    for s in sorted({i["section"] for i in items}):
-        all_s = [i for i in items if i["section"] == s]
+    def row(name, all_s):
         done = [i for i in all_s if got.get((i["id"], digest(i)))]
         if not done:
-            out.append(f"| {s} | {len(all_s)} | 0 | - | - | - |")
-            continue
+            out.append(f"| {name} | {len(all_s)} | 0 | - | - | - |")
+            return None
         k = sum(got[i["id"], digest(i)] == i["answer"] for i in done)
         chance = sum(1 / len(i["choices"]) for i in done) / len(done)
-        accs.append(k / len(done))
-        out.append(f"| {s} | {len(all_s)} | {len(done)} | {k} | {k/len(done):.0%} | {chance:.0%} |")
+        out.append(f"| {name} | {len(all_s)} | {len(done)} | {k} | {k/len(done):.0%} | {chance:.0%} |")
+        return k / len(done)
+    for s in sorted({i["section"] for i in items}):
+        all_s = [i for i in items if i["section"] == s]
+        acc = row(s, all_s)
+        if acc is not None:
+            accs.append(acc)
+        for g in sorted({i["group"] for i in all_s if i.get("group")}):
+            row(f"{s} / {g}", [i for i in all_s if i.get("group") == g])
     if accs:
         out.append(f"\nMean of section accuracies: {sum(accs)/len(accs):.0%} ({len(accs)} sections)")
     out.append("Failed or unreadable answers are excluded. Small sections are pilots.")
@@ -127,7 +133,7 @@ def main():
                 break
             continue
         fails = 0
-        found = re.findall(r'"answer"\s*:\s*"([A-D])"', reply)
+        found = re.findall(r'"answer"\s*:\s*"([A-E])"', reply)
         answer = found[-1] if found and found[-1] in it["choices"] else None
         row = {"id": it["id"], "digest": digest(it), "model": a.model, "answer": answer, "reply": reply}
         rows.append(row)
