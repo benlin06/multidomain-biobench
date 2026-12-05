@@ -57,6 +57,8 @@ score per sub-task; every measure is in each model's `summary.json`.
   per sub-task plus the composite. Columns: `model`,
   `task`, `subset`, `measure`, `value`, `n`, `correct`, `unparsed`, `source` (`graded` from the
   raw answers, or `stored`). Written by `scripts/run_grader.py`.
+- `combined_scores.png`: the combined-score graph in the main README (four tasks, 1/4 weight
+  each; `combined` rows in `comparison.csv`). Drawn by `scripts/plot_combined.py`.
 - `<model>/raw_outputs.jsonl`: every answer the model gave, one per line: `task`, `id`, `model`,
   `response`. Epigenetics and cancer dependency answers come from
   [encode-bio-bench](https://github.com/garrettnlee/encode-bio-bench) and

@@ -64,6 +64,12 @@ with `invalid_json`.
 Bioacoustics has no single accuracy: its sub-tasks measure different things, so each is
 reported on its own row. How the answer key was built is in `tasks/bioacoustics/methods.md`.
 
+## Combined score
+
+For a model with all four tasks, the combined score (0–100) is the mean of the four task scores,
+each weighted 1/4. A task's score is its accuracy × 100; for bioacoustics it is the composite
+score in `results/<model>/bioacoustics_stored_composite.json`.
+
 ## Output
 
 `results/<model>/summary.json` has every measure for that model. `results/comparison.csv` has one

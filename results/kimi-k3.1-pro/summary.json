@@ -659,5 +659,14 @@
     }
    ]
   }
+ },
+ "combined": {
+  "equal_weight_0_100": 55.8,
+  "tasks_0_100": {
+   "cancer_dependency": 87.0,
+   "epigenetics": 76.5,
+   "microbiome": 27.6,
+   "bioacoustics": 32.2
+  }
  }
 }

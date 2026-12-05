@@ -3,7 +3,7 @@
 Can a model read complex data across areas of biology? Each task is a set of questions about
 data from one area. Every question is asked in a fresh conversation and graded by code.
 
-| Task | Items | What the model does |
+| Task | Samples | What the model does |
 |---|---:|---|
 | [`epigenetics`](tasks/epigenetics/expected_behavior.md) | 85 | Reads an ENCODE chromatin table and picks the cell line with the highest expression, lowest DNA methylation or highest Pol II binding |
 | [`cancer_dependency`](tasks/cancer_dependency/expected_behavior.md) | 100 | Reads DepMap features and picks the cell line (or gene) with the strongest dependency or drug sensitivity |
@@ -13,16 +13,37 @@ data from one area. Every question is asked in a fresh conversation and graded b
 Results so far, with one comparison table for all four tasks, are in [results/](results/README.md).
 How each task is graded is in [grader/rubric.md](grader/rubric.md).
 
+## Combined score
+
+![Combined score by model: kimi-k3.1-pro 55.8, deepseek-v4.1-flash 51.1, glm 50.8; qwen3.8-2.4t has no combined score](results/combined_scores.png)
+
+The combined score is the mean of the four task scores on a 0–100 scale, each task weighted 1/4.
+A task's score is its accuracy × 100; for bioacoustics it is the composite score. Each segment
+is that task's contribution (its score ÷ 4).
+
+| Model | Combined | Epigenetics | Cancer dependency | Microbiome | Bioacoustics |
+|---|---:|---:|---:|---:|---:|
+| kimi-k3.1-pro | 55.8 | 76.5 | 87.0 | 27.6 | 32.2 |
+| deepseek-v4.1-flash | 51.1 | 72.9 | 85.0 | 23.2 | 23.4 |
+| glm | 50.8 | 76.5 | 81.0 | 18.4 | 27.3 |
+| qwen3.8-2.4t | – | 75.3 | 81.0 | 12.8 | not run |
+
+- qwen3.8-2.4t was not run on bioacoustics, so it has no combined score.
+- Microbiome is the 250-profile run, and bioacoustics was run with a later model version for
+  `glm` and `deepseek-v4.1-flash`; see [results/](results/README.md).
+- The tasks differ in difficulty and in what chance scores (20% on the first three), so the
+  combined score ranks models; it is not a percent of questions answered correctly.
+
 ## Layout
 
     tasks/<task>/
         prompt.md               the prompt sent to the model
-        input.json              the data for each item (microbiome: profiles.jsonl.gz; bioacoustics: <set>/input.jsonl)
+        input.json              the data for each sample (microbiome: profiles.jsonl.gz; bioacoustics: <set>/input.jsonl)
         answer_key.*            the correct answers; never sent to the model
         expected_behavior.md    what a correct answer looks like, sources, limits
     grader/                     grade.py, rubric.md, tests/
-    scripts/                    run_tasks.py, run_grader.py, reproduce_results.sh
-    results/<model>/            raw_outputs.jsonl, summary.json; results/comparison.csv
+    scripts/                    run_tasks.py, run_grader.py, plot_combined.py, reproduce_results.sh
+    results/<model>/            raw_outputs.jsonl, summary.json; results/comparison.csv, combined_scores.png
 
 ## Run (Python 3.9+; `pip install pandas` for the bioacoustics scores)
 
@@ -30,6 +51,7 @@ How each task is graded is in [grader/rubric.md](grader/rubric.md).
     export OPENAI_API_KEY=...
     python3 scripts/run_tasks.py --model MODEL --base-url URL
     python3 scripts/run_grader.py
+    python3 scripts/plot_combined.py      # redraws the graph; needs matplotlib
 
 `run_tasks.py` asks all four tasks through any OpenAI-compatible endpoint, and `run_grader.py`
 grades all four. By default it asks 50 microbiome profiles per class (250 total);

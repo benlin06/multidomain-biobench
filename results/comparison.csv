@@ -34,6 +34,7 @@ deepseek-v4.1-flash,bioacoustics,pilot_B,accuracy,0.48,50,,,graded
 deepseek-v4.1-flash,bioacoustics,pilot_C,accuracy,0.36,50,,,graded
 deepseek-v4.1-flash,bioacoustics,pilot_D,peak_within_2khz,0.5,50,,,graded
 deepseek-v4.1-flash,bioacoustics,composite,composite_0_100,23.4,,,,stored
+deepseek-v4.1-flash,combined,all,equal_weight_0_100,51.1,,,,derived
 glm,cancer_dependency,all,accuracy,0.81,100,81,17,graded
 glm,cancer_dependency,named_control,accuracy,1.0,15,15,0,graded
 glm,cancer_dependency,named_conflict,accuracy,0.7333,15,11,4,graded
@@ -69,6 +70,7 @@ glm,bioacoustics,pilot_B,accuracy,0.82,50,,,graded
 glm,bioacoustics,pilot_C,accuracy,0.76,50,,,graded
 glm,bioacoustics,pilot_D,peak_within_2khz,0.78,50,,,graded
 glm,bioacoustics,composite,composite_0_100,27.3,,,,stored
+glm,combined,all,equal_weight_0_100,50.8,,,,derived
 kimi-k3.1-pro,cancer_dependency,all,accuracy,0.87,100,87,9,graded
 kimi-k3.1-pro,cancer_dependency,named_control,accuracy,1.0,15,15,0,graded
 kimi-k3.1-pro,cancer_dependency,named_conflict,accuracy,0.6667,15,10,5,graded
@@ -104,6 +106,7 @@ kimi-k3.1-pro,bioacoustics,pilot_B,accuracy,0.84,50,,,graded
 kimi-k3.1-pro,bioacoustics,pilot_C,accuracy,0.86,50,,,graded
 kimi-k3.1-pro,bioacoustics,pilot_D,peak_within_2khz,0.84,50,,,graded
 kimi-k3.1-pro,bioacoustics,composite,composite_0_100,32.2,,,,stored
+kimi-k3.1-pro,combined,all,equal_weight_0_100,55.8,,,,derived
 qwen3.8-2.4t,cancer_dependency,all,accuracy,0.81,100,81,15,graded
 qwen3.8-2.4t,cancer_dependency,named_control,accuracy,1.0,15,15,0,graded
 qwen3.8-2.4t,cancer_dependency,named_conflict,accuracy,0.6,15,9,5,graded

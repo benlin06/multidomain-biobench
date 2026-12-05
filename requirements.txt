@@ -1,3 +1,4 @@
 # Python 3.9+. scripts/run_tasks.py and grader/grade.py need nothing else.
 pandas  # bioacoustics grading in grader/grade.py
 pytest  # grader/tests
+matplotlib  # scripts/plot_combined.py
