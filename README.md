@@ -48,6 +48,7 @@ contribution (its score × its weight).
     grader/                     grade.py, rubric.md, tests/
     scripts/                    run_tasks.py, run_grader.py, plot_combined.py, reproduce_results.sh
     results/<model>/            raw_outputs.jsonl, summary.json; results/comparison.csv, combined_scores.png
+    docs/                       the GitHub Pages site; docs/data/site.json is built by scripts/build_site.py
 
 ## Run (Python 3.9+; `pip install pandas` for the bioacoustics scores)
 
@@ -69,6 +70,15 @@ scores) is here.
 
 Bioacoustics scores are tables of several measures, not one accuracy: `results/comparison.csv` has one headline score per sub-task,
 and `results/<model>/summary.json` has all of them.
+
+## Website
+
+`docs/` is a static page for browsing every sample, answer and score. To publish it, set
+Settings → Pages → Source: Deploy from a branch, `main`, `/docs`. After results change,
+rebuild its data and preview it:
+
+    python3 scripts/build_site.py
+    python3 -m http.server -d docs 8000
 
 ## Limits
 
