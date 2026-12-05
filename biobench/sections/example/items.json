@@ -1,0 +1,9 @@
+[
+  {
+    "id": "example-001",
+    "question": "EXAMPLE ONLY, never scored. Paste the data here as text, then ask one question about it.",
+    "choices": {"A": "first option", "B": "second option"},
+    "answer": "A",
+    "source": "where the data and the correct answer come from"
+  }
+]
