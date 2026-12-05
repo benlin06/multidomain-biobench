@@ -1,7 +1,0 @@
-label,dataset,run_id,log,status,tasks
-glm54,insect-acoustics/trackb-v0@v2,c7d47949-64a8-49cc-9da0-86400b89f0d1,20261205-154430__trackb-v0__glm54.log,ok,
-glm54,insect-acoustics/pilot-v0@v1,f7fc17ff-5eca-40e7-9d51-4742eca8f53c,20261205-154430__pilot-v0__glm54.log,ok,
-deepseek-flash,insect-acoustics/trackb-v0@v2,deecb64a-908e-4b7e-a7e2-27850a6ab8fb,20261205-154430__trackb-v0__deepseek-flash.log,ok,
-deepseek-flash,insect-acoustics/pilot-v0@v1,e22482a5-a744-4ae1-bc0e-3d1f2a962235,20261205-154430__pilot-v0__deepseek-flash.log,ok,
-kimi-k31-pro,insect-acoustics/trackb-v0@v2,4b9dc537-d209-4d8d-aa48-76eb4c54f71f,20261205-160954__trackb-v0__kimi-k31-pro.log,ok | 9 task(s) errored,
-kimi-k31-pro,insect-acoustics/pilot-v0@v1,4496fe86-9b98-4eee-98e2-ef5a9b44849a,20261205-160954__pilot-v0__kimi-k31-pro.log,ok | 1 task(s) errored,

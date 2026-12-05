@@ -8,7 +8,7 @@
 - roughly where on Earth the recording was made
 - whether there is an insect in it at all
 
-All of this is scored against ground truth that does not depend on any model. Every answer in `answer_key.csv` is built by `build_trackb.py` directly from the human labels (Panama Raven annotations, InsectSet459 uploader labels and recordist temperatures) plus our own `taxonomy.csv`. No classifier is used anywhere.
+All of this is scored against ground truth that does not depend on any model. Every answer in `answer_key.csv` is built by the build script (not in this repo) directly from the human labels (Panama Raven annotations, InsectSet459 uploader labels and recordist temperatures) plus our own `taxonomy.csv`. No classifier is used anywhere.
 
 **What the benchmark adds.** Bioacoustic benchmarks already exist; they are listed under prior work below. This one adds four things:
 
@@ -44,7 +44,7 @@ The BCI soundscape detections (14.2 M labels, 25 units, 2024–25) are human-ann
 | **B5_region_assemblage** | 15 | 2–3 species from the same realm calling together | Realm | Same as above |
 | **B6_abstain** | 30 non-insect, 18 insect, 10 insect mixed with noise | One clip | Insect present? If so, Orthoptera or Cicadidae | False-alarm rate (overall and on birds and frogs), miss rate (clean and noisy), group accuracy |
 
-**Baseline for B3_temperature.** The baseline predicts the mean logged temperature of all other recordings of the same species. Its MAE is printed by `score_trackb.py`. A model that doesn't beat that isn't reading pulse rate.
+**Baseline for B3_temperature.** The baseline predicts the mean logged temperature of all other recordings of the same species. Its MAE is printed by `grader/grade_bioacoustics_trackb.py`. A model that doesn't beat that isn't reading pulse rate.
 
 **B4 (time of day and season) is not built.** None of these clips has a timestamp that says anything ecological. The Panama training recordings were made in cages, and the InsectSet459 metadata has no time field. It becomes buildable from the BCI soundscapes, using Panama-local time from the filenames and the sunrise and sunset columns already in your environment table. Score it as night vs dawn/dusk vs day, plus wet vs dry season.
 
@@ -76,7 +76,7 @@ The BCI soundscape detections (14.2 M labels, 25 units, 2024–25) are human-ann
 | Baseline | Number | Where it comes from |
 |---|---|---|
 | Chance | B1_openset 10%, B3_warmer 50%, B5 20%, B6 50% | Design |
-| Constant guess | B2 "always 2": MAE 0.67 (Panama), 1.0 (InsectSet459). B3 species mean: MAE printed by the scorer | `score_trackb.py` |
+| Constant guess | B2 "always 2": MAE 0.67 (Panama), 1.0 (InsectSet459). B3 species mean: MAE printed by the scorer | `grader/grade_bioacoustics_trackb.py` |
 | Human expert | **To run.** 50 Panama images, 1–2 Symes-lab members | Ceiling |
 
 These baselines come from the answer key itself, not from any model. They are the floor: they show what score you get without reading the spectrogram, so a model's number means something. No classifier baseline is used.
@@ -90,79 +90,14 @@ These baselines come from the answer key itself, not from any model. They are th
 | **InsectSet459** (Faiß, Ghani & Stowell 2026) | Data, plus CNN baselines | Uses its Train split as the public half |
 | **BirdCLEF** (annual) | Bird-only, audio-only classification | — |
 
-## How to run
-
-**First time only**, from the Spectrogram Benchmark folder in Command Prompt:
-
-```
-python unpack_images.py
-pip install anthropic openai google-genai pandas
-set ANTHROPIC_API_KEY=sk-ant-...
-```
-
-Use `OPENAI_API_KEY` or `GEMINI_API_KEY` for the other providers. `set` only lasts for that Command Prompt window.
-
-**1. Smoke test.** This runs 10 random cases, about 1–2 minutes:
-
-```
-python run_benchmark.py --set trackb_v0 --provider anthropic --model claude-opus-5-5 --limit 10
-```
-
-Open `results\trackb_v0__claude-opus-5-5.jsonl` and check that the answers are JSON.
-
-**2. Full run.** Re-running the same command without `--limit` resumes and skips cases already answered:
-
-```
-python run_benchmark.py --set trackb_v0 --provider anthropic --model claude-opus-5-5
-python run_benchmark.py --set pilot_v0  --provider anthropic --model claude-opus-5-5
-```
-
-For other models, use `--provider openai` or `--provider gemini` with `--model` set to the model ID your account lists.
-
-**3. Score:**
-
-```
-python score_trackb.py --key trackb_v0/answer_key.csv --responses results/trackb_v0__claude-opus-5-5.jsonl
-python pilot_v0/score.py --key pilot_v0/answer_key.csv --responses results/pilot_v0__claude-opus-5-5.jsonl
-```
-
-To compare models, concatenate their result files and score once. The scorers group by `model`.
-
-**Volume.**
-
-- Track B: 439 requests and 503 images, about 0.7 M input tokens per model.
-- Pilot: 200 requests and 900 images, about 1.2 M.
-
-Check your provider's per-token price before the full run.
-
-**Practical notes.**
-
-- `--workers 4` sends 4 requests at once. Lower it if you hit rate limits.
-- Failed cases are written to `*.errors.jsonl` and retried on the next run.
-- `--tasks B3_temperature,B3_warmer` runs a subset.
-- The runner adds an "Image k:" label before each image, so prompts that refer to "Image 2" are unambiguous.
-
-**Checks done.**
-
-- **Anthropic and OpenAI:** the request formats were checked against the SDKs with a mocked server.
-- **Gemini:** not tested against a live API, so do a `--limit 10` run first.
-- **End to end:** the whole pipeline (runner → results file → both scorers) ran with `--provider dummy`.
-
-**Rebuild or extend.**
-
-```
-python build_trackb.py --symes "C:/Users/Sarvesh/Symes" --out trackb_v0
-```
-
-This needs `copy_for_benchmark.py` to have been run, plus `pip install soundfile`. To add species, add recordings to both `trackb_iss_selection.csv` and `trackb_insectset459_files.csv`, then re-run the copy and the build.
 
 ## Data availability and reproducibility
 
-This repository contains the benchmark code, task definitions (`test_cases.jsonl`), answer keys, taxonomy, selection lists and model scores. It does **not** contain the spectrogram images or the audio:
+This repository contains the runner and graders, task definitions (`input.jsonl`), answer keys, taxonomy, selection lists and model scores. It does **not** contain the spectrogram images or the audio:
 
-- **Spectrogram images** (`trackb_v0/images/`, `pilot_v0/images/`) are not included. They are rebuilt from the audio by `build_trackb.py` and `pilot_v0/build_pilot.py`.
+- **Spectrogram images** (`trackb_v0/images/`, `pilot_v0/images/`) are not included. They are rebuilt from the audio by build scripts that are not in this repo.
 - **Panamanian katydid recordings** (Symes lab) are unpublished and are not distributed here.
-- **InsectSet459** (Faiß, Ghani & Stowell 2026) and **ESC-50** are public; the exact files used are listed in `trackb_iss_selection.csv` and `trackb_insectset459_files.csv`.
+- **InsectSet459** (Faiß, Ghani & Stowell 2026) and **ESC-50** are public; the exact files used are listed in `trackb_v0/trackb_iss_selection.csv` and `trackb_v0/trackb_insectset459_files.csv`.
 
 To reproduce the benchmark, or to obtain the images or the Valkyrie task packages, contact the author: **Sarvesh Prabhu, sp2572@cornell.edu**.
 

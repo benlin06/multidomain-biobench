@@ -1,2 +1,4 @@
-# Python 3.9+, standard library only. pytest is needed only for grader/tests.
-pytest
+# scripts/run_tasks.py, scripts/run_grader.py and grader/grade.py need only Python 3.9+.
+pandas  # bioacoustics graders
+pytest  # grader/tests
+# scripts/run_bioacoustics.py also needs the SDK of the provider you call: anthropic, openai or google-genai

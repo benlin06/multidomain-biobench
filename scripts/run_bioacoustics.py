@@ -1,31 +1,32 @@
 """
-Send benchmark cases to a model and save its answers for scoring.
+Send bioacoustics cases to a model and save its answers for scoring.
 
-Works for both sets:
-  pilot_v0  (images in pilot_v0/images)
-  trackb_v0 (images in trackb_v0/images)
+Sets: trackb_v0, pilot_v0 (folders in tasks/bioacoustics/, each with input.jsonl and images/).
+The spectrogram images are not in this repo; put them in tasks/bioacoustics/<set>/images/.
 
-Setup (once, Command Prompt):
   pip install anthropic openai google-genai
-  set ANTHROPIC_API_KEY=...      (or OPENAI_API_KEY / GEMINI_API_KEY)
+  export ANTHROPIC_API_KEY=...      (or OPENAI_API_KEY / GEMINI_API_KEY)
+  python3 scripts/run_bioacoustics.py --set trackb_v0 --provider anthropic --model MODEL --limit 10
 
-Examples (run from the Spectrogram Benchmark folder):
-  python run_benchmark.py --set trackb_v0 --provider anthropic --model claude-opus-5-5 --limit 10
-  python run_benchmark.py --set trackb_v0 --provider anthropic --model claude-opus-5-5
-  python run_benchmark.py --set pilot_v0  --provider openai    --model <model id from your OpenAI account>
-  python run_benchmark.py --set trackb_v0 --provider gemini    --model <model id from Google AI Studio>
-
-Answers go to results/<set>__<model>.jsonl. Re-running the same command resumes: cases already answered are skipped.
+Answers go to results/bioacoustics/<set>__<model>.jsonl; rerunning skips cases already answered.
 Then score:
-  python score_trackb.py --key trackb_v0/answer_key.csv --responses results/trackb_v0__claude-opus-5-5.jsonl
-  python pilot_v0/score.py --key pilot_v0/answer_key.csv --responses results/pilot_v0__claude-opus-5-5.jsonl
+  python3 grader/grade_bioacoustics_trackb.py --key tasks/bioacoustics/trackb_v0/answer_key.csv --responses results/bioacoustics/<file>.jsonl
+  python3 grader/grade_bioacoustics_pilot.py --key tasks/bioacoustics/pilot_v0/answer_key.csv --responses results/bioacoustics/<file>.jsonl
 """
 import argparse, base64, json, os, random, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from threading import Lock
 
-HERE = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
+HERE = ROOT / "tasks" / "bioacoustics"
+
+
+def load_systems():
+    """system prompts from prompt.md: `## <system_id>` followed by a fenced block"""
+    import re
+    text = (HERE / "prompt.md").read_text(encoding="utf-8")
+    return {m.group(1): m.group(2) for m in re.finditer(r"^## (\S+)\n.*?```\n(.*?)\n```", text, re.S | re.M)}
 
 
 def b64(p):
@@ -111,15 +112,18 @@ def main():
 
     set_dir = HERE / a.set
     img_dir = set_dir / "images"
-    cases = [json.loads(l) for l in open(set_dir / "test_cases.jsonl", encoding="utf-8")]
+    cases = [json.loads(l) for l in open(set_dir / "input.jsonl", encoding="utf-8")]
+    systems = load_systems()
+    for c in cases:
+        c["system"] = systems[c["system_id"]]
     if a.tasks:
         want = set(a.tasks.split(","))
         cases = [c for c in cases if c.get("task", c.get("format")) in want]
     missing = {n for c in cases for n in (c.get("images") or []) if not (img_dir / n).exists()}
     if missing:
-        raise SystemExit(f"{len(missing)} images missing in {img_dir} (for trackb_v0, run unpack_images.py first)")
+        raise SystemExit(f"{len(missing)} images missing in {img_dir} (the spectrogram images are not in this repo)")
 
-    out = Path(a.out or HERE / "results" / f"{a.set}__{a.model.replace('/', '_')}.jsonl")
+    out = Path(a.out or ROOT / "results" / "bioacoustics" / f"{a.set}__{a.model.replace('/', '_')}.jsonl")
     out.parent.mkdir(exist_ok=True)
     done = set()
     if out.exists():

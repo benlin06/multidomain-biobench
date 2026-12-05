@@ -17,7 +17,6 @@ five cancer cell lines, or five genes in one cell line. The model picks one and 
 - `prompt.md`: the prompt template. `scripts/run_tasks.py` fills it from `input.json`.
 - `input.json`: per item, the title, context, table, question and choices. No answers.
 - `answer_key.json`: the answer, the measured values and the real cell line names per item.
-- `source_data/depmap_matrix.json`: the DepMap values the items were built from.
 
 Built from [garrettnlee/depmap-bio-bench](https://github.com/garrettnlee/depmap-bio-bench).
 The filled-in prompts are identical to the ones in that repo.
