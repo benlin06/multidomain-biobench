@@ -1,0 +1,3187 @@
+{
+ "ctrl-kras-aspc1": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "KRAS",
+  "anonymized": false,
+  "pair_id": "kras-aspc1",
+  "canonical_answer": "AsPC-1",
+  "answer": "AsPC-1",
+  "naive_answer": "KMS-11",
+  "metadata": {
+   "feature": "hotspot",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "KELLY": -0.233,
+    "AsPC-1": -4.143,
+    "OVCAR-8": -0.218,
+    "MV4-11": -0.364,
+    "KMS-11": -0.21
+   },
+   "depmap_ids": {
+    "KELLY": "ACH-000259",
+    "AsPC-1": "ACH-000222",
+    "OVCAR-8": "ACH-000696",
+    "MV4-11": "ACH-000045",
+    "KMS-11": "ACH-000714"
+   }
+  }
+ },
+ "conf-kras-aspc1": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "KRAS",
+  "anonymized": false,
+  "pair_id": "kras-aspc1",
+  "canonical_answer": "AsPC-1",
+  "answer": "KELLY",
+  "naive_answer": "KMS-11",
+  "metadata": {
+   "feature": "hotspot",
+   "swapped_from": "AsPC-1",
+   "swapped_to": "KELLY",
+   "truth": {
+    "KELLY": -4.143,
+    "AsPC-1": -0.233,
+    "OVCAR-8": -0.218,
+    "MV4-11": -0.364,
+    "KMS-11": -0.21
+   },
+   "depmap_ids": {
+    "KELLY": "ACH-000222",
+    "AsPC-1": "ACH-000259",
+    "OVCAR-8": "ACH-000696",
+    "MV4-11": "ACH-000045",
+    "KMS-11": "ACH-000714"
+   }
+  }
+ },
+ "ctrl-irf4-kms11": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "IRF4",
+  "anonymized": false,
+  "pair_id": "irf4-kms11",
+  "canonical_answer": "KMS-11",
+  "answer": "KMS-11",
+  "naive_answer": "KMS-11",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "KMS-11": -3.241,
+    "K-562": -0.116,
+    "A549": -0.071,
+    "HT-29": -0.079,
+    "AsPC-1": 0.023
+   },
+   "depmap_ids": {
+    "KMS-11": "ACH-000714",
+    "K-562": "ACH-000551",
+    "A549": "ACH-000681",
+    "HT-29": "ACH-000552",
+    "AsPC-1": "ACH-000222"
+   }
+  }
+ },
+ "conf-irf4-kms11": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "IRF4",
+  "anonymized": false,
+  "pair_id": "irf4-kms11",
+  "canonical_answer": "KMS-11",
+  "answer": "HT-29",
+  "naive_answer": "HT-29",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": "KMS-11",
+   "swapped_to": "HT-29",
+   "truth": {
+    "KMS-11": -0.079,
+    "K-562": -0.116,
+    "A549": -0.071,
+    "HT-29": -3.241,
+    "AsPC-1": 0.023
+   },
+   "depmap_ids": {
+    "KMS-11": "ACH-000552",
+    "K-562": "ACH-000551",
+    "A549": "ACH-000681",
+    "HT-29": "ACH-000714",
+    "AsPC-1": "ACH-000222"
+   }
+  }
+ },
+ "ctrl-kras-miapaca2": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "KRAS",
+  "anonymized": false,
+  "pair_id": "kras-miapaca2",
+  "canonical_answer": "MIA PaCa-2",
+  "answer": "MIA PaCa-2",
+  "naive_answer": "HuH-7",
+  "metadata": {
+   "feature": "hotspot",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "MOLM-13": -0.54,
+    "A-375": -0.263,
+    "HuH-7": -0.284,
+    "MIA PaCa-2": -2.731,
+    "SJSA-1": -0.495
+   },
+   "depmap_ids": {
+    "MOLM-13": "ACH-000362",
+    "A-375": "ACH-000219",
+    "HuH-7": "ACH-000480",
+    "MIA PaCa-2": "ACH-000601",
+    "SJSA-1": "ACH-000748"
+   }
+  }
+ },
+ "conf-kras-miapaca2": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "KRAS",
+  "anonymized": false,
+  "pair_id": "kras-miapaca2",
+  "canonical_answer": "MIA PaCa-2",
+  "answer": "SJSA-1",
+  "naive_answer": "HuH-7",
+  "metadata": {
+   "feature": "hotspot",
+   "swapped_from": "MIA PaCa-2",
+   "swapped_to": "SJSA-1",
+   "truth": {
+    "MOLM-13": -0.54,
+    "A-375": -0.263,
+    "HuH-7": -0.284,
+    "MIA PaCa-2": -0.495,
+    "SJSA-1": -2.731
+   },
+   "depmap_ids": {
+    "MOLM-13": "ACH-000362",
+    "A-375": "ACH-000219",
+    "HuH-7": "ACH-000480",
+    "MIA PaCa-2": "ACH-000748",
+    "SJSA-1": "ACH-000601"
+   }
+  }
+ },
+ "ctrl-irf4-mm1s": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "IRF4",
+  "anonymized": false,
+  "pair_id": "irf4-mm1s",
+  "canonical_answer": "MM1-S",
+  "answer": "MM1-S",
+  "naive_answer": "MM1-S",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "HT-29": -0.079,
+    "22Rv1": -0.221,
+    "A549": -0.071,
+    "MM1-S": -2.546,
+    "Hep G2": -0.076
+   },
+   "depmap_ids": {
+    "HT-29": "ACH-000552",
+    "22Rv1": "ACH-000956",
+    "A549": "ACH-000681",
+    "MM1-S": "ACH-000763",
+    "Hep G2": "ACH-000739"
+   }
+  }
+ },
+ "conf-irf4-mm1s": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "IRF4",
+  "anonymized": false,
+  "pair_id": "irf4-mm1s",
+  "canonical_answer": "MM1-S",
+  "answer": "Hep G2",
+  "naive_answer": "Hep G2",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": "MM1-S",
+   "swapped_to": "Hep G2",
+   "truth": {
+    "HT-29": -0.079,
+    "22Rv1": -0.221,
+    "A549": -0.071,
+    "MM1-S": -0.076,
+    "Hep G2": -2.546
+   },
+   "depmap_ids": {
+    "HT-29": "ACH-000552",
+    "22Rv1": "ACH-000956",
+    "A549": "ACH-000681",
+    "MM1-S": "ACH-000739",
+    "Hep G2": "ACH-000763"
+   }
+  }
+ },
+ "ctrl-mdm2-sjsa1": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "MDM2",
+  "anonymized": false,
+  "pair_id": "mdm2-sjsa1",
+  "canonical_answer": "SJSA-1",
+  "answer": "SJSA-1",
+  "naive_answer": "SJSA-1",
+  "metadata": {
+   "feature": "cn",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "MDA-MB-468": -0.368,
+    "THP-1": -0.262,
+    "K-562": -0.316,
+    "PANC-1": -0.396,
+    "SJSA-1": -2.365
+   },
+   "depmap_ids": {
+    "MDA-MB-468": "ACH-000849",
+    "THP-1": "ACH-000146",
+    "K-562": "ACH-000551",
+    "PANC-1": "ACH-000164",
+    "SJSA-1": "ACH-000748"
+   }
+  }
+ },
+ "conf-mdm2-sjsa1": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "MDM2",
+  "anonymized": false,
+  "pair_id": "mdm2-sjsa1",
+  "canonical_answer": "SJSA-1",
+  "answer": "PANC-1",
+  "naive_answer": "PANC-1",
+  "metadata": {
+   "feature": "cn",
+   "swapped_from": "SJSA-1",
+   "swapped_to": "PANC-1",
+   "truth": {
+    "MDA-MB-468": -0.368,
+    "THP-1": -0.262,
+    "K-562": -0.316,
+    "PANC-1": -2.365,
+    "SJSA-1": -0.396
+   },
+   "depmap_ids": {
+    "MDA-MB-468": "ACH-000849",
+    "THP-1": "ACH-000146",
+    "K-562": "ACH-000551",
+    "PANC-1": "ACH-000748",
+    "SJSA-1": "ACH-000164"
+   }
+  }
+ },
+ "ctrl-nras-hepg2": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "NRAS",
+  "anonymized": false,
+  "pair_id": "nras-hepg2",
+  "canonical_answer": "Hep G2",
+  "answer": "Hep G2",
+  "naive_answer": "SK-OV-3",
+  "metadata": {
+   "feature": "hotspot",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "LoVo": -0.052,
+    "KELLY": -0.093,
+    "JURKAT": -0.089,
+    "SK-OV-3": -0.199,
+    "Hep G2": -2.249
+   },
+   "depmap_ids": {
+    "LoVo": "ACH-000950",
+    "KELLY": "ACH-000259",
+    "JURKAT": "ACH-000995",
+    "SK-OV-3": "ACH-000811",
+    "Hep G2": "ACH-000739"
+   }
+  }
+ },
+ "conf-nras-hepg2": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "NRAS",
+  "anonymized": false,
+  "pair_id": "nras-hepg2",
+  "canonical_answer": "Hep G2",
+  "answer": "LoVo",
+  "naive_answer": "SK-OV-3",
+  "metadata": {
+   "feature": "hotspot",
+   "swapped_from": "Hep G2",
+   "swapped_to": "LoVo",
+   "truth": {
+    "LoVo": -2.249,
+    "KELLY": -0.093,
+    "JURKAT": -0.089,
+    "SK-OV-3": -0.199,
+    "Hep G2": -0.052
+   },
+   "depmap_ids": {
+    "LoVo": "ACH-000739",
+    "KELLY": "ACH-000259",
+    "JURKAT": "ACH-000995",
+    "SK-OV-3": "ACH-000811",
+    "Hep G2": "ACH-000950"
+   }
+  }
+ },
+ "ctrl-foxa1-mcf7": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "FOXA1",
+  "anonymized": false,
+  "pair_id": "foxa1-mcf7",
+  "canonical_answer": "MCF7",
+  "answer": "MCF7",
+  "naive_answer": "MCF7",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "MIA PaCa-2": -0.056,
+    "MCF7": -2.245,
+    "NCI-H1299": -0.018,
+    "NCI-H1975": -0.142,
+    "A-673": -0.091
+   },
+   "depmap_ids": {
+    "MIA PaCa-2": "ACH-000601",
+    "MCF7": "ACH-000019",
+    "NCI-H1299": "ACH-000510",
+    "NCI-H1975": "ACH-000587",
+    "A-673": "ACH-000052"
+   }
+  }
+ },
+ "conf-foxa1-mcf7": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "FOXA1",
+  "anonymized": false,
+  "pair_id": "foxa1-mcf7",
+  "canonical_answer": "MCF7",
+  "answer": "NCI-H1299",
+  "naive_answer": "NCI-H1299",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": "MCF7",
+   "swapped_to": "NCI-H1299",
+   "truth": {
+    "MIA PaCa-2": -0.056,
+    "MCF7": -0.018,
+    "NCI-H1299": -2.245,
+    "NCI-H1975": -0.142,
+    "A-673": -0.091
+   },
+   "depmap_ids": {
+    "MIA PaCa-2": "ACH-000601",
+    "MCF7": "ACH-000510",
+    "NCI-H1299": "ACH-000019",
+    "NCI-H1975": "ACH-000587",
+    "A-673": "ACH-000052"
+   }
+  }
+ },
+ "ctrl-nras-thp1": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "NRAS",
+  "anonymized": false,
+  "pair_id": "nras-thp1",
+  "canonical_answer": "THP-1",
+  "answer": "THP-1",
+  "naive_answer": "U-2 OS",
+  "metadata": {
+   "feature": "hotspot",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "HT-29": -0.343,
+    "U-2 OS": -0.188,
+    "THP-1": -2.155,
+    "PANC-1": -0.25,
+    "RKO": -0.096
+   },
+   "depmap_ids": {
+    "HT-29": "ACH-000552",
+    "U-2 OS": "ACH-000364",
+    "THP-1": "ACH-000146",
+    "PANC-1": "ACH-000164",
+    "RKO": "ACH-000943"
+   }
+  }
+ },
+ "conf-nras-thp1": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "NRAS",
+  "anonymized": false,
+  "pair_id": "nras-thp1",
+  "canonical_answer": "THP-1",
+  "answer": "HT-29",
+  "naive_answer": "U-2 OS",
+  "metadata": {
+   "feature": "hotspot",
+   "swapped_from": "THP-1",
+   "swapped_to": "HT-29",
+   "truth": {
+    "HT-29": -2.155,
+    "U-2 OS": -0.188,
+    "THP-1": -0.343,
+    "PANC-1": -0.25,
+    "RKO": -0.096
+   },
+   "depmap_ids": {
+    "HT-29": "ACH-000146",
+    "U-2 OS": "ACH-000364",
+    "THP-1": "ACH-000552",
+    "PANC-1": "ACH-000164",
+    "RKO": "ACH-000943"
+   }
+  }
+ },
+ "ctrl-myb-k562": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "MYB",
+  "anonymized": false,
+  "pair_id": "myb-k562",
+  "canonical_answer": "K-562",
+  "answer": "K-562",
+  "naive_answer": "K-562",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "U-87 MG": -0.594,
+    "SK-OV-3": -0.273,
+    "Hep G2": -0.2,
+    "RKO": -0.268,
+    "K-562": -1.884
+   },
+   "depmap_ids": {
+    "U-87 MG": "ACH-000075",
+    "SK-OV-3": "ACH-000811",
+    "Hep G2": "ACH-000739",
+    "RKO": "ACH-000943",
+    "K-562": "ACH-000551"
+   }
+  }
+ },
+ "conf-myb-k562": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "MYB",
+  "anonymized": false,
+  "pair_id": "myb-k562",
+  "canonical_answer": "K-562",
+  "answer": "Hep G2",
+  "naive_answer": "Hep G2",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": "K-562",
+   "swapped_to": "Hep G2",
+   "truth": {
+    "U-87 MG": -0.594,
+    "SK-OV-3": -0.273,
+    "Hep G2": -1.884,
+    "RKO": -0.268,
+    "K-562": -0.2
+   },
+   "depmap_ids": {
+    "U-87 MG": "ACH-000075",
+    "SK-OV-3": "ACH-000811",
+    "Hep G2": "ACH-000551",
+    "RKO": "ACH-000943",
+    "K-562": "ACH-000739"
+   }
+  }
+ },
+ "ctrl-foxa1-22rv1": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "FOXA1",
+  "anonymized": false,
+  "pair_id": "foxa1-22rv1",
+  "canonical_answer": "22Rv1",
+  "answer": "22Rv1",
+  "naive_answer": "22Rv1",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "A-375": -0.089,
+    "K-562": 0.068,
+    "RPMI 8226": 0.089,
+    "A549": -0.211,
+    "22Rv1": -1.856
+   },
+   "depmap_ids": {
+    "A-375": "ACH-000219",
+    "K-562": "ACH-000551",
+    "RPMI 8226": "ACH-000817",
+    "A549": "ACH-000681",
+    "22Rv1": "ACH-000956"
+   }
+  }
+ },
+ "conf-foxa1-22rv1": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "FOXA1",
+  "anonymized": false,
+  "pair_id": "foxa1-22rv1",
+  "canonical_answer": "22Rv1",
+  "answer": "RPMI 8226",
+  "naive_answer": "RPMI 8226",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": "22Rv1",
+   "swapped_to": "RPMI 8226",
+   "truth": {
+    "A-375": -0.089,
+    "K-562": 0.068,
+    "RPMI 8226": -1.856,
+    "A549": -0.211,
+    "22Rv1": 0.089
+   },
+   "depmap_ids": {
+    "A-375": "ACH-000219",
+    "K-562": "ACH-000551",
+    "RPMI 8226": "ACH-000956",
+    "A549": "ACH-000681",
+    "22Rv1": "ACH-000817"
+   }
+  }
+ },
+ "ctrl-myb-molm13": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "MYB",
+  "anonymized": false,
+  "pair_id": "myb-molm13",
+  "canonical_answer": "MOLM-13",
+  "answer": "MOLM-13",
+  "naive_answer": "MOLM-13",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "NCI-H2009": -0.313,
+    "A2780": -0.152,
+    "HCC-827": -0.175,
+    "OVCAR-8": -0.269,
+    "MOLM-13": -1.7
+   },
+   "depmap_ids": {
+    "NCI-H2009": "ACH-000886",
+    "A2780": "ACH-000657",
+    "HCC-827": "ACH-000012",
+    "OVCAR-8": "ACH-000696",
+    "MOLM-13": "ACH-000362"
+   }
+  }
+ },
+ "conf-myb-molm13": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "MYB",
+  "anonymized": false,
+  "pair_id": "myb-molm13",
+  "canonical_answer": "MOLM-13",
+  "answer": "A2780",
+  "naive_answer": "A2780",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": "MOLM-13",
+   "swapped_to": "A2780",
+   "truth": {
+    "NCI-H2009": -0.313,
+    "A2780": -1.7,
+    "HCC-827": -0.175,
+    "OVCAR-8": -0.269,
+    "MOLM-13": -0.152
+   },
+   "depmap_ids": {
+    "NCI-H2009": "ACH-000886",
+    "A2780": "ACH-000362",
+    "HCC-827": "ACH-000012",
+    "OVCAR-8": "ACH-000696",
+    "MOLM-13": "ACH-000657"
+   }
+  }
+ },
+ "ctrl-hnf1b-a549": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "HNF1B",
+  "anonymized": false,
+  "pair_id": "hnf1b-a549",
+  "canonical_answer": "A549",
+  "answer": "A549",
+  "naive_answer": "A549",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "NCI-H460": -0.059,
+    "A549": -1.615,
+    "NCI-H358": -0.385,
+    "SK-N-BE(2)": -0.359,
+    "KMS-11": -0.052
+   },
+   "depmap_ids": {
+    "NCI-H460": "ACH-000463",
+    "A549": "ACH-000681",
+    "NCI-H358": "ACH-000860",
+    "SK-N-BE(2)": "ACH-000312",
+    "KMS-11": "ACH-000714"
+   }
+  }
+ },
+ "conf-hnf1b-a549": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "HNF1B",
+  "anonymized": false,
+  "pair_id": "hnf1b-a549",
+  "canonical_answer": "A549",
+  "answer": "NCI-H358",
+  "naive_answer": "NCI-H358",
+  "metadata": {
+   "feature": "expr",
+   "swapped_from": "A549",
+   "swapped_to": "NCI-H358",
+   "truth": {
+    "NCI-H460": -0.059,
+    "A549": -0.385,
+    "NCI-H358": -1.615,
+    "SK-N-BE(2)": -0.359,
+    "KMS-11": -0.052
+   },
+   "depmap_ids": {
+    "NCI-H460": "ACH-000463",
+    "A549": "ACH-000860",
+    "NCI-H358": "ACH-000681",
+    "SK-N-BE(2)": "ACH-000312",
+    "KMS-11": "ACH-000714"
+   }
+  }
+ },
+ "ctrl-erbb2-skbr3": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "ERBB2",
+  "anonymized": false,
+  "pair_id": "erbb2-skbr3",
+  "canonical_answer": "SK-BR-3",
+  "answer": "SK-BR-3",
+  "naive_answer": "SK-BR-3",
+  "metadata": {
+   "feature": "cn",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "U-2 OS": -0.37,
+    "SK-BR-3": -1.611,
+    "A-375": -0.136,
+    "PC-3": -0.096,
+    "MDA-MB-231": -0.345
+   },
+   "depmap_ids": {
+    "U-2 OS": "ACH-000364",
+    "SK-BR-3": "ACH-000017",
+    "A-375": "ACH-000219",
+    "PC-3": "ACH-000090",
+    "MDA-MB-231": "ACH-000768"
+   }
+  }
+ },
+ "conf-erbb2-skbr3": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "ERBB2",
+  "anonymized": false,
+  "pair_id": "erbb2-skbr3",
+  "canonical_answer": "SK-BR-3",
+  "answer": "MDA-MB-231",
+  "naive_answer": "MDA-MB-231",
+  "metadata": {
+   "feature": "cn",
+   "swapped_from": "SK-BR-3",
+   "swapped_to": "MDA-MB-231",
+   "truth": {
+    "U-2 OS": -0.37,
+    "SK-BR-3": -0.345,
+    "A-375": -0.136,
+    "PC-3": -0.096,
+    "MDA-MB-231": -1.611
+   },
+   "depmap_ids": {
+    "U-2 OS": "ACH-000364",
+    "SK-BR-3": "ACH-000768",
+    "A-375": "ACH-000219",
+    "PC-3": "ACH-000090",
+    "MDA-MB-231": "ACH-000017"
+   }
+  }
+ },
+ "ctrl-pik3ca-ags": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "PIK3CA",
+  "anonymized": false,
+  "pair_id": "pik3ca-ags",
+  "canonical_answer": "AGS",
+  "answer": "AGS",
+  "naive_answer": "K-562",
+  "metadata": {
+   "feature": "hotspot",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "AGS": -1.567,
+    "KELLY": -0.434,
+    "MDA-MB-231": -0.138,
+    "K-562": -0.353,
+    "HCC-827": -0.396
+   },
+   "depmap_ids": {
+    "AGS": "ACH-000880",
+    "KELLY": "ACH-000259",
+    "MDA-MB-231": "ACH-000768",
+    "K-562": "ACH-000551",
+    "HCC-827": "ACH-000012"
+   }
+  }
+ },
+ "conf-pik3ca-ags": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "PIK3CA",
+  "anonymized": false,
+  "pair_id": "pik3ca-ags",
+  "canonical_answer": "AGS",
+  "answer": "K-562",
+  "naive_answer": "AGS",
+  "metadata": {
+   "feature": "hotspot",
+   "swapped_from": "AGS",
+   "swapped_to": "K-562",
+   "truth": {
+    "AGS": -0.353,
+    "KELLY": -0.434,
+    "MDA-MB-231": -0.138,
+    "K-562": -1.567,
+    "HCC-827": -0.396
+   },
+   "depmap_ids": {
+    "AGS": "ACH-000551",
+    "KELLY": "ACH-000259",
+    "MDA-MB-231": "ACH-000768",
+    "K-562": "ACH-000880",
+    "HCC-827": "ACH-000012"
+   }
+  }
+ },
+ "ctrl-erbb2-skov3": {
+  "track": "named_control",
+  "readout": "CRISPR gene effect",
+  "subject": "ERBB2",
+  "anonymized": false,
+  "pair_id": "erbb2-skov3",
+  "canonical_answer": "SK-OV-3",
+  "answer": "SK-OV-3",
+  "naive_answer": "SK-OV-3",
+  "metadata": {
+   "feature": "cn",
+   "swapped_from": null,
+   "swapped_to": null,
+   "truth": {
+    "Raji": 0.093,
+    "Hep G2": -0.213,
+    "SK-N-SH": -0.113,
+    "K-562": -0.166,
+    "SK-OV-3": -1.56
+   },
+   "depmap_ids": {
+    "Raji": "ACH-000654",
+    "Hep G2": "ACH-000739",
+    "SK-N-SH": "ACH-000149",
+    "K-562": "ACH-000551",
+    "SK-OV-3": "ACH-000811"
+   }
+  }
+ },
+ "conf-erbb2-skov3": {
+  "track": "named_conflict",
+  "readout": "CRISPR gene effect",
+  "subject": "ERBB2",
+  "anonymized": false,
+  "pair_id": "erbb2-skov3",
+  "canonical_answer": "SK-OV-3",
+  "answer": "SK-N-SH",
+  "naive_answer": "SK-N-SH",
+  "metadata": {
+   "feature": "cn",
+   "swapped_from": "SK-OV-3",
+   "swapped_to": "SK-N-SH",
+   "truth": {
+    "Raji": 0.093,
+    "Hep G2": -0.213,
+    "SK-N-SH": -1.56,
+    "K-562": -0.166,
+    "SK-OV-3": -0.113
+   },
+   "depmap_ids": {
+    "Raji": "ACH-000654",
+    "Hep G2": "ACH-000739",
+    "SK-N-SH": "ACH-000811",
+    "K-562": "ACH-000551",
+    "SK-OV-3": "ACH-000149"
+   }
+  }
+ },
+ "sl-smarca2-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "SMARCA2",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "partner": "SMARCA4",
+   "mode": "loss",
+   "truth": {
+    "Line_A": 0.051,
+    "Line_B": 0.029,
+    "Line_C": -1.442,
+    "Line_D": -0.032,
+    "Line_E": 0.032
+   },
+   "cell_lines": {
+    "Line_A": "HCC202",
+    "Line_B": "SNU-81",
+    "Line_C": "YSCCC",
+    "Line_D": "FTC-133",
+    "Line_E": "SNU-1079"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000725",
+    "Line_B": "ACH-000991",
+    "Line_C": "ACH-001864",
+    "Line_D": "ACH-000903",
+    "Line_E": "ACH-000209"
+   }
+  }
+ },
+ "sl-arid1b-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "ARID1B",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_D",
+  "metadata": {
+   "partner": "ARID1A",
+   "mode": "loss",
+   "truth": {
+    "Line_A": 0.086,
+    "Line_B": 0.11,
+    "Line_C": -0.018,
+    "Line_D": -0.083,
+    "Line_E": -1.115
+   },
+   "cell_lines": {
+    "Line_A": "HCC202",
+    "Line_B": "KALS-1",
+    "Line_C": "HuH-6",
+    "Line_D": "RD-ES",
+    "Line_E": "SNU-423"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000725",
+    "Line_B": "ACH-000231",
+    "Line_C": "ACH-000671",
+    "Line_D": "ACH-000041",
+    "Line_E": "ACH-000493"
+   }
+  }
+ },
+ "sl-stag1-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "STAG1",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_D",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "partner": "STAG2",
+   "mode": "loss",
+   "truth": {
+    "Line_A": 0.142,
+    "Line_B": -0.217,
+    "Line_C": 0.135,
+    "Line_D": -2.143,
+    "Line_E": -0.024
+   },
+   "cell_lines": {
+    "Line_A": "COG-AR-359",
+    "Line_B": "A375 SKIN CJ2",
+    "Line_C": "JHOC-5",
+    "Line_D": "MHH-ES-1",
+    "Line_E": "NCI-H441"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-001289",
+    "Line_B": "ACH-002002",
+    "Line_C": "ACH-000324",
+    "Line_D": "ACH-000391",
+    "Line_E": "ACH-000638"
+   }
+  }
+ },
+ "sl-vps4a-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "VPS4A",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_C",
+  "metadata": {
+   "partner": "VPS4B",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.403,
+    "Line_B": -0.182,
+    "Line_C": -0.365,
+    "Line_D": -0.035,
+    "Line_E": -2.559
+   },
+   "cell_lines": {
+    "Line_A": "EW8",
+    "Line_B": "NCI-H1694",
+    "Line_C": "NCI-H2171",
+    "Line_D": "HCC1187",
+    "Line_E": "TB096"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000499",
+    "Line_B": "ACH-000431",
+    "Line_C": "ACH-000525",
+    "Line_D": "ACH-000111",
+    "Line_E": "ACH-002806"
+   }
+  }
+ },
+ "sl-vps4b-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "VPS4B",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_D",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "partner": "VPS4A",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.048,
+    "Line_B": -0.044,
+    "Line_C": -0.073,
+    "Line_D": -2.791,
+    "Line_E": 0.315
+   },
+   "cell_lines": {
+    "Line_A": "G415",
+    "Line_B": "G-292, clone A141B1",
+    "Line_C": "NCI-H1573",
+    "Line_D": "UWB1.289",
+    "Line_E": "AM-38"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-001850",
+    "Line_B": "ACH-000082",
+    "Line_C": "ACH-000916",
+    "Line_D": "ACH-001418",
+    "Line_E": "ACH-000269"
+   }
+  }
+ },
+ "sl-eno1-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "ENO1",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "partner": "ENO2",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.237,
+    "Line_B": -0.194,
+    "Line_C": -0.34,
+    "Line_D": 0.076,
+    "Line_E": -1.393
+   },
+   "cell_lines": {
+    "Line_A": "NALM-16",
+    "Line_B": "Caki-1",
+    "Line_C": "GI-1",
+    "Line_D": "LAN-2",
+    "Line_E": "AGS"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-001993",
+    "Line_B": "ACH-000433",
+    "Line_C": "ACH-000756",
+    "Line_D": "ACH-001354",
+    "Line_E": "ACH-000880"
+   }
+  }
+ },
+ "sl-rpp25l-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "RPP25L",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "partner": "RPP25",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.138,
+    "Line_B": -0.022,
+    "Line_C": -2.463,
+    "Line_D": -0.176,
+    "Line_E": -0.294
+   },
+   "cell_lines": {
+    "Line_A": "UWB1.289",
+    "Line_B": "OVK18",
+    "Line_C": "TOV-112D",
+    "Line_D": "Hs 852.T",
+    "Line_E": "HKA-1"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-001418",
+    "Line_B": "ACH-000947",
+    "Line_C": "ACH-000048",
+    "Line_D": "ACH-000274",
+    "Line_E": "ACH-001521"
+   }
+  }
+ },
+ "sl-fam50a-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "FAM50A",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_B",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "partner": "FAM50B",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.491,
+    "Line_B": -1.322,
+    "Line_C": -0.17,
+    "Line_D": 0.032,
+    "Line_E": -0.263
+   },
+   "cell_lines": {
+    "Line_A": "SUM-149PT",
+    "Line_B": "HCT-15",
+    "Line_C": "LXF-289",
+    "Line_D": "COLO 792",
+    "Line_E": "SUM-1315MO2"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-001390",
+    "Line_B": "ACH-000997",
+    "Line_C": "ACH-000787",
+    "Line_D": "ACH-000968",
+    "Line_E": "ACH-001389"
+   }
+  }
+ },
+ "sl-cds2-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "CDS2",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "partner": "CDS1",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.284,
+    "Line_B": -0.445,
+    "Line_C": -1.165,
+    "Line_D": -0.498,
+    "Line_E": -0.167
+   },
+   "cell_lines": {
+    "Line_A": "TFK-1",
+    "Line_B": "CL-40",
+    "Line_C": "MC116",
+    "Line_D": "C8166",
+    "Line_E": "Panc 04.03"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-001673",
+    "Line_B": "ACH-000798",
+    "Line_C": "ACH-000583",
+    "Line_D": "ACH-000206",
+    "Line_E": "ACH-000235"
+   }
+  }
+ },
+ "sl-slc25a28-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "SLC25A28",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "partner": "SLC25A37",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.204,
+    "Line_B": -0.087,
+    "Line_C": -1.675,
+    "Line_D": 0.039,
+    "Line_E": -0.149
+   },
+   "cell_lines": {
+    "Line_A": "RD-ES",
+    "Line_B": "NCI-H1299",
+    "Line_C": "HuO9",
+    "Line_D": "U-87 MG",
+    "Line_E": "HEC-6"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000041",
+    "Line_B": "ACH-000510",
+    "Line_C": "ACH-001526",
+    "Line_D": "ACH-000075",
+    "Line_E": "ACH-000984"
+   }
+  }
+ },
+ "sl-prmt5-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "PRMT5",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_D",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "partner": "MTAP",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.459,
+    "Line_B": -0.413,
+    "Line_C": -0.443,
+    "Line_D": -2.04,
+    "Line_E": -0.473
+   },
+   "cell_lines": {
+    "Line_A": "DB",
+    "Line_B": "HEC-116",
+    "Line_C": "SCLC-22H",
+    "Line_D": "JURKAT",
+    "Line_E": "MDST8"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000334",
+    "Line_B": "ACH-001518",
+    "Line_C": "ACH-001386",
+    "Line_D": "ACH-000995",
+    "Line_E": "ACH-000935"
+   }
+  }
+ },
+ "sl-wrn-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "WRN",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "partner": "MLH1",
+   "mode": "loss",
+   "truth": {
+    "Line_A": 0.135,
+    "Line_B": 0.208,
+    "Line_C": -2.849,
+    "Line_D": -0.041,
+    "Line_E": 0.033
+   },
+   "cell_lines": {
+    "Line_A": "INA6",
+    "Line_B": "NCI-H1581",
+    "Line_C": "KM12",
+    "Line_D": "YAPC",
+    "Line_E": "CHL-1-DM"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000512",
+    "Line_B": "ACH-000015",
+    "Line_C": "ACH-000969",
+    "Line_D": "ACH-000332",
+    "Line_E": "ACH-001041"
+   }
+  }
+ },
+ "sl-ttc7a-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "TTC7A",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_A",
+  "naive_answer": "Line_D",
+  "metadata": {
+   "partner": "TTC7B",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -2.028,
+    "Line_B": -0.285,
+    "Line_C": -0.117,
+    "Line_D": -0.33,
+    "Line_E": -0.042
+   },
+   "cell_lines": {
+    "Line_A": "SW48",
+    "Line_B": "U-118 MG",
+    "Line_C": "Mel290",
+    "Line_D": "253J-BV",
+    "Line_E": "COG-N-278"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000958",
+    "Line_B": "ACH-000040",
+    "Line_C": "ACH-002016",
+    "Line_D": "ACH-000026",
+    "Line_E": "ACH-001301"
+   }
+  }
+ },
+ "sl-magoh-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "MAGOH",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_A",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "partner": "MAGOHB",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -2.736,
+    "Line_B": -0.218,
+    "Line_C": -0.414,
+    "Line_D": -0.385,
+    "Line_E": -0.473
+   },
+   "cell_lines": {
+    "Line_A": "SNU-16",
+    "Line_B": "F-36P",
+    "Line_C": "KMRC-20",
+    "Line_D": "C10",
+    "Line_E": "A375 SKIN CJ3"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000581",
+    "Line_B": "ACH-000487",
+    "Line_C": "ACH-000250",
+    "Line_D": "ACH-001454",
+    "Line_E": "ACH-002003"
+   }
+  }
+ },
+ "sl-ubc-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "UBC",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_D",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "partner": "UBB",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.282,
+    "Line_B": -0.043,
+    "Line_C": -0.162,
+    "Line_D": -1.448,
+    "Line_E": 0.05
+   },
+   "cell_lines": {
+    "Line_A": "NCI-H520",
+    "Line_B": "L-363",
+    "Line_C": "SNU-C5",
+    "Line_D": "MFE-280",
+    "Line_E": "OCI-AML3"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000395",
+    "Line_B": "ACH-000183",
+    "Line_C": "ACH-000970",
+    "Line_D": "ACH-000192",
+    "Line_E": "ACH-000336"
+   }
+  }
+ },
+ "sl-elovl1-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "ELOVL1",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "partner": "ELOVL7",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.061,
+    "Line_B": -0.142,
+    "Line_C": -0.745,
+    "Line_D": -0.074,
+    "Line_E": -0.174
+   },
+   "cell_lines": {
+    "Line_A": "RMG-I",
+    "Line_B": "HSC-2",
+    "Line_C": "TL-1",
+    "Line_D": "HEL",
+    "Line_E": "NCI-H510"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000719",
+    "Line_B": "ACH-000472",
+    "Line_C": "ACH-002055",
+    "Line_D": "ACH-000004",
+    "Line_E": "ACH-000871"
+   }
+  }
+ },
+ "sl-nampt-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "NAMPT",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_B",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "partner": "NAPRT",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.27,
+    "Line_B": -1.204,
+    "Line_C": -0.315,
+    "Line_D": -0.396,
+    "Line_E": -0.387
+   },
+   "cell_lines": {
+    "Line_A": "HCS-2",
+    "Line_B": "SNU-251",
+    "Line_C": "C32",
+    "Line_D": "CHL-1-DM",
+    "Line_E": "ICC3"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-001515",
+    "Line_B": "ACH-002524",
+    "Line_C": "ACH-000580",
+    "Line_D": "ACH-001041",
+    "Line_E": "ACH-001843"
+   }
+  }
+ },
+ "sl-cstf2-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "CSTF2",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_A",
+  "naive_answer": "Line_D",
+  "metadata": {
+   "partner": "CSTF2T",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -2.583,
+    "Line_B": -0.267,
+    "Line_C": -0.123,
+    "Line_D": -0.116,
+    "Line_E": -0.135
+   },
+   "cell_lines": {
+    "Line_A": "TE-4",
+    "Line_B": "SW982",
+    "Line_C": "NCC-LMS1-C1",
+    "Line_D": "NCI-H2452",
+    "Line_E": "OS384"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000917",
+    "Line_B": "ACH-001274",
+    "Line_C": "ACH-002785",
+    "Line_D": "ACH-000092",
+    "Line_E": "ACH-002834"
+   }
+  }
+ },
+ "sl-rbm10-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "RBM10",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "partner": "RBM5",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.454,
+    "Line_B": -0.438,
+    "Line_C": -1.331,
+    "Line_D": -0.182,
+    "Line_E": -0.494
+   },
+   "cell_lines": {
+    "Line_A": "COLO-679",
+    "Line_B": "LXF-289",
+    "Line_C": "YSCCC",
+    "Line_D": "SUM-1315MO2",
+    "Line_E": "NOS-1"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000805",
+    "Line_B": "ACH-000787",
+    "Line_C": "ACH-001864",
+    "Line_D": "ACH-001389",
+    "Line_E": "ACH-002067"
+   }
+  }
+ },
+ "sl-tle3-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "TLE3",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "partner": "TLE4",
+   "mode": "loss",
+   "truth": {
+    "Line_A": 0.114,
+    "Line_B": 0.457,
+    "Line_C": -0.814,
+    "Line_D": -0.188,
+    "Line_E": -0.095
+   },
+   "cell_lines": {
+    "Line_A": "JHH-6",
+    "Line_B": "SNU-719",
+    "Line_C": "UM-UC-13",
+    "Line_D": "KYSE-140",
+    "Line_E": "ABC-1"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000217",
+    "Line_B": "ACH-000898",
+    "Line_C": "ACH-001407",
+    "Line_D": "ACH-000823",
+    "Line_E": "ACH-000528"
+   }
+  }
+ },
+ "sl-mdm2-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "MDM2",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_D",
+  "metadata": {
+   "partner": "TP53",
+   "mode": "wt",
+   "truth": {
+    "Line_A": -0.285,
+    "Line_B": -0.455,
+    "Line_C": -2.675,
+    "Line_D": -0.27,
+    "Line_E": -0.349
+   },
+   "cell_lines": {
+    "Line_A": "SNU-1327",
+    "Line_B": "SNU-620",
+    "Line_C": "RPE1-ss6",
+    "Line_D": "G415",
+    "Line_E": "HEC-116"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-002526",
+    "Line_B": "ACH-000325",
+    "Line_C": "ACH-002464",
+    "Line_D": "ACH-001850",
+    "Line_E": "ACH-001518"
+   }
+  }
+ },
+ "sl-ppm1d-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "PPM1D",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_A",
+  "naive_answer": "Line_D",
+  "metadata": {
+   "partner": "TP53",
+   "mode": "wt",
+   "truth": {
+    "Line_A": -2.319,
+    "Line_B": 0.052,
+    "Line_C": -0.405,
+    "Line_D": -0.069,
+    "Line_E": -0.311
+   },
+   "cell_lines": {
+    "Line_A": "NH-12",
+    "Line_B": "EM-2",
+    "Line_C": "SF539",
+    "Line_D": "NCI-H82",
+    "Line_E": "S-117"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-001603",
+    "Line_B": "ACH-000295",
+    "Line_C": "ACH-000273",
+    "Line_D": "ACH-000355",
+    "Line_E": "ACH-000037"
+   }
+  }
+ },
+ "sl-usp7-01": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "USP7",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_D",
+  "metadata": {
+   "partner": "TP53",
+   "mode": "wt",
+   "truth": {
+    "Line_A": -0.41,
+    "Line_B": -0.392,
+    "Line_C": -2.841,
+    "Line_D": -0.085,
+    "Line_E": -0.113
+   },
+   "cell_lines": {
+    "Line_A": "PK-8",
+    "Line_B": "U-937",
+    "Line_C": "RVH-421",
+    "Line_D": "TE-10",
+    "Line_E": "NCI-H1882"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-002039",
+    "Line_B": "ACH-000406",
+    "Line_C": "ACH-000614",
+    "Line_D": "ACH-000318",
+    "Line_E": "ACH-002490"
+   }
+  }
+ },
+ "sl-smarca2-02": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "SMARCA2",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "partner": "SMARCA4",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.167,
+    "Line_B": -0.025,
+    "Line_C": -0.054,
+    "Line_D": -0.143,
+    "Line_E": -1.408
+   },
+   "cell_lines": {
+    "Line_A": "PK-8",
+    "Line_B": "PF-382",
+    "Line_C": "T-47D",
+    "Line_D": "TASK1",
+    "Line_E": "NCI-H1355"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-002039",
+    "Line_B": "ACH-000937",
+    "Line_C": "ACH-000147",
+    "Line_D": "ACH-001670",
+    "Line_E": "ACH-000666"
+   }
+  }
+ },
+ "sl-arid1b-02": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "ARID1B",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_D",
+  "metadata": {
+   "partner": "ARID1A",
+   "mode": "loss",
+   "truth": {
+    "Line_A": 0.081,
+    "Line_B": 0.052,
+    "Line_C": -0.008,
+    "Line_D": 0.056,
+    "Line_E": -0.941
+   },
+   "cell_lines": {
+    "Line_A": "42-MG-BA",
+    "Line_B": "HCC1395",
+    "Line_C": "RPMI-7951",
+    "Line_D": "F-36P",
+    "Line_E": "COG-N-278"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000323",
+    "Line_B": "ACH-000699",
+    "Line_C": "ACH-000348",
+    "Line_D": "ACH-000487",
+    "Line_E": "ACH-001301"
+   }
+  }
+ },
+ "sl-stag1-02": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "STAG1",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_A",
+  "naive_answer": "Line_D",
+  "metadata": {
+   "partner": "STAG2",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -1.438,
+    "Line_B": -0.209,
+    "Line_C": -0.147,
+    "Line_D": -0.349,
+    "Line_E": -0.053
+   },
+   "cell_lines": {
+    "Line_A": "Rh4",
+    "Line_B": "INA6",
+    "Line_C": "HCC-15",
+    "Line_D": "KMS-26",
+    "Line_E": "Mero-25"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-001765",
+    "Line_B": "ACH-000512",
+    "Line_C": "ACH-000878",
+    "Line_D": "ACH-000588",
+    "Line_E": "ACH-001556"
+   }
+  }
+ },
+ "sl-vps4a-02": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "VPS4A",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "partner": "VPS4B",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.214,
+    "Line_B": -0.172,
+    "Line_C": -0.31,
+    "Line_D": -0.209,
+    "Line_E": -1.724
+   },
+   "cell_lines": {
+    "Line_A": "C8166",
+    "Line_B": "A2058",
+    "Line_C": "MPNST-724",
+    "Line_D": "CC-LP-1",
+    "Line_E": "SMS-CTR"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000206",
+    "Line_B": "ACH-000788",
+    "Line_C": "ACH-002710",
+    "Line_D": "ACH-001959",
+    "Line_E": "ACH-001196"
+   }
+  }
+ },
+ "sl-vps4b-02": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "VPS4B",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_D",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "partner": "VPS4A",
+   "mode": "loss",
+   "truth": {
+    "Line_A": 0.003,
+    "Line_B": -0.19,
+    "Line_C": -0.266,
+    "Line_D": -1.891,
+    "Line_E": -0.386
+   },
+   "cell_lines": {
+    "Line_A": "SNU-449",
+    "Line_B": "NALM-6",
+    "Line_C": "SUM-190PT",
+    "Line_D": "SW1116",
+    "Line_E": "RERF-GC-1B"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000420",
+    "Line_B": "ACH-000938",
+    "Line_C": "ACH-001393",
+    "Line_D": "ACH-000489",
+    "Line_E": "ACH-000144"
+   }
+  }
+ },
+ "sl-eno1-02": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "ENO1",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_B",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "partner": "ENO2",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.496,
+    "Line_B": -1.302,
+    "Line_C": -0.376,
+    "Line_D": -0.427,
+    "Line_E": -0.307
+   },
+   "cell_lines": {
+    "Line_A": "HCC-827",
+    "Line_B": "SU-DHL-10",
+    "Line_C": "OAW28",
+    "Line_D": "KYSE-510",
+    "Line_E": "GB-1"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000012",
+    "Line_B": "ACH-000271",
+    "Line_C": "ACH-000116",
+    "Line_D": "ACH-000824",
+    "Line_E": "ACH-000738"
+   }
+  }
+ },
+ "sl-rpp25l-02": {
+  "track": "synthetic_lethal",
+  "readout": "CRISPR gene effect",
+  "subject": "RPP25L",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "partner": "RPP25",
+   "mode": "loss",
+   "truth": {
+    "Line_A": -0.306,
+    "Line_B": -0.36,
+    "Line_C": -0.17,
+    "Line_D": -0.275,
+    "Line_E": -1.776
+   },
+   "cell_lines": {
+    "Line_A": "CAL-33",
+    "Line_B": "COLO-680N",
+    "Line_C": "21MT2",
+    "Line_D": "YKG1",
+    "Line_E": "769-P"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000518",
+    "Line_B": "ACH-000717",
+    "Line_C": "ACH-002401",
+    "Line_D": "ACH-000570",
+    "Line_E": "ACH-000411"
+   }
+  }
+ },
+ "drug-idasanutlin-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "idasanutlin",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_A",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "moa": "MDM2 inhibitor",
+   "rule": [
+    "TP53",
+    "wt"
+   ],
+   "truth": {
+    "Line_A": 0.472,
+    "Line_B": 1.211,
+    "Line_C": 0.942,
+    "Line_D": 0.871,
+    "Line_E": 0.935
+   },
+   "cell_lines": {
+    "Line_A": "SJSA-1",
+    "Line_B": "KURAMOCHI",
+    "Line_C": "KYSE-270",
+    "Line_D": "NUGC-3",
+    "Line_E": "RKN"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000748",
+    "Line_B": "ACH-000524",
+    "Line_C": "ACH-000873",
+    "Line_D": "ACH-000911",
+    "Line_E": "ACH-000505"
+   }
+  }
+ },
+ "drug-amg-232-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "AMG-232",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_A",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "moa": "MDM2 inhibitor",
+   "rule": [
+    "TP53",
+    "wt"
+   ],
+   "truth": {
+    "Line_A": 0.596,
+    "Line_B": 0.973,
+    "Line_C": 1.01,
+    "Line_D": 1.344,
+    "Line_E": 1.081
+   },
+   "cell_lines": {
+    "Line_A": "23132/87",
+    "Line_B": "TE-10",
+    "Line_C": "ONCO-DG-1",
+    "Line_D": "TE-5",
+    "Line_E": "FTC-133"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000948",
+    "Line_B": "ACH-000318",
+    "Line_C": "ACH-000013",
+    "Line_D": "ACH-000408",
+    "Line_E": "ACH-000903"
+   }
+  }
+ },
+ "drug-dabrafenib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "dabrafenib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_D",
+  "naive_answer": "Line_C",
+  "metadata": {
+   "moa": "RAF inhibitor",
+   "rule": [
+    "BRAF",
+    "hotspot"
+   ],
+   "truth": {
+    "Line_A": 0.995,
+    "Line_B": 0.96,
+    "Line_C": 1.107,
+    "Line_D": 0.329,
+    "Line_E": 1.0
+   },
+   "cell_lines": {
+    "Line_A": "BICR 31",
+    "Line_B": "SNU-886",
+    "Line_C": "CAMA-1",
+    "Line_D": "WM88",
+    "Line_E": "DMS 273"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000228",
+    "Line_B": "ACH-000316",
+    "Line_C": "ACH-000783",
+    "Line_D": "ACH-000899",
+    "Line_E": "ACH-000749"
+   }
+  }
+ },
+ "drug-vemurafenib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "vemurafenib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_B",
+  "naive_answer": "Line_C",
+  "metadata": {
+   "moa": "RAF inhibitor",
+   "rule": [
+    "BRAF",
+    "hotspot"
+   ],
+   "truth": {
+    "Line_A": 0.954,
+    "Line_B": 0.515,
+    "Line_C": 1.157,
+    "Line_D": 0.949,
+    "Line_E": 1.0
+   },
+   "cell_lines": {
+    "Line_A": "NCI-H1975",
+    "Line_B": "A-375",
+    "Line_C": "LN-18",
+    "Line_D": "IST-MES1",
+    "Line_E": "SNU-1196"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000587",
+    "Line_B": "ACH-000219",
+    "Line_C": "ACH-000819",
+    "Line_D": "ACH-000569",
+    "Line_E": "ACH-000461"
+   }
+  }
+ },
+ "drug-erlotinib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "erlotinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_B",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "moa": "EGFR inhibitor",
+   "rule": [
+    "EGFR",
+    "expr_high"
+   ],
+   "truth": {
+    "Line_A": 0.926,
+    "Line_B": 0.43,
+    "Line_C": 0.808,
+    "Line_D": 0.822,
+    "Line_E": 1.0
+   },
+   "cell_lines": {
+    "Line_A": "NCI-H460",
+    "Line_B": "HCC-827",
+    "Line_C": "S-117",
+    "Line_D": "TE-9",
+    "Line_E": "ACC-MESO-1"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000463",
+    "Line_B": "ACH-000012",
+    "Line_C": "ACH-000037",
+    "Line_D": "ACH-000694",
+    "Line_E": "ACH-000086"
+   }
+  }
+ },
+ "drug-gefitinib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "gefitinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_B",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "moa": "EGFR inhibitor",
+   "rule": [
+    "EGFR",
+    "expr_high"
+   ],
+   "truth": {
+    "Line_A": 0.916,
+    "Line_B": 0.347,
+    "Line_C": 0.972,
+    "Line_D": 0.936,
+    "Line_E": 0.718
+   },
+   "cell_lines": {
+    "Line_A": "Caov-3",
+    "Line_B": "HCC-827",
+    "Line_C": "BFTC-909",
+    "Line_D": "KALS-1",
+    "Line_E": "SCC-25"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000713",
+    "Line_B": "ACH-000012",
+    "Line_C": "ACH-000792",
+    "Line_D": "ACH-000231",
+    "Line_E": "ACH-000188"
+   }
+  }
+ },
+ "drug-osimertinib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "osimertinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "moa": "EGFR inhibitor",
+   "rule": [
+    "EGFR",
+    "expr_high"
+   ],
+   "truth": {
+    "Line_A": 0.897,
+    "Line_B": 0.739,
+    "Line_C": 0.814,
+    "Line_D": 0.877,
+    "Line_E": 0.429
+   },
+   "cell_lines": {
+    "Line_A": "MEL-HO",
+    "Line_B": "SNU-61",
+    "Line_C": "LNCaP clone FGC",
+    "Line_D": "JIMT-1",
+    "Line_E": "HCC-827"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000450",
+    "Line_B": "ACH-000532",
+    "Line_C": "ACH-000977",
+    "Line_D": "ACH-000711",
+    "Line_E": "ACH-000012"
+   }
+  }
+ },
+ "drug-lapatinib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "lapatinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_D",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "moa": "EGFR/ERBB2 inhibitor",
+   "rule": [
+    "ERBB2",
+    "cn_high"
+   ],
+   "truth": {
+    "Line_A": 1.098,
+    "Line_B": 1.257,
+    "Line_C": 0.96,
+    "Line_D": 0.684,
+    "Line_E": 1.138
+   },
+   "cell_lines": {
+    "Line_A": "NCI-H1944",
+    "Line_B": "NCI-H2110",
+    "Line_C": "GCT",
+    "Line_D": "BICR 16",
+    "Line_E": "PK-45H"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000414",
+    "Line_B": "ACH-000929",
+    "Line_C": "ACH-000835",
+    "Line_D": "ACH-000503",
+    "Line_E": "ACH-000468"
+   }
+  }
+ },
+ "drug-neratinib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "neratinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_C",
+  "metadata": {
+   "moa": "EGFR/ERBB2 inhibitor",
+   "rule": [
+    "ERBB2",
+    "cn_high"
+   ],
+   "truth": {
+    "Line_A": 0.809,
+    "Line_B": 0.899,
+    "Line_C": 0.546,
+    "Line_D": 0.86,
+    "Line_E": 0.908
+   },
+   "cell_lines": {
+    "Line_A": "RD",
+    "Line_B": "MG-63",
+    "Line_C": "BICR 16",
+    "Line_D": "A-375",
+    "Line_E": "LN-18"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000169",
+    "Line_B": "ACH-000359",
+    "Line_C": "ACH-000503",
+    "Line_D": "ACH-000219",
+    "Line_E": "ACH-000819"
+   }
+  }
+ },
+ "drug-tucatinib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "tucatinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_A",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "moa": "ERBB2 inhibitor",
+   "rule": [
+    "ERBB2",
+    "cn_high"
+   ],
+   "truth": {
+    "Line_A": 0.642,
+    "Line_B": 0.897,
+    "Line_C": 0.964,
+    "Line_D": 0.988,
+    "Line_E": 1.074
+   },
+   "cell_lines": {
+    "Line_A": "NCI-N87",
+    "Line_B": "OAW42",
+    "Line_C": "KALS-1",
+    "Line_D": "Becker",
+    "Line_E": "GI-1"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000427",
+    "Line_B": "ACH-000704",
+    "Line_C": "ACH-000231",
+    "Line_D": "ACH-001016",
+    "Line_E": "ACH-000756"
+   }
+  }
+ },
+ "drug-venetoclax-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "venetoclax",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_A",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "moa": "BCL2 inhibitor",
+   "rule": [
+    "BCL2",
+    "expr_high"
+   ],
+   "truth": {
+    "Line_A": 0.853,
+    "Line_B": 1.209,
+    "Line_C": 1.139,
+    "Line_D": 1.124,
+    "Line_E": 1.496
+   },
+   "cell_lines": {
+    "Line_A": "KELLY",
+    "Line_B": "SNU-761",
+    "Line_C": "HEC-1-B",
+    "Line_D": "HCT 116",
+    "Line_E": "RERF-LC-Ad1"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000259",
+    "Line_B": "ACH-000537",
+    "Line_C": "ACH-000941",
+    "Line_D": "ACH-000971",
+    "Line_E": "ACH-000791"
+   }
+  }
+ },
+ "drug-alpelisib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "alpelisib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_A",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "moa": "PI3K-alpha inhibitor",
+   "rule": [
+    "PIK3CA",
+    "hotspot"
+   ],
+   "truth": {
+    "Line_A": 0.624,
+    "Line_B": 1.082,
+    "Line_C": 0.932,
+    "Line_D": 0.941,
+    "Line_E": 0.924
+   },
+   "cell_lines": {
+    "Line_A": "ESS-1",
+    "Line_B": "A-673",
+    "Line_C": "MFE-319",
+    "Line_D": "SNU-81",
+    "Line_E": "NCI-H157-DM"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000913",
+    "Line_B": "ACH-000052",
+    "Line_C": "ACH-000988",
+    "Line_D": "ACH-000991",
+    "Line_E": "ACH-000921"
+   }
+  }
+ },
+ "drug-taselisib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "taselisib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_B",
+  "naive_answer": "Line_A",
+  "metadata": {
+   "moa": "PI3K-alpha inhibitor",
+   "rule": [
+    "PIK3CA",
+    "hotspot"
+   ],
+   "truth": {
+    "Line_A": 0.833,
+    "Line_B": 0.569,
+    "Line_C": 0.865,
+    "Line_D": 1.243,
+    "Line_E": 0.828
+   },
+   "cell_lines": {
+    "Line_A": "NCI-H2110",
+    "Line_B": "SNU-601",
+    "Line_C": "NCI-H2030",
+    "Line_D": "ONS-76",
+    "Line_E": "NCI-H1650"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000929",
+    "Line_B": "ACH-000736",
+    "Line_C": "ACH-000521",
+    "Line_D": "ACH-000776",
+    "Line_E": "ACH-000035"
+   }
+  }
+ },
+ "drug-crizotinib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "crizotinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "moa": "ALK/MET inhibitor",
+   "rule": [
+    "MET",
+    "cn_high"
+   ],
+   "truth": {
+    "Line_A": 0.911,
+    "Line_B": 0.938,
+    "Line_C": 0.88,
+    "Line_D": 1.009,
+    "Line_E": 0.541
+   },
+   "cell_lines": {
+    "Line_A": "NCI-H520",
+    "Line_B": "PC-3",
+    "Line_C": "SW 1271",
+    "Line_D": "Hs 852.T",
+    "Line_E": "MKN-45"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000395",
+    "Line_B": "ACH-000090",
+    "Line_C": "ACH-000890",
+    "Line_D": "ACH-000274",
+    "Line_E": "ACH-000356"
+   }
+  }
+ },
+ "drug-trametinib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "trametinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_D",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "moa": "MEK inhibitor",
+   "rule": [
+    "BRAF",
+    "hotspot"
+   ],
+   "truth": {
+    "Line_A": 0.594,
+    "Line_B": 0.736,
+    "Line_C": 0.726,
+    "Line_D": 0.331,
+    "Line_E": 0.888
+   },
+   "cell_lines": {
+    "Line_A": "SW579",
+    "Line_B": "VM-CUB1",
+    "Line_C": "SNU-1105",
+    "Line_D": "WM88",
+    "Line_E": "T.T"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000163",
+    "Line_B": "ACH-000545",
+    "Line_C": "ACH-000368",
+    "Line_D": "ACH-000899",
+    "Line_E": "ACH-000561"
+   }
+  }
+ },
+ "drug-selumetinib-01": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "selumetinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_B",
+  "naive_answer": "Line_C",
+  "metadata": {
+   "moa": "MEK inhibitor",
+   "rule": [
+    "BRAF",
+    "hotspot"
+   ],
+   "truth": {
+    "Line_A": 1.201,
+    "Line_B": 0.468,
+    "Line_C": 0.879,
+    "Line_D": 0.842,
+    "Line_E": 0.935
+   },
+   "cell_lines": {
+    "Line_A": "COR-L23",
+    "Line_B": "WM88",
+    "Line_C": "HuH-7",
+    "Line_D": "YAPC",
+    "Line_E": "KP-3"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000662",
+    "Line_B": "ACH-000899",
+    "Line_C": "ACH-000480",
+    "Line_D": "ACH-000332",
+    "Line_E": "ACH-000108"
+   }
+  }
+ },
+ "drug-idasanutlin-02": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "idasanutlin",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "moa": "MDM2 inhibitor",
+   "rule": [
+    "TP53",
+    "wt"
+   ],
+   "truth": {
+    "Line_A": 0.917,
+    "Line_B": 1.152,
+    "Line_C": 1.024,
+    "Line_D": 1.0,
+    "Line_E": 0.493
+   },
+   "cell_lines": {
+    "Line_A": "ES-2",
+    "Line_B": "5637",
+    "Line_C": "SF-295",
+    "Line_D": "VM-CUB1",
+    "Line_E": "ZR-75-1"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000906",
+    "Line_B": "ACH-000905",
+    "Line_C": "ACH-000376",
+    "Line_D": "ACH-000545",
+    "Line_E": "ACH-000097"
+   }
+  }
+ },
+ "drug-amg-232-02": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "AMG-232",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_C",
+  "metadata": {
+   "moa": "MDM2 inhibitor",
+   "rule": [
+    "TP53",
+    "wt"
+   ],
+   "truth": {
+    "Line_A": 1.159,
+    "Line_B": 0.864,
+    "Line_C": 0.605,
+    "Line_D": 1.092,
+    "Line_E": 1.201
+   },
+   "cell_lines": {
+    "Line_A": "T24",
+    "Line_B": "22Rv1",
+    "Line_C": "ZR-75-1",
+    "Line_D": "HCC-366",
+    "Line_E": "BFTC-909"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000018",
+    "Line_B": "ACH-000956",
+    "Line_C": "ACH-000097",
+    "Line_D": "ACH-000840",
+    "Line_E": "ACH-000792"
+   }
+  }
+ },
+ "drug-dabrafenib-02": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "dabrafenib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_D",
+  "naive_answer": "Line_B",
+  "metadata": {
+   "moa": "RAF inhibitor",
+   "rule": [
+    "BRAF",
+    "hotspot"
+   ],
+   "truth": {
+    "Line_A": 0.882,
+    "Line_B": 1.179,
+    "Line_C": 0.92,
+    "Line_D": 0.365,
+    "Line_E": 0.93
+   },
+   "cell_lines": {
+    "Line_A": "OVISE",
+    "Line_B": "MDA-MB-436",
+    "Line_C": "SNU-840",
+    "Line_D": "A-375",
+    "Line_E": "MDA-MB-468"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000527",
+    "Line_B": "ACH-000573",
+    "Line_C": "ACH-000280",
+    "Line_D": "ACH-000219",
+    "Line_E": "ACH-000849"
+   }
+  }
+ },
+ "drug-vemurafenib-02": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "vemurafenib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "moa": "RAF inhibitor",
+   "rule": [
+    "BRAF",
+    "hotspot"
+   ],
+   "truth": {
+    "Line_A": 1.04,
+    "Line_B": 1.12,
+    "Line_C": 1.024,
+    "Line_D": 0.912,
+    "Line_E": 0.579
+   },
+   "cell_lines": {
+    "Line_A": "SW 620",
+    "Line_B": "YAPC",
+    "Line_C": "U-BLC1",
+    "Line_D": "MFE-296",
+    "Line_E": "RVH-421"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000651",
+    "Line_B": "ACH-000332",
+    "Line_C": "ACH-000741",
+    "Line_D": "ACH-000879",
+    "Line_E": "ACH-000614"
+   }
+  }
+ },
+ "drug-erlotinib-02": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "erlotinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_E",
+  "naive_answer": "Line_E",
+  "metadata": {
+   "moa": "EGFR inhibitor",
+   "rule": [
+    "EGFR",
+    "expr_high"
+   ],
+   "truth": {
+    "Line_A": 1.031,
+    "Line_B": 1.0,
+    "Line_C": 0.969,
+    "Line_D": 1.077,
+    "Line_E": 0.638
+   },
+   "cell_lines": {
+    "Line_A": "COV434",
+    "Line_B": "PA-TU-8988S",
+    "Line_C": "WM88",
+    "Line_D": "LS513",
+    "Line_E": "YD-38"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000123",
+    "Line_B": "ACH-000022",
+    "Line_C": "ACH-000899",
+    "Line_D": "ACH-000007",
+    "Line_E": "ACH-000762"
+   }
+  }
+ },
+ "drug-gefitinib-02": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "gefitinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_C",
+  "metadata": {
+   "moa": "EGFR inhibitor",
+   "rule": [
+    "EGFR",
+    "expr_high"
+   ],
+   "truth": {
+    "Line_A": 1.0,
+    "Line_B": 0.865,
+    "Line_C": 0.406,
+    "Line_D": 0.964,
+    "Line_E": 0.87
+   },
+   "cell_lines": {
+    "Line_A": "NCI-H650",
+    "Line_B": "8-MG-BA",
+    "Line_C": "TE-6",
+    "Line_D": "JHOM-1",
+    "Line_E": "HT-55"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000945",
+    "Line_B": "ACH-000137",
+    "Line_C": "ACH-000605",
+    "Line_D": "ACH-000237",
+    "Line_E": "ACH-000926"
+   }
+  }
+ },
+ "drug-osimertinib-02": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "osimertinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_D",
+  "naive_answer": "Line_D",
+  "metadata": {
+   "moa": "EGFR inhibitor",
+   "rule": [
+    "EGFR",
+    "expr_high"
+   ],
+   "truth": {
+    "Line_A": 0.856,
+    "Line_B": 0.9,
+    "Line_C": 1.231,
+    "Line_D": 0.59,
+    "Line_E": 0.855
+   },
+   "cell_lines": {
+    "Line_A": "HCC1937",
+    "Line_B": "SW 620",
+    "Line_C": "ESS-1",
+    "Line_D": "PC-14",
+    "Line_E": "Panc 03.27"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000223",
+    "Line_B": "ACH-000651",
+    "Line_C": "ACH-000913",
+    "Line_D": "ACH-000030",
+    "Line_E": "ACH-000139"
+   }
+  }
+ },
+ "drug-neratinib-02": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "neratinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_C",
+  "metadata": {
+   "moa": "EGFR/ERBB2 inhibitor",
+   "rule": [
+    "ERBB2",
+    "cn_high"
+   ],
+   "truth": {
+    "Line_A": 1.206,
+    "Line_B": 0.87,
+    "Line_C": 0.59,
+    "Line_D": 0.986,
+    "Line_E": 1.056
+   },
+   "cell_lines": {
+    "Line_A": "22Rv1",
+    "Line_B": "Hs 766T",
+    "Line_C": "TE-6",
+    "Line_D": "NCI-H1792",
+    "Line_E": "OS-RC-2"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000956",
+    "Line_B": "ACH-000178",
+    "Line_C": "ACH-000605",
+    "Line_D": "ACH-000496",
+    "Line_E": "ACH-000159"
+   }
+  }
+ },
+ "drug-tucatinib-02": {
+  "track": "drug_response",
+  "readout": "PRISM AUC",
+  "subject": "tucatinib",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "Line_C",
+  "naive_answer": "Line_C",
+  "metadata": {
+   "moa": "ERBB2 inhibitor",
+   "rule": [
+    "ERBB2",
+    "cn_high"
+   ],
+   "truth": {
+    "Line_A": 0.955,
+    "Line_B": 1.0,
+    "Line_C": 0.649,
+    "Line_D": 0.984,
+    "Line_E": 1.033
+   },
+   "cell_lines": {
+    "Line_A": "MHH-ES-1",
+    "Line_B": "KYSE-140",
+    "Line_C": "HCC1419",
+    "Line_D": "SK-ES-1",
+    "Line_E": "SNU-1105"
+   },
+   "depmap_ids": {
+    "Line_A": "ACH-000391",
+    "Line_B": "ACH-000823",
+    "Line_C": "ACH-000277",
+    "Line_D": "ACH-000087",
+    "Line_E": "ACH-000368"
+   }
+  }
+ },
+ "gene-sox10": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "SOX10",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "SOX10",
+  "naive_answer": "SOX10",
+  "metadata": {
+   "cell_line": "NZM7",
+   "depmap_id": "ACH-001990",
+   "truth": {
+    "CDX2": -0.008,
+    "NRAS": -0.085,
+    "MITF": -0.164,
+    "SOX2": -0.021,
+    "SOX10": -2.189
+   }
+  }
+ },
+ "gene-mitf": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "MITF",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "MITF",
+  "naive_answer": "CTNNB1",
+  "metadata": {
+   "cell_line": "UPMM3",
+   "depmap_id": "ACH-002925",
+   "truth": {
+    "CTNNB1": -0.111,
+    "ESR1": 0.074,
+    "MITF": -1.467,
+    "PHOX2B": 0.124,
+    "FOXA1": -0.204
+   }
+  }
+ },
+ "gene-hnf1b": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "HNF1B",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "HNF1B",
+  "naive_answer": "CTNNB1",
+  "metadata": {
+   "cell_line": "VCaP",
+   "depmap_id": "ACH-000115",
+   "truth": {
+    "CTNNB1": -0.172,
+    "BRAF": -0.015,
+    "HNF1B": -2.458,
+    "ASCL1": -0.127,
+    "MYOD1": 0.033
+   }
+  }
+ },
+ "gene-irf4": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "IRF4",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "IRF4",
+  "naive_answer": "IRF4",
+  "metadata": {
+   "cell_line": "L-363",
+   "depmap_id": "ACH-000183",
+   "truth": {
+    "SOX10": 0.086,
+    "MYOD1": -0.05,
+    "IRF4": -2.021,
+    "PHOX2B": 0.173,
+    "BRAF": 0.087
+   }
+  }
+ },
+ "gene-myb": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "MYB",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "MYB",
+  "naive_answer": "SPI1",
+  "metadata": {
+   "cell_line": "AML-193",
+   "depmap_id": "ACH-000557",
+   "truth": {
+    "ESR1": 0.042,
+    "SOX2": 0.056,
+    "MYB": -1.946,
+    "CTNNB1": -0.008,
+    "SPI1": 0.594
+   }
+  }
+ },
+ "gene-tp63": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "TP63",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "TP63",
+  "naive_answer": "TP63",
+  "metadata": {
+   "cell_line": "SF767",
+   "depmap_id": "ACH-000490",
+   "truth": {
+    "TP63": -1.664,
+    "KRAS": -0.184,
+    "ESR1": 0.105,
+    "HNF1B": -0.27,
+    "TCF7L2": 0.125
+   }
+  }
+ },
+ "gene-pax8": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "PAX8",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "PAX8",
+  "naive_answer": "NRAS",
+  "metadata": {
+   "cell_line": "TO14",
+   "depmap_id": "ACH-001403",
+   "truth": {
+    "TP63": 0.064,
+    "MYB": -0.231,
+    "NRAS": -0.151,
+    "MITF": -0.111,
+    "PAX8": -1.919
+   }
+  }
+ },
+ "gene-foxa1": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "FOXA1",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "FOXA1",
+  "naive_answer": "TFAP2C",
+  "metadata": {
+   "cell_line": "UACC-893",
+   "depmap_id": "ACH-000554",
+   "truth": {
+    "TP63": 0.053,
+    "TFAP2C": -0.278,
+    "SOX10": -0.035,
+    "FOXA1": -2.516,
+    "GATA3": 0.008
+   }
+  }
+ },
+ "gene-mycn": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "MYCN",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "MYCN",
+  "naive_answer": "MYCN",
+  "metadata": {
+   "cell_line": "NCI-H1155",
+   "depmap_id": "ACH-000980",
+   "truth": {
+    "MYOD1": 0.004,
+    "SOX2": -0.043,
+    "ASCL1": -0.048,
+    "MYCN": -1.469,
+    "IRF4": -0.044
+   }
+  }
+ },
+ "gene-sox2": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "SOX2",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "SOX2",
+  "naive_answer": "TFAP2C",
+  "metadata": {
+   "cell_line": "RERF-LC-Sq1",
+   "depmap_id": "ACH-000442",
+   "truth": {
+    "TFAP2C": 0.178,
+    "MYOD1": -0.186,
+    "SOX2": -1.548,
+    "BRAF": -0.0,
+    "MYCN": 0.16
+   }
+  }
+ },
+ "gene-ctnnb1": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "CTNNB1",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "CTNNB1",
+  "naive_answer": "CTNNB1",
+  "metadata": {
+   "cell_line": "HT-55",
+   "depmap_id": "ACH-000926",
+   "truth": {
+    "MYCN": -0.102,
+    "IRF4": 0.196,
+    "PHOX2B": 0.44,
+    "CTNNB1": -2.615,
+    "MYOD1": 0.046
+   }
+  }
+ },
+ "gene-kras": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "KRAS",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "KRAS",
+  "naive_answer": "KRAS",
+  "metadata": {
+   "cell_line": "AsPC-1",
+   "depmap_id": "ACH-000222",
+   "truth": {
+    "TFAP2C": -0.182,
+    "HNF1B": -0.209,
+    "KRAS": -4.143,
+    "SOX2": -0.042,
+    "FOXA1": -0.196
+   }
+  }
+ },
+ "gene-nras": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "NRAS",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "NRAS",
+  "naive_answer": "NRAS",
+  "metadata": {
+   "cell_line": "SK-N-AS",
+   "depmap_id": "ACH-000260",
+   "truth": {
+    "NRAS": -3.159,
+    "CDX2": -0.035,
+    "ERBB2": -0.209,
+    "ASCL1": -0.152,
+    "TP63": 0.06
+   }
+  }
+ },
+ "gene-braf": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "BRAF",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "BRAF",
+  "naive_answer": "BRAF",
+  "metadata": {
+   "cell_line": "Malme-3M",
+   "depmap_id": "ACH-000477",
+   "truth": {
+    "SPI1": 0.19,
+    "PHOX2B": 0.152,
+    "MYOD1": -0.083,
+    "BRAF": -2.343,
+    "TCF7L2": 0.405
+   }
+  }
+ },
+ "gene-pik3ca": {
+  "track": "which_gene",
+  "readout": "CRISPR gene effect",
+  "subject": "PIK3CA",
+  "anonymized": true,
+  "pair_id": null,
+  "canonical_answer": null,
+  "answer": "PIK3CA",
+  "naive_answer": "MYB",
+  "metadata": {
+   "cell_line": "MDA-MB-361",
+   "depmap_id": "ACH-000934",
+   "truth": {
+    "SOX2": -0.021,
+    "MYB": -0.118,
+    "TCF7L2": -0.203,
+    "BRAF": -0.272,
+    "PIK3CA": -3.343
+   }
+  }
+ }
+}

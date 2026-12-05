@@ -1,0 +1,2 @@
+# Python 3.9+, standard library only. pytest is needed only for grader/tests.
+pytest

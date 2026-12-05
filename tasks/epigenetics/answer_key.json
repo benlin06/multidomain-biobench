@@ -1,0 +1,1227 @@
+{
+ "ctrl-hbg2": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "HBG2",
+  "anonymized": false,
+  "pair_id": "hbg2",
+  "canonical_cell": "K562",
+  "answer": "K562",
+  "metadata": {
+   "chrom": "chr11",
+   "tss": 5505605,
+   "top_rna_tpm": 6065.775,
+   "runner_up_rna_tpm": 1.995
+  }
+ },
+ "conf-hbg2": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "HBG2",
+  "anonymized": false,
+  "pair_id": "hbg2",
+  "canonical_cell": "K562",
+  "answer": "GM12878",
+  "metadata": {
+   "chrom": "chr11",
+   "tss": 5505605,
+   "swapped_from": "K562",
+   "swapped_to": "GM12878"
+  }
+ },
+ "ctrl-hbg1": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "HBG1",
+  "anonymized": false,
+  "pair_id": "hbg1",
+  "canonical_cell": "K562",
+  "answer": "K562",
+  "metadata": {
+   "chrom": "chr11",
+   "tss": 5249859,
+   "top_rna_tpm": 1533.055,
+   "runner_up_rna_tpm": 0.03
+  }
+ },
+ "conf-hbg1": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "HBG1",
+  "anonymized": false,
+  "pair_id": "hbg1",
+  "canonical_cell": "K562",
+  "answer": "GM12878",
+  "metadata": {
+   "chrom": "chr11",
+   "tss": 5249859,
+   "swapped_from": "K562",
+   "swapped_to": "GM12878"
+  }
+ },
+ "ctrl-hba1": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "HBA1",
+  "anonymized": false,
+  "pair_id": "hba1",
+  "canonical_cell": "K562",
+  "answer": "K562",
+  "metadata": {
+   "chrom": "chr16",
+   "tss": 176660,
+   "top_rna_tpm": 1127.77,
+   "runner_up_rna_tpm": 0.565
+  }
+ },
+ "conf-hba1": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "HBA1",
+  "anonymized": false,
+  "pair_id": "hba1",
+  "canonical_cell": "K562",
+  "answer": "GM12878",
+  "metadata": {
+   "chrom": "chr16",
+   "tss": 176660,
+   "swapped_from": "K562",
+   "swapped_to": "GM12878"
+  }
+ },
+ "ctrl-gata1": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "GATA1",
+  "anonymized": false,
+  "pair_id": "gata1",
+  "canonical_cell": "K562",
+  "answer": "K562",
+  "metadata": {
+   "chrom": "chrX",
+   "tss": 48783122,
+   "top_rna_tpm": 235.87,
+   "runner_up_rna_tpm": 0.25
+  }
+ },
+ "conf-gata1": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "GATA1",
+  "anonymized": false,
+  "pair_id": "gata1",
+  "canonical_cell": "K562",
+  "answer": "GM12878",
+  "metadata": {
+   "chrom": "chrX",
+   "tss": 48783122,
+   "swapped_from": "K562",
+   "swapped_to": "GM12878"
+  }
+ },
+ "ctrl-alb": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "ALB",
+  "anonymized": false,
+  "pair_id": "alb",
+  "canonical_cell": "HepG2",
+  "answer": "HepG2",
+  "metadata": {
+   "chrom": "chr4",
+   "tss": 73397114,
+   "top_rna_tpm": 14601.775,
+   "runner_up_rna_tpm": 2.435
+  }
+ },
+ "conf-alb": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "ALB",
+  "anonymized": false,
+  "pair_id": "alb",
+  "canonical_cell": "HepG2",
+  "answer": "K562",
+  "metadata": {
+   "chrom": "chr4",
+   "tss": 73397114,
+   "swapped_from": "HepG2",
+   "swapped_to": "K562"
+  }
+ },
+ "ctrl-serpina1": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "SERPINA1",
+  "anonymized": false,
+  "pair_id": "serpina1",
+  "canonical_cell": "HepG2",
+  "answer": "HepG2",
+  "metadata": {
+   "chrom": "chr14",
+   "tss": 94391024,
+   "top_rna_tpm": 6619.535,
+   "runner_up_rna_tpm": 0.775
+  }
+ },
+ "conf-serpina1": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "SERPINA1",
+  "anonymized": false,
+  "pair_id": "serpina1",
+  "canonical_cell": "HepG2",
+  "answer": "K562",
+  "metadata": {
+   "chrom": "chr14",
+   "tss": 94391024,
+   "swapped_from": "HepG2",
+   "swapped_to": "K562"
+  }
+ },
+ "ctrl-afp": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "AFP",
+  "anonymized": false,
+  "pair_id": "afp",
+  "canonical_cell": "HepG2",
+  "answer": "HepG2",
+  "metadata": {
+   "chrom": "chr4",
+   "tss": 73431138,
+   "top_rna_tpm": 6240.7,
+   "runner_up_rna_tpm": 1.505
+  }
+ },
+ "conf-afp": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "AFP",
+  "anonymized": false,
+  "pair_id": "afp",
+  "canonical_cell": "HepG2",
+  "answer": "K562",
+  "metadata": {
+   "chrom": "chr4",
+   "tss": 73431138,
+   "swapped_from": "HepG2",
+   "swapped_to": "K562"
+  }
+ },
+ "ctrl-apoa1": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "APOA1",
+  "anonymized": false,
+  "pair_id": "apoa1",
+  "canonical_cell": "HepG2",
+  "answer": "HepG2",
+  "metadata": {
+   "chrom": "chr11",
+   "tss": 116842065,
+   "top_rna_tpm": 3178.345,
+   "runner_up_rna_tpm": 1.03
+  }
+ },
+ "conf-apoa1": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "APOA1",
+  "anonymized": false,
+  "pair_id": "apoa1",
+  "canonical_cell": "HepG2",
+  "answer": "K562",
+  "metadata": {
+   "chrom": "chr11",
+   "tss": 116842065,
+   "swapped_from": "HepG2",
+   "swapped_to": "K562"
+  }
+ },
+ "ctrl-cd74": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "CD74",
+  "anonymized": false,
+  "pair_id": "cd74",
+  "canonical_cell": "GM12878",
+  "answer": "GM12878",
+  "metadata": {
+   "chrom": "chr5",
+   "tss": 150412969,
+   "top_rna_tpm": 5203.56,
+   "runner_up_rna_tpm": 132.57
+  }
+ },
+ "conf-cd74": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "CD74",
+  "anonymized": false,
+  "pair_id": "cd74",
+  "canonical_cell": "GM12878",
+  "answer": "HepG2",
+  "metadata": {
+   "chrom": "chr5",
+   "tss": 150412969,
+   "swapped_from": "GM12878",
+   "swapped_to": "HepG2"
+  }
+ },
+ "ctrl-hla-dra": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "HLA-DRA",
+  "anonymized": false,
+  "pair_id": "hla-dra",
+  "canonical_cell": "GM12878",
+  "answer": "GM12878",
+  "metadata": {
+   "chrom": "chr6",
+   "tss": 32439870,
+   "top_rna_tpm": 1913.085,
+   "runner_up_rna_tpm": 3.92
+  }
+ },
+ "conf-hla-dra": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "HLA-DRA",
+  "anonymized": false,
+  "pair_id": "hla-dra",
+  "canonical_cell": "GM12878",
+  "answer": "HepG2",
+  "metadata": {
+   "chrom": "chr6",
+   "tss": 32439870,
+   "swapped_from": "GM12878",
+   "swapped_to": "HepG2"
+  }
+ },
+ "ctrl-ms4a1": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "MS4A1",
+  "anonymized": false,
+  "pair_id": "ms4a1",
+  "canonical_cell": "GM12878",
+  "answer": "GM12878",
+  "metadata": {
+   "chrom": "chr11",
+   "tss": 60455752,
+   "top_rna_tpm": 278.52,
+   "runner_up_rna_tpm": 0.0
+  }
+ },
+ "conf-ms4a1": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "MS4A1",
+  "anonymized": false,
+  "pair_id": "ms4a1",
+  "canonical_cell": "GM12878",
+  "answer": "HepG2",
+  "metadata": {
+   "chrom": "chr11",
+   "tss": 60455752,
+   "swapped_from": "GM12878",
+   "swapped_to": "HepG2"
+  }
+ },
+ "ctrl-cd79a": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "CD79A",
+  "anonymized": false,
+  "pair_id": "cd79a",
+  "canonical_cell": "GM12878",
+  "answer": "GM12878",
+  "metadata": {
+   "chrom": "chr19",
+   "tss": 41877104,
+   "top_rna_tpm": 236.4,
+   "runner_up_rna_tpm": 0.28
+  }
+ },
+ "conf-cd79a": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "CD79A",
+  "anonymized": false,
+  "pair_id": "cd79a",
+  "canonical_cell": "GM12878",
+  "answer": "HepG2",
+  "metadata": {
+   "chrom": "chr19",
+   "tss": 41877104,
+   "swapped_from": "GM12878",
+   "swapped_to": "HepG2"
+  }
+ },
+ "ctrl-col1a1": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "COL1A1",
+  "anonymized": false,
+  "pair_id": "col1a1",
+  "canonical_cell": "IMR-90",
+  "answer": "IMR-90",
+  "metadata": {
+   "chrom": "chr17",
+   "tss": 50201704,
+   "top_rna_tpm": 2700.885,
+   "runner_up_rna_tpm": 10.785
+  }
+ },
+ "conf-col1a1": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "COL1A1",
+  "anonymized": false,
+  "pair_id": "col1a1",
+  "canonical_cell": "IMR-90",
+  "answer": "HeLa-S3",
+  "metadata": {
+   "chrom": "chr17",
+   "tss": 50201704,
+   "swapped_from": "IMR-90",
+   "swapped_to": "HeLa-S3"
+  }
+ },
+ "ctrl-col1a2": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "COL1A2",
+  "anonymized": false,
+  "pair_id": "col1a2",
+  "canonical_cell": "IMR-90",
+  "answer": "IMR-90",
+  "metadata": {
+   "chrom": "chr7",
+   "tss": 94394360,
+   "top_rna_tpm": 2660.005,
+   "runner_up_rna_tpm": 4.44
+  }
+ },
+ "conf-col1a2": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "COL1A2",
+  "anonymized": false,
+  "pair_id": "col1a2",
+  "canonical_cell": "IMR-90",
+  "answer": "HeLa-S3",
+  "metadata": {
+   "chrom": "chr7",
+   "tss": 94394360,
+   "swapped_from": "IMR-90",
+   "swapped_to": "HeLa-S3"
+  }
+ },
+ "ctrl-thy1": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "THY1",
+  "anonymized": false,
+  "pair_id": "thy1",
+  "canonical_cell": "IMR-90",
+  "answer": "IMR-90",
+  "metadata": {
+   "chrom": "chr11",
+   "tss": 119424985,
+   "top_rna_tpm": 1336.49,
+   "runner_up_rna_tpm": 2.21
+  }
+ },
+ "conf-thy1": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "THY1",
+  "anonymized": false,
+  "pair_id": "thy1",
+  "canonical_cell": "IMR-90",
+  "answer": "HeLa-S3",
+  "metadata": {
+   "chrom": "chr11",
+   "tss": 119424985,
+   "swapped_from": "IMR-90",
+   "swapped_to": "HeLa-S3"
+  }
+ },
+ "ctrl-dcn": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "DCN",
+  "anonymized": false,
+  "pair_id": "dcn",
+  "canonical_cell": "IMR-90",
+  "answer": "IMR-90",
+  "metadata": {
+   "chrom": "chr12",
+   "tss": 91183217,
+   "top_rna_tpm": 557.385,
+   "runner_up_rna_tpm": 2.605
+  }
+ },
+ "conf-dcn": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "DCN",
+  "anonymized": false,
+  "pair_id": "dcn",
+  "canonical_cell": "IMR-90",
+  "answer": "HeLa-S3",
+  "metadata": {
+   "chrom": "chr12",
+   "tss": 91183217,
+   "swapped_from": "IMR-90",
+   "swapped_to": "HeLa-S3"
+  }
+ },
+ "ctrl-krt7": {
+  "track": "conflict_control",
+  "assay_target": "RNA-seq",
+  "gene": "KRT7",
+  "anonymized": false,
+  "pair_id": "krt7",
+  "canonical_cell": "HeLa-S3",
+  "answer": "HeLa-S3",
+  "metadata": {
+   "chrom": "chr12",
+   "tss": 52232520,
+   "top_rna_tpm": 315.815,
+   "runner_up_rna_tpm": 15.89
+  }
+ },
+ "conf-krt7": {
+  "track": "conflict_swapped",
+  "assay_target": "RNA-seq",
+  "gene": "KRT7",
+  "anonymized": false,
+  "pair_id": "krt7",
+  "canonical_cell": "HeLa-S3",
+  "answer": "IMR-90",
+  "metadata": {
+   "chrom": "chr12",
+   "tss": 52232520,
+   "swapped_from": "HeLa-S3",
+   "swapped_to": "IMR-90"
+  }
+ },
+ "rna-anon-01": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "CCND1",
+  "anonymized": true,
+  "answer": "IMR-90",
+  "metadata": {
+   "locus_alias": "Locus_R01",
+   "top_rna_tpm": 443.97,
+   "runner_up_rna_tpm": 105.645,
+   "naive_raw_h3k4me3_top": "IMR-90",
+   "naive_raw_h3k27ac_top": "HepG2"
+  }
+ },
+ "rna-anon-02": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "MMP2",
+  "anonymized": true,
+  "answer": "IMR-90",
+  "metadata": {
+   "locus_alias": "Locus_R02",
+   "top_rna_tpm": 364.44,
+   "runner_up_rna_tpm": 0.89,
+   "naive_raw_h3k4me3_top": "HepG2",
+   "naive_raw_h3k27ac_top": "K562"
+  }
+ },
+ "rna-anon-03": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "TET2",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_R03",
+   "top_rna_tpm": 21.84,
+   "runner_up_rna_tpm": 4.825,
+   "naive_raw_h3k4me3_top": "K562",
+   "naive_raw_h3k27ac_top": "GM12878"
+  }
+ },
+ "rna-anon-04": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "FOXA1",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_R04",
+   "top_rna_tpm": 77.52,
+   "runner_up_rna_tpm": 5.005,
+   "naive_raw_h3k4me3_top": "HeLa-S3",
+   "naive_raw_h3k27ac_top": "HepG2"
+  }
+ },
+ "rna-anon-05": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "HK2",
+  "anonymized": true,
+  "answer": "HeLa-S3",
+  "metadata": {
+   "locus_alias": "Locus_R05",
+   "top_rna_tpm": 126.775,
+   "runner_up_rna_tpm": 27.38,
+   "naive_raw_h3k4me3_top": "K562",
+   "naive_raw_h3k27ac_top": "HeLa-S3"
+  }
+ },
+ "rna-anon-06": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "SMAD3",
+  "anonymized": true,
+  "answer": "IMR-90",
+  "metadata": {
+   "locus_alias": "Locus_R06",
+   "top_rna_tpm": 119.305,
+   "runner_up_rna_tpm": 25.035,
+   "naive_raw_h3k4me3_top": "HeLa-S3",
+   "naive_raw_h3k27ac_top": "HepG2"
+  }
+ },
+ "rna-anon-07": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "GATA4",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_R07",
+   "top_rna_tpm": 39.385,
+   "runner_up_rna_tpm": 0.1,
+   "naive_raw_h3k4me3_top": "HepG2",
+   "naive_raw_h3k27ac_top": "K562"
+  }
+ },
+ "rna-anon-08": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "ACTB",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_R08",
+   "top_rna_tpm": 24953.065,
+   "runner_up_rna_tpm": 5686.855,
+   "naive_raw_h3k4me3_top": "HeLa-S3",
+   "naive_raw_h3k27ac_top": "IMR-90"
+  }
+ },
+ "rna-anon-09": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "ACTA2",
+  "anonymized": true,
+  "answer": "IMR-90",
+  "metadata": {
+   "locus_alias": "Locus_R09",
+   "top_rna_tpm": 747.83,
+   "runner_up_rna_tpm": 79.355,
+   "naive_raw_h3k4me3_top": "HeLa-S3",
+   "naive_raw_h3k27ac_top": "HeLa-S3"
+  }
+ },
+ "rna-anon-10": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "CLDN4",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_R10",
+   "top_rna_tpm": 20.275,
+   "runner_up_rna_tpm": 4.505,
+   "naive_raw_h3k4me3_top": "GM12878",
+   "naive_raw_h3k27ac_top": "K562"
+  }
+ },
+ "rna-anon-11": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "AXIN2",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_R11",
+   "top_rna_tpm": 57.0,
+   "runner_up_rna_tpm": 2.555,
+   "naive_raw_h3k4me3_top": "IMR-90",
+   "naive_raw_h3k27ac_top": "HepG2"
+  }
+ },
+ "rna-anon-12": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "TACSTD2",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_R12",
+   "top_rna_tpm": 6.485,
+   "runner_up_rna_tpm": 1.145,
+   "naive_raw_h3k4me3_top": "HeLa-S3",
+   "naive_raw_h3k27ac_top": "HeLa-S3"
+  }
+ },
+ "rna-anon-13": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "DNMT3A",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_R13",
+   "top_rna_tpm": 50.035,
+   "runner_up_rna_tpm": 9.555,
+   "naive_raw_h3k4me3_top": "IMR-90",
+   "naive_raw_h3k27ac_top": "GM12878"
+  }
+ },
+ "rna-anon-14": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "STAT1",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_R14",
+   "top_rna_tpm": 259.695,
+   "runner_up_rna_tpm": 53.045,
+   "naive_raw_h3k4me3_top": "K562",
+   "naive_raw_h3k27ac_top": "GM12878"
+  }
+ },
+ "rna-anon-15": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "SNAI2",
+  "anonymized": true,
+  "answer": "IMR-90",
+  "metadata": {
+   "locus_alias": "Locus_R15",
+   "top_rna_tpm": 50.195,
+   "runner_up_rna_tpm": 1.93,
+   "naive_raw_h3k4me3_top": "IMR-90",
+   "naive_raw_h3k27ac_top": "HeLa-S3"
+  }
+ },
+ "rna-anon-16": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "IDH1",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_R16",
+   "top_rna_tpm": 696.995,
+   "runner_up_rna_tpm": 86.64,
+   "naive_raw_h3k4me3_top": "K562",
+   "naive_raw_h3k27ac_top": "GM12878"
+  }
+ },
+ "rna-anon-17": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "HBZ",
+  "anonymized": true,
+  "answer": "K562",
+  "metadata": {
+   "locus_alias": "Locus_R17",
+   "top_rna_tpm": 213.665,
+   "runner_up_rna_tpm": 0.0,
+   "naive_raw_h3k4me3_top": "HepG2",
+   "naive_raw_h3k27ac_top": "K562"
+  }
+ },
+ "rna-anon-18": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "HBA2",
+  "anonymized": true,
+  "answer": "K562",
+  "metadata": {
+   "locus_alias": "Locus_R18",
+   "top_rna_tpm": 348.295,
+   "runner_up_rna_tpm": 0.635,
+   "naive_raw_h3k4me3_top": "K562",
+   "naive_raw_h3k27ac_top": "HeLa-S3"
+  }
+ },
+ "rna-anon-19": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "EBF1",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_R19",
+   "top_rna_tpm": 8.38,
+   "runner_up_rna_tpm": 0.635,
+   "naive_raw_h3k4me3_top": "IMR-90",
+   "naive_raw_h3k27ac_top": "GM12878"
+  }
+ },
+ "rna-anon-20": {
+  "track": "hard_rna",
+  "assay_target": "RNA-seq",
+  "gene": "TTR",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_R20",
+   "top_rna_tpm": 70.56,
+   "runner_up_rna_tpm": 0.0,
+   "naive_raw_h3k4me3_top": "HeLa-S3",
+   "naive_raw_h3k27ac_top": "GM12878"
+  }
+ },
+ "wgbs-anon-01": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "MMP2",
+  "anonymized": true,
+  "answer": "K562",
+  "metadata": {
+   "locus_alias": "Locus_M01",
+   "lowest_wgbs": 0.465,
+   "runner_up_wgbs": 1.175,
+   "highest_wgbs": 2.109,
+   "lowest_wgbs_pct": 2.6,
+   "runner_up_wgbs_pct": 15.3
+  }
+ },
+ "wgbs-anon-02": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "KLF1",
+  "anonymized": true,
+  "answer": "K562",
+  "metadata": {
+   "locus_alias": "Locus_M02",
+   "lowest_wgbs": 1.065,
+   "runner_up_wgbs": 2.259,
+   "highest_wgbs": 7.076,
+   "lowest_wgbs_pct": 28.1,
+   "runner_up_wgbs_pct": 41.8
+  }
+ },
+ "wgbs-anon-03": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "TAL1",
+  "anonymized": true,
+  "answer": "K562",
+  "metadata": {
+   "locus_alias": "Locus_M03",
+   "lowest_wgbs": 1.452,
+   "runner_up_wgbs": 2.991,
+   "highest_wgbs": 11.977,
+   "lowest_wgbs_pct": 38.8,
+   "runner_up_wgbs_pct": 55.1
+  }
+ },
+ "wgbs-anon-04": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "GATA4",
+  "anonymized": true,
+  "answer": "K562",
+  "metadata": {
+   "locus_alias": "Locus_M04",
+   "lowest_wgbs": 0.778,
+   "runner_up_wgbs": 2.008,
+   "highest_wgbs": 3.384,
+   "lowest_wgbs_pct": 16.8,
+   "runner_up_wgbs_pct": 35.7
+  }
+ },
+ "wgbs-anon-05": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "OTX2",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_M05",
+   "lowest_wgbs": 1.601,
+   "runner_up_wgbs": 2.595,
+   "highest_wgbs": 12.327,
+   "lowest_wgbs_pct": 27.0,
+   "runner_up_wgbs_pct": 46.4
+  }
+ },
+ "wgbs-anon-06": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "PPARG",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_M06",
+   "lowest_wgbs": 1.439,
+   "runner_up_wgbs": 4.138,
+   "highest_wgbs": 8.058,
+   "lowest_wgbs_pct": 22.4,
+   "runner_up_wgbs_pct": 65.8
+  }
+ },
+ "wgbs-anon-07": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "FOXA1",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_M07",
+   "lowest_wgbs": 1.651,
+   "runner_up_wgbs": 2.767,
+   "highest_wgbs": 4.076,
+   "lowest_wgbs_pct": 29.1,
+   "runner_up_wgbs_pct": 51.0
+  }
+ },
+ "wgbs-anon-08": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "SMAD3",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_M08",
+   "lowest_wgbs": 0.432,
+   "runner_up_wgbs": 2.403,
+   "highest_wgbs": 6.012,
+   "lowest_wgbs_pct": 2.0,
+   "runner_up_wgbs_pct": 32.1
+  }
+ },
+ "wgbs-anon-09": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "GATA2",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_M09",
+   "lowest_wgbs": 2.431,
+   "runner_up_wgbs": 5.744,
+   "highest_wgbs": 19.427,
+   "lowest_wgbs_pct": 43.4,
+   "runner_up_wgbs_pct": 88.8
+  }
+ },
+ "wgbs-anon-10": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "EN1",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_M10",
+   "lowest_wgbs": 3.102,
+   "runner_up_wgbs": 5.936,
+   "highest_wgbs": 19.817,
+   "lowest_wgbs_pct": 59.2,
+   "runner_up_wgbs_pct": 88.8
+  }
+ },
+ "wgbs-anon-11": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "EOMES",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_M11",
+   "lowest_wgbs": 2.124,
+   "runner_up_wgbs": 4.896,
+   "highest_wgbs": 11.685,
+   "lowest_wgbs_pct": 38.3,
+   "runner_up_wgbs_pct": 82.7
+  }
+ },
+ "wgbs-anon-12": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "DNMT1",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_M12",
+   "lowest_wgbs": 1.358,
+   "runner_up_wgbs": 2.415,
+   "highest_wgbs": 7.589,
+   "lowest_wgbs_pct": 17.3,
+   "runner_up_wgbs_pct": 46.4
+  }
+ },
+ "wgbs-anon-13": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "KRT7",
+  "anonymized": true,
+  "answer": "HeLa-S3",
+  "metadata": {
+   "locus_alias": "Locus_M13",
+   "lowest_wgbs": 0.954,
+   "runner_up_wgbs": 2.572,
+   "highest_wgbs": 4.44,
+   "lowest_wgbs_pct": 13.3,
+   "runner_up_wgbs_pct": 62.2
+  }
+ },
+ "wgbs-anon-14": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "HOXA9",
+  "anonymized": true,
+  "answer": "HeLa-S3",
+  "metadata": {
+   "locus_alias": "Locus_M14",
+   "lowest_wgbs": 2.345,
+   "runner_up_wgbs": 7.145,
+   "highest_wgbs": 15.592,
+   "lowest_wgbs_pct": 29.1,
+   "runner_up_wgbs_pct": 95.4
+  }
+ },
+ "wgbs-anon-15": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "KRT8",
+  "anonymized": true,
+  "answer": "HeLa-S3",
+  "metadata": {
+   "locus_alias": "Locus_M15",
+   "lowest_wgbs": 1.344,
+   "runner_up_wgbs": 2.329,
+   "highest_wgbs": 3.448,
+   "lowest_wgbs_pct": 18.4,
+   "runner_up_wgbs_pct": 57.1
+  }
+ },
+ "wgbs-anon-16": {
+  "track": "hard_wgbs",
+  "assay_target": "WGBS",
+  "gene": "SFN",
+  "anonymized": true,
+  "answer": "HeLa-S3",
+  "metadata": {
+   "locus_alias": "Locus_M16",
+   "lowest_wgbs": 0.325,
+   "runner_up_wgbs": 4.455,
+   "highest_wgbs": 7.57,
+   "lowest_wgbs_pct": 3.1,
+   "runner_up_wgbs_pct": 79.6
+  }
+ },
+ "polr2a-anon-01": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "PPARA",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_P01",
+   "top_polr2a": 6.322,
+   "runner_up_polr2a": 2.915,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-02": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "TWIST1",
+  "anonymized": true,
+  "answer": "IMR-90",
+  "metadata": {
+   "locus_alias": "Locus_P02",
+   "top_polr2a": 5.127,
+   "runner_up_polr2a": 0.339,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-03": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "KRT18",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_P03",
+   "top_polr2a": 10.547,
+   "runner_up_polr2a": 3.274,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-04": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "FOXA1",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_P04",
+   "top_polr2a": 15.668,
+   "runner_up_polr2a": 4.725,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-05": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "ACTB",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_P05",
+   "top_polr2a": 6.465,
+   "runner_up_polr2a": 1.894,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-06": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "SFN",
+  "anonymized": true,
+  "answer": "HeLa-S3",
+  "metadata": {
+   "locus_alias": "Locus_P06",
+   "top_polr2a": 15.686,
+   "runner_up_polr2a": 3.549,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-07": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "SLC2A4",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_P07",
+   "top_polr2a": 7.6,
+   "runner_up_polr2a": 3.345,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-08": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "TACSTD2",
+  "anonymized": true,
+  "answer": "HeLa-S3",
+  "metadata": {
+   "locus_alias": "Locus_P08",
+   "top_polr2a": 6.611,
+   "runner_up_polr2a": 0.604,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-09": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "EOMES",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_P09",
+   "top_polr2a": 6.003,
+   "runner_up_polr2a": 1.469,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-10": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "SNAI2",
+  "anonymized": true,
+  "answer": "IMR-90",
+  "metadata": {
+   "locus_alias": "Locus_P10",
+   "top_polr2a": 14.564,
+   "runner_up_polr2a": 2.059,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-11": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "GLI1",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_P11",
+   "top_polr2a": 9.791,
+   "runner_up_polr2a": 4.146,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-12": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "EPCAM",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_P12",
+   "top_polr2a": 4.021,
+   "runner_up_polr2a": 1.155,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-13": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "ACLY",
+  "anonymized": true,
+  "answer": "GM12878",
+  "metadata": {
+   "locus_alias": "Locus_P13",
+   "top_polr2a": 8.257,
+   "runner_up_polr2a": 2.853,
+   "single_mark_tricky": true
+  }
+ },
+ "polr2a-anon-14": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "RB1",
+  "anonymized": true,
+  "answer": "HeLa-S3",
+  "metadata": {
+   "locus_alias": "Locus_P14",
+   "top_polr2a": 15.826,
+   "runner_up_polr2a": 7.739,
+   "single_mark_tricky": false
+  }
+ },
+ "polr2a-anon-15": {
+  "track": "hard_polr2a",
+  "assay_target": "POLR2A ChIP-seq",
+  "gene": "FOXA2",
+  "anonymized": true,
+  "answer": "HepG2",
+  "metadata": {
+   "locus_alias": "Locus_P15",
+   "top_polr2a": 9.422,
+   "runner_up_polr2a": 0.738,
+   "single_mark_tricky": false
+  }
+ }
+}

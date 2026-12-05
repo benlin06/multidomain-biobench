@@ -1,0 +1,580 @@
+{
+  "K562": {
+    "H3K4me3": {
+      "experiment": "ENCSR668LDD",
+      "accession": "ENCFF253TOF",
+      "href": "/files/ENCFF253TOF/@@download/ENCFF253TOF.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/10/20/a33b0716-5340-4602-95be-51eeeb6f691f/ENCFF253TOF.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K27ac": {
+      "experiment": "ENCSR000AKP",
+      "accession": "ENCFF381NDD",
+      "href": "/files/ENCFF381NDD/@@download/ENCFF381NDD.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2022/06/14/a3a5887a-bfe4-4c51-856e-986d8d40cfe2/ENCFF381NDD.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2,
+        3
+      ]
+    },
+    "H3K27me3": {
+      "experiment": "ENCSR000EWB",
+      "accession": "ENCFF139KZL",
+      "href": "/files/ENCFF139KZL/@@download/ENCFF139KZL.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/11/01/99131277-9e48-46c4-9c42-18cfd4efd28c/ENCFF139KZL.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K4me1": {
+      "experiment": "ENCSR000EWC",
+      "accession": "ENCFF399SGM",
+      "href": "/files/ENCFF399SGM/@@download/ENCFF399SGM.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/10/29/44683bed-69ce-4ca2-bd7f-883d821c1b23/ENCFF399SGM.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K36me3": {
+      "experiment": "ENCSR000DWB",
+      "accession": "ENCFF347YYH",
+      "href": "/files/ENCFF347YYH/@@download/ENCFF347YYH.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/10/28/b7f99749-2ed4-4f08-ba41-eb8da2ea4f89/ENCFF347YYH.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "DNase": {
+      "experiment": "ENCSR227NUB",
+      "accession": "ENCFF655HFU",
+      "href": "/files/ENCFF655HFU/@@download/ENCFF655HFU.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2025/10/01/279b2a10-44a1-4e1e-83bb-ae87c505e1dc/ENCFF655HFU.bigWig",
+      "output_type": "read-depth normalized signal"
+    },
+    "RNA": {
+      "experiment": "ENCSR545DKY",
+      "files": [
+        {
+          "accession": "ENCFF047WAI",
+          "href": "/files/ENCFF047WAI/@@download/ENCFF047WAI.tsv",
+          "output_type": "gene quantifications",
+          "replicates": [
+            1
+          ]
+        },
+        {
+          "accession": "ENCFF416LVG",
+          "href": "/files/ENCFF416LVG/@@download/ENCFF416LVG.tsv",
+          "output_type": "gene quantifications",
+          "replicates": [
+            1
+          ]
+        }
+      ]
+    },
+    "WGBS": {
+      "experiment": "ENCSR765JPC",
+      "accession": "ENCFF459XNY",
+      "href": "/files/ENCFF459XNY/@@download/ENCFF459XNY.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2021/07/17/91c9d498-4d6a-48a0-84de-ebda5b910c39/ENCFF459XNY.bigWig",
+      "output_type": "plus strand methylation state at CpG"
+    },
+    "POLR2A": {
+      "experiment": "ENCSR031TFS",
+      "accession": "ENCFF124WLE",
+      "href": "/files/ENCFF124WLE/@@download/ENCFF124WLE.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/11/29/71719dc7-fb6e-441e-b91c-4928832055c3/ENCFF124WLE.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "CTCF": {
+      "experiment": "ENCSR000DWE",
+      "accession": "ENCFF534ITO",
+      "href": "/files/ENCFF534ITO/@@download/ENCFF534ITO.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/09/25/6f2fa434-cb1d-4935-b20f-ef161f5763a0/ENCFF534ITO.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    }
+  },
+  "HepG2": {
+    "H3K4me3": {
+      "experiment": "ENCSR575RRX",
+      "accession": "ENCFF500VAH",
+      "href": "/files/ENCFF500VAH/@@download/ENCFF500VAH.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/10/20/60a9b009-8f69-4cd0-9807-73fb6647235a/ENCFF500VAH.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K27ac": {
+      "experiment": "ENCSR000AMO",
+      "accession": "ENCFF022TZG",
+      "href": "/files/ENCFF022TZG/@@download/ENCFF022TZG.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2022/06/14/973e71d1-e7cd-4007-a650-5d40f929185a/ENCFF022TZG.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2,
+        3
+      ]
+    },
+    "H3K27me3": {
+      "experiment": "ENCSR000DUE",
+      "accession": "ENCFF419FUZ",
+      "href": "/files/ENCFF419FUZ/@@download/ENCFF419FUZ.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2016/11/13/f9a513f5-8057-4a3a-976e-98e038758acb/ENCFF419FUZ.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K4me1": {
+      "experiment": "ENCSR000APV",
+      "accession": "ENCFF058GCZ",
+      "href": "/files/ENCFF058GCZ/@@download/ENCFF058GCZ.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2017/02/14/7007ec97-af0c-474d-8ca4-a329ef29ae5f/ENCFF058GCZ.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K36me3": {
+      "experiment": "ENCSR000DUD",
+      "accession": "ENCFF104ECN",
+      "href": "/files/ENCFF104ECN/@@download/ENCFF104ECN.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2016/11/13/3c1d34af-4883-4097-8a96-23a190664690/ENCFF104ECN.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "DNase": {
+      "experiment": "ENCSR094FWH",
+      "accession": "ENCFF995ZMK",
+      "href": "/files/ENCFF995ZMK/@@download/ENCFF995ZMK.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2025/08/21/501f9fba-4a2f-4157-83b2-6097868d2d71/ENCFF995ZMK.bigWig",
+      "output_type": "read-depth normalized signal"
+    },
+    "RNA": {
+      "experiment": "ENCSR561FEE",
+      "files": [
+        {
+          "accession": "ENCFF119KXQ",
+          "href": "/files/ENCFF119KXQ/@@download/ENCFF119KXQ.tsv",
+          "output_type": "gene quantifications",
+          "replicates": [
+            2
+          ]
+        },
+        {
+          "accession": "ENCFF308OYV",
+          "href": "/files/ENCFF308OYV/@@download/ENCFF308OYV.tsv",
+          "output_type": "gene quantifications",
+          "replicates": [
+            1
+          ]
+        }
+      ]
+    },
+    "WGBS": {
+      "experiment": "ENCSR786DCL",
+      "accession": "ENCFF200SFJ",
+      "href": "/files/ENCFF200SFJ/@@download/ENCFF200SFJ.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2021/07/17/b0c46382-d460-469a-adcb-01a3f708bc94/ENCFF200SFJ.bigWig",
+      "output_type": "plus strand methylation state at CpG"
+    },
+    "POLR2A": {
+      "experiment": "ENCSR000EEM",
+      "accession": "ENCFF761IJZ",
+      "href": "/files/ENCFF761IJZ/@@download/ENCFF761IJZ.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/12/26/6c22592a-e72e-4746-b86e-ddcd3019b4c9/ENCFF761IJZ.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "CTCF": {
+      "experiment": "ENCSR000DUG",
+      "accession": "ENCFF841SRT",
+      "href": "/files/ENCFF841SRT/@@download/ENCFF841SRT.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/09/25/b26749e4-6722-4f9d-b25a-b0799f212a05/ENCFF841SRT.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    }
+  },
+  "GM12878": {
+    "H3K4me3": {
+      "experiment": "ENCSR057BWO",
+      "accession": "ENCFF003DXG",
+      "href": "/files/ENCFF003DXG/@@download/ENCFF003DXG.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2016/11/14/af729960-104d-40f6-a638-b117bc7d2ac8/ENCFF003DXG.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K27ac": {
+      "experiment": "ENCSR000AKC",
+      "accession": "ENCFF340JIF",
+      "href": "/files/ENCFF340JIF/@@download/ENCFF340JIF.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2017/01/05/9691923e-90ee-45c6-a27e-14f0eb7edfae/ENCFF340JIF.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K27me3": {
+      "experiment": "ENCSR000DRX",
+      "accession": "ENCFF039JOT",
+      "href": "/files/ENCFF039JOT/@@download/ENCFF039JOT.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2016/11/13/62c335a7-0d29-460b-aea1-f25b1117b27f/ENCFF039JOT.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K4me1": {
+      "experiment": "ENCSR000AKF",
+      "accession": "ENCFF564KBE",
+      "href": "/files/ENCFF564KBE/@@download/ENCFF564KBE.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/11/12/12dee285-78ba-4167-94db-ec5fdb70cd6f/ENCFF564KBE.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K36me3": {
+      "experiment": "ENCSR000DRW",
+      "accession": "ENCFF171MDW",
+      "href": "/files/ENCFF171MDW/@@download/ENCFF171MDW.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2016/11/13/c30fc09b-d491-40cc-a3b1-7417ae0609c0/ENCFF171MDW.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "DNase": {
+      "experiment": "ENCSR581CCT",
+      "accession": "ENCFF594DFV",
+      "href": "/files/ENCFF594DFV/@@download/ENCFF594DFV.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2025/10/01/c94b2a89-0ed9-455f-b332-70215833f457/ENCFF594DFV.bigWig",
+      "output_type": "read-depth normalized signal"
+    },
+    "RNA": {
+      "experiment": "ENCSR843RJV",
+      "files": [
+        {
+          "accession": "ENCFF545OJE",
+          "href": "/files/ENCFF545OJE/@@download/ENCFF545OJE.tsv",
+          "output_type": "gene quantifications",
+          "replicates": [
+            2
+          ]
+        },
+        {
+          "accession": "ENCFF700JWD",
+          "href": "/files/ENCFF700JWD/@@download/ENCFF700JWD.tsv",
+          "output_type": "gene quantifications",
+          "replicates": [
+            1
+          ]
+        }
+      ]
+    },
+    "WGBS": {
+      "experiment": "ENCSR890UQO",
+      "accession": "ENCFF600DON",
+      "href": "/files/ENCFF600DON/@@download/ENCFF600DON.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2021/07/17/4248b5ce-ea2e-4379-81c4-395234c0d132/ENCFF600DON.bigWig",
+      "output_type": "plus strand methylation state at CpG"
+    },
+    "POLR2A": {
+      "experiment": "ENCSR000EAD",
+      "accession": "ENCFF328MMS",
+      "href": "/files/ENCFF328MMS/@@download/ENCFF328MMS.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/12/27/5b74fd86-ce41-4516-a959-6fe11ee557b0/ENCFF328MMS.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "CTCF": {
+      "experiment": "ENCSR000DZN",
+      "accession": "ENCFF485CGE",
+      "href": "/files/ENCFF485CGE/@@download/ENCFF485CGE.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/09/25/ee64f56a-89ba-4f40-84f8-733a1994ea35/ENCFF485CGE.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    }
+  },
+  "IMR-90": {
+    "H3K4me3": {
+      "experiment": "ENCSR087PFU",
+      "accession": "ENCFF376ZIM",
+      "href": "/files/ENCFF376ZIM/@@download/ENCFF376ZIM.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/10/19/afa00ae0-3f92-4fee-ac7b-1852e6adb6fc/ENCFF376ZIM.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K27ac": {
+      "experiment": "ENCSR002YRE",
+      "accession": "ENCFF663RRL",
+      "href": "/files/ENCFF663RRL/@@download/ENCFF663RRL.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2017/03/29/648f4eea-8629-4af9-ab55-e390b2a33700/ENCFF663RRL.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K27me3": {
+      "experiment": "ENCSR431UUY",
+      "accession": "ENCFF366BVS",
+      "href": "/files/ENCFF366BVS/@@download/ENCFF366BVS.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/11/19/d104dac3-edfe-4abf-9b10-e7a9576f6749/ENCFF366BVS.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K4me1": {
+      "experiment": "ENCSR831JSP",
+      "accession": "ENCFF221MJG",
+      "href": "/files/ENCFF221MJG/@@download/ENCFF221MJG.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/11/19/19375c04-b2a1-49dd-bac1-86aa10972eb7/ENCFF221MJG.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K36me3": {
+      "experiment": "ENCSR437ORF",
+      "accession": "ENCFF175TOT",
+      "href": "/files/ENCFF175TOT/@@download/ENCFF175TOT.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2017/04/16/6ddc68ec-47ce-4679-8556-cff59cdaaa03/ENCFF175TOT.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "DNase": {
+      "experiment": "ENCSR477RTP",
+      "accession": "ENCFF706WOH",
+      "href": "/files/ENCFF706WOH/@@download/ENCFF706WOH.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2017/09/25/5792e8a1-cefd-4723-a11d-d3c9f9a726ff/ENCFF706WOH.bigWig",
+      "output_type": "read-depth normalized signal"
+    },
+    "RNA": {
+      "experiment": "ENCSR000CTQ",
+      "files": [
+        {
+          "accession": "ENCFF118OFK",
+          "href": "/files/ENCFF118OFK/@@download/ENCFF118OFK.tsv",
+          "output_type": "gene quantifications",
+          "replicates": [
+            2
+          ]
+        },
+        {
+          "accession": "ENCFF244VME",
+          "href": "/files/ENCFF244VME/@@download/ENCFF244VME.tsv",
+          "output_type": "gene quantifications",
+          "replicates": [
+            1
+          ]
+        }
+      ]
+    },
+    "WGBS": {
+      "experiment": "ENCSR467QPI",
+      "accession": "ENCFF883PRM",
+      "href": "/files/ENCFF883PRM/@@download/ENCFF883PRM.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2022/01/18/e5d92f50-0c8d-4359-aa43-b7a2dcaa214b/ENCFF883PRM.bigWig",
+      "output_type": "plus strand methylation state at CpG"
+    },
+    "POLR2A": {
+      "experiment": "ENCSR000EFK",
+      "accession": "ENCFF851ZRC",
+      "href": "/files/ENCFF851ZRC/@@download/ENCFF851ZRC.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/12/27/ad87c413-a17d-49f3-a6d7-a797843cca14/ENCFF851ZRC.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "CTCF": {
+      "experiment": "ENCSR000EFI",
+      "accession": "ENCFF105FHL",
+      "href": "/files/ENCFF105FHL/@@download/ENCFF105FHL.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/09/25/dbb4db34-7720-46ec-a9ca-6b1c2d68ddc5/ENCFF105FHL.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    }
+  },
+  "HeLa-S3": {
+    "H3K4me3": {
+      "experiment": "ENCSR340WQU",
+      "accession": "ENCFF432PYK",
+      "href": "/files/ENCFF432PYK/@@download/ENCFF432PYK.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/10/20/992a6f64-bb73-4fc9-8bdc-4b4e1c0f16c5/ENCFF432PYK.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K27ac": {
+      "experiment": "ENCSR000AOC",
+      "accession": "ENCFF194XTD",
+      "href": "/files/ENCFF194XTD/@@download/ENCFF194XTD.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2016/08/17/e2a7b195-70f2-440f-920b-e37948ade5c3/ENCFF194XTD.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K27me3": {
+      "experiment": "ENCSR000APB",
+      "accession": "ENCFF186NYC",
+      "href": "/files/ENCFF186NYC/@@download/ENCFF186NYC.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/11/01/3ce99c6e-55e1-417d-ab2f-1285a05ef0dd/ENCFF186NYC.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K4me1": {
+      "experiment": "ENCSR000APW",
+      "accession": "ENCFF430ZMK",
+      "href": "/files/ENCFF430ZMK/@@download/ENCFF430ZMK.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2016/11/07/3a165724-be11-41e9-9812-85efb42feaf2/ENCFF430ZMK.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "H3K36me3": {
+      "experiment": "ENCSR000AOD",
+      "accession": "ENCFF157RUQ",
+      "href": "/files/ENCFF157RUQ/@@download/ENCFF157RUQ.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/10/29/b5a20d43-406a-46a6-9ac4-7a2f366160fa/ENCFF157RUQ.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    },
+    "DNase": {
+      "experiment": "ENCSR959ZXU",
+      "accession": "ENCFF977IGB",
+      "href": "/files/ENCFF977IGB/@@download/ENCFF977IGB.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2017/08/24/2111d266-f0b7-479c-b3d1-e8f894fd5cce/ENCFF977IGB.bigWig",
+      "output_type": "read-depth normalized signal"
+    },
+    "RNA": {
+      "experiment": "ENCSR552EGO",
+      "files": [
+        {
+          "accession": "ENCFF101GPJ",
+          "href": "/files/ENCFF101GPJ/@@download/ENCFF101GPJ.tsv",
+          "output_type": "gene quantifications",
+          "replicates": [
+            2
+          ]
+        },
+        {
+          "accession": "ENCFF300TMZ",
+          "href": "/files/ENCFF300TMZ/@@download/ENCFF300TMZ.tsv",
+          "output_type": "gene quantifications",
+          "replicates": [
+            2
+          ]
+        }
+      ]
+    },
+    "WGBS": {
+      "experiment": "ENCSR550RTN",
+      "accession": "ENCFF184GDG",
+      "href": "/files/ENCFF184GDG/@@download/ENCFF184GDG.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2021/07/17/285ccda7-8139-4c25-8e6d-56988b2b7404/ENCFF184GDG.bigWig",
+      "output_type": "plus strand methylation state at CpG"
+    },
+    "POLR2A": {
+      "experiment": "ENCSR000EZL",
+      "accession": "ENCFF979WYY",
+      "href": "/files/ENCFF979WYY/@@download/ENCFF979WYY.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2021/01/07/6f5de62b-5c7a-4c1b-a4dd-bea9f32bf132/ENCFF979WYY.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2,
+        3
+      ]
+    },
+    "CTCF": {
+      "experiment": "ENCSR000DLO",
+      "accession": "ENCFF684CXT",
+      "href": "/files/ENCFF684CXT/@@download/ENCFF684CXT.bigWig",
+      "s3_url": "https://encode-public.s3.amazonaws.com/2020/09/26/025cf918-250d-4a68-992c-3da6ad2fcf18/ENCFF684CXT.bigWig",
+      "output_type": "fold change over control",
+      "replicates": [
+        1,
+        2
+      ]
+    }
+  }
+}
