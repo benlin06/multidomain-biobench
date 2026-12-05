@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Grade every stored answer for all four tasks.
+"""Grade every results/<model>/raw_outputs.jsonl, for all four tasks.
 
   python3 scripts/run_grader.py
 
-Epigenetics, cancer dependency, microbiome: grades results/<model>/raw_outputs.jsonl and writes
-results/<model>/summary.json and results/comparison.csv. Accuracy is over
-the items the model was asked; an answer that cannot be parsed counts as wrong.
+Writes results/<model>/summary.json and results/comparison.csv (one row per model, task, subset
+and measure). An answer that cannot be parsed counts as wrong.
 
-Bioacoustics (needs pandas; skipped without it): has many measures instead of one accuracy, so its
-two graders write score tables: results/bioacoustics/*_scores.csv for the stored runs, and
-results/<model>/bioacoustics_<set>_scores.csv for bioacoustics answers in raw_outputs.jsonl.
+- Epigenetics, cancer dependency, microbiome: accuracy, overall and per track or class.
+- Bioacoustics (needs pandas; skipped without it): the measures of its two graders.
+- A results/<model>/microbiome_stored_summary.json (scores of a run whose raw answers were not
+  kept) is copied into both outputs and marked `stored`.
 """
 import csv, importlib.util, json, subprocess, sys, tempfile
 from collections import defaultdict
@@ -61,54 +61,82 @@ def summarize(path, keys):
 BIO_SETS = {"trackb_v0": "grade_bioacoustics_trackb.py", "pilot_v0": "grade_bioacoustics_pilot.py"}
 
 
-def bio_grade(set_name, responses, out):
-    key = TASKS / "bioacoustics" / set_name / "answer_key.csv"
-    subprocess.run([sys.executable, str(ROOT / "grader" / BIO_SETS[set_name]), "--key", str(key),
-                    "--responses", str(responses), "--out", str(out)], check=True, stdout=subprocess.DEVNULL)
-    print(f"bioacoustics {set_name}: wrote {out.relative_to(ROOT)}")
+def bio_case_ids():
+    return {name: {json.loads(l)["case_id"] for l in
+                   (TASKS / "bioacoustics" / name / "input.jsonl").read_text(encoding="utf-8").splitlines()}
+            for name in BIO_SETS}
 
 
-def grade_bioacoustics():
-    if importlib.util.find_spec("pandas") is None:
-        print("bioacoustics: skipped, pandas is not installed")
-        return
-    stored = ROOT / "results" / "bioacoustics"
-    for responses, set_name, out in [("trackb-v0__ALL.jsonl", "trackb_v0", "trackb-v0_full_scores.csv"),
-                                     ("trackb-v0__subset100_ALL.jsonl", "trackb_v0", "trackb-v0_subset100_scores.csv"),
-                                     ("pilot-v0__ALL.jsonl", "pilot_v0", "pilot-v0_full_scores.csv")]:
-        if (stored / responses).exists():
-            bio_grade(set_name, stored / responses, stored / out)
-    ids = {name: {json.loads(l)["case_id"] for l in
-                  (TASKS / "bioacoustics" / name / "input.jsonl").read_text(encoding="utf-8").splitlines()}
-           for name in BIO_SETS}
-    for path in sorted((ROOT / "results").glob("*/raw_outputs.jsonl")):
-        rows = [r for r in map(json.loads, path.read_text(encoding="utf-8").splitlines()) if r["task"] == "bioacoustics"]
-        for name in BIO_SETS:
-            mine = [{"case_id": r["id"], "model": r["model"], "response": r["response"]} for r in rows if r["id"] in ids[name]]
-            if mine:
-                with tempfile.NamedTemporaryFile("w", suffix=".jsonl", encoding="utf-8") as f:
-                    f.write("".join(json.dumps(r) + "\n" for r in mine))
-                    f.flush()
-                    bio_grade(name, Path(f.name), path.parent / f"bioacoustics_{name}_scores.csv")
+def grade_bioacoustics(path, case_ids):
+    """{subset: {"n": cases, measure: value}} from the two bioacoustics graders."""
+    rows = [r for r in map(json.loads, path.read_text(encoding="utf-8").splitlines()) if r["task"] == "bioacoustics"]
+    out = {}
+    for name, script in BIO_SETS.items():
+        mine = [{"case_id": r["id"], "model": path.parent.name, "response": r["response"]}
+                for r in rows if r["id"] in case_ids[name]]
+        if not mine:
+            continue
+        with tempfile.TemporaryDirectory() as tmp:
+            responses, scores = Path(tmp) / "responses.jsonl", Path(tmp) / "scores.csv"
+            responses.write_text("".join(json.dumps(r) + "\n" for r in mine), encoding="utf-8")
+            subprocess.run([sys.executable, str(ROOT / "grader" / script), "--key",
+                            str(TASKS / "bioacoustics" / name / "answer_key.csv"), "--responses", str(responses),
+                            "--out", str(scores)], check=True, stdout=subprocess.DEVNULL)
+            with open(scores, encoding="utf-8") as f:
+                table = list(csv.DictReader(f))
+        for r in table:
+            subset = f"{r['task']}/{r['split']}" if "task" in r else f"pilot_{r['format']}"
+            measures = {"n": int(r["n"])}
+            for k, v in r.items():
+                if k in ("model", "task", "split", "format", "n") or v == "":
+                    continue
+                if k == "per_realm":
+                    measures.update({f"accuracy_{realm}": acc for realm, acc in json.loads(v).items()})
+                else:
+                    measures[k] = round(float(v), 4)
+            out[subset] = measures
+    return out
 
 
 def main():
     keys = load_keys()
+    have_pandas = importlib.util.find_spec("pandas") is not None
+    if not have_pandas:
+        print("bioacoustics: skipped, pandas is not installed")
+    case_ids = bio_case_ids()
     rows = []
     for path in sorted((ROOT / "results").glob("*/raw_outputs.jsonl")):
+        model = path.parent.name
         summary = summarize(path, keys)
-        (path.parent / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
         for task, groups in sorted(summary.items()):
-            s = groups["all"]
-            rows.append([path.parent.name, task, s["n"], s["correct"], s["unparsed"], s["accuracy"]])
+            for subset, s in groups.items():
+                rows.append([model, task, subset, "accuracy", s["accuracy"], s["n"], s["correct"], s["unparsed"], "graded"])
+        stored = path.parent / "microbiome_stored_summary.json"
+        if stored.exists() and "microbiome" not in summary:
+            m = json.loads(stored.read_text(encoding="utf-8"))
+            summary["microbiome"] = {"stored": True, **m}
+            n = m["n_profiles"]
+            rows.append([model, "microbiome", "all", "accuracy", m["overall_accuracy"], n,
+                         round(m["overall_accuracy"] * n), m["unparsed"], "stored"])
+            for label, c in m["per_class"].items():
+                rows.append([model, "microbiome", label, "accuracy", c["accuracy"], c["n"],
+                             round(c["accuracy"] * c["n"]), "", "stored"])
+        if have_pandas:
+            bio = grade_bioacoustics(path, case_ids)
+            if bio:
+                summary["bioacoustics"] = bio
+            for subset, measures in bio.items():
+                for measure, value in measures.items():
+                    if measure != "n":
+                        rows.append([model, "bioacoustics", subset, measure, value, measures["n"], "", "", "graded"])
+        (path.parent / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
     with open(ROOT / "results" / "comparison.csv", "w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["model", "task", "n", "correct", "unparsed", "accuracy"])
+        w.writerow(["model", "task", "subset", "measure", "value", "n", "correct", "unparsed", "source"])
         w.writerows(rows)
-    for r in rows:
-        print(*r, sep="\t")
+    for model in sorted({r[0] for r in rows}):
+        print(model, *sorted({r[1] for r in rows if r[0] == model}), sep="\t")
     print(f"{len(rows)} rows in results/comparison.csv")
-    grade_bioacoustics()
 
 
 if __name__ == "__main__":

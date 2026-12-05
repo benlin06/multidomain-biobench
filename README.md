@@ -10,7 +10,8 @@ data from one area. Every question is asked in a fresh conversation and graded b
 | [`microbiome`](tasks/microbiome/expected_behavior.md) | 16,802 | Classifies a stool microbiome profile as one of five health states |
 | [`bioacoustics`](tasks/bioacoustics/expected_behavior.md) | 639 | Reads insect sound spectrograms and names the caller, counts callers, or estimates temperature and region |
 
-Results so far are in [results/](results/README.md).
+Results so far, with one comparison table for all four tasks, are in [results/](results/README.md).
+How each task is graded is in [grader/rubric.md](grader/rubric.md).
 
 ## Layout
 
@@ -36,7 +37,7 @@ grades all four. By default it asks 50 microbiome profiles per class (250 total)
 
 Bioacoustics: the spectrogram images are not in this repo, so only its 50 no-image cases run
 unless you put the images in `tasks/bioacoustics/<set>/images/`. Its scores are tables of
-several measures (`results/bioacoustics/*_scores.csv`), not one accuracy in `comparison.csv`.
+several measures, each on its own row of `results/comparison.csv`, not one accuracy.
 
 ## Limits
 

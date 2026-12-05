@@ -1,0 +1,318 @@
+{
+ "note": "Scores from a 250-profile run (50 per class). The raw answers and the list of sampled profiles were not kept, so this cannot be regraded.",
+ "n_profiles": 250,
+ "studies_per_class": {
+  "healthy_control": 50,
+  "crohns_disease": 6,
+  "ulcerative_colitis": 5,
+  "colorectal_cancer": 11,
+  "type_2_diabetes": 7
+ },
+ "answered": 250,
+ "unparsed": 1,
+ "hit_token_limit": 0,
+ "errors": 0,
+ "overall_accuracy": 0.232,
+ "balanced_accuracy": 0.232,
+ "macro_f1": 0.202,
+ "per_class": {
+  "healthy_control": {
+   "n": 50,
+   "accuracy": 0.18,
+   "precision": 0.148,
+   "f1": 0.162
+  },
+  "crohns_disease": {
+   "n": 50,
+   "accuracy": 0.46,
+   "precision": 0.235,
+   "f1": 0.311
+  },
+  "ulcerative_colitis": {
+   "n": 50,
+   "accuracy": 0.0,
+   "precision": 0.0,
+   "f1": 0.0
+  },
+  "colorectal_cancer": {
+   "n": 50,
+   "accuracy": 0.36,
+   "precision": 0.34,
+   "f1": 0.35
+  },
+  "type_2_diabetes": {
+   "n": 50,
+   "accuracy": 0.16,
+   "precision": 0.222,
+   "f1": 0.186
+  }
+ },
+ "confusion": {
+  "healthy_control": {
+   "crohns_disease": 23,
+   "healthy_control": 9,
+   "colorectal_cancer": 9,
+   "type_2_diabetes": 9
+  },
+  "crohns_disease": {
+   "crohns_disease": 23,
+   "healthy_control": 11,
+   "colorectal_cancer": 6,
+   "type_2_diabetes": 8,
+   "unparsed": 1,
+   "ulcerative_colitis": 1
+  },
+  "ulcerative_colitis": {
+   "colorectal_cancer": 7,
+   "healthy_control": 20,
+   "type_2_diabetes": 9,
+   "crohns_disease": 14
+  },
+  "colorectal_cancer": {
+   "crohns_disease": 19,
+   "colorectal_cancer": 18,
+   "type_2_diabetes": 2,
+   "healthy_control": 11
+  },
+  "type_2_diabetes": {
+   "colorectal_cancer": 13,
+   "healthy_control": 10,
+   "crohns_disease": 19,
+   "type_2_diabetes": 8
+  }
+ },
+ "per_study_accuracy": {
+  "AsnicarF_2017": [
+   0,
+   1
+  ],
+  "BedarfJR_2017": [
+   0,
+   1
+  ],
+  "BrooksB_2017": [
+   0,
+   1
+  ],
+  "ChuDM_2017": [
+   0,
+   1
+  ],
+  "CosteaPI_2017": [
+   1,
+   1
+  ],
+  "DavidLA_2015": [
+   0,
+   1
+  ],
+  "DeFilippisF_2019": [
+   1,
+   1
+  ],
+  "DhakanDB_2019": [
+   0,
+   1
+  ],
+  "FengQ_2015": [
+   1,
+   5
+  ],
+  "GuptaA_2019": [
+   3,
+   6
+  ],
+  "HMP_2012": [
+   0,
+   1
+  ],
+  "HMP_2019_ibdmdb": [
+   4,
+   19
+  ],
+  "HMP_2019_t2d": [
+   0,
+   2
+  ],
+  "HallAB_2017": [
+   3,
+   19
+  ],
+  "HanniganGD_2017": [
+   0,
+   6
+  ],
+  "HansenLBS_2018": [
+   1,
+   1
+  ],
+  "Heitz-BuschartA_2016": [
+   0,
+   1
+  ],
+  "IjazUZ_2017": [
+   7,
+   8
+  ],
+  "JieZ_2017": [
+   0,
+   1
+  ],
+  "KarlssonFH_2013": [
+   0,
+   8
+  ],
+  "KaurK_2020": [
+   0,
+   1
+  ],
+  "KieserS_2018": [
+   0,
+   1
+  ],
+  "LeChatelierE_2013": [
+   0,
+   1
+  ],
+  "LiJ_2014": [
+   4,
+   27
+  ],
+  "LiJ_2017": [
+   0,
+   1
+  ],
+  "LokmerA_2019": [
+   0,
+   1
+  ],
+  "MehtaRS_2018": [
+   0,
+   1
+  ],
+  "MetaCardis_2020_a": [
+   3,
+   9
+  ],
+  "NagySzakalD_2017": [
+   0,
+   1
+  ],
+  "NielsenHB_2014": [
+   5,
+   20
+  ],
+  "Obregon-TitoAJ_2015": [
+   0,
+   1
+  ],
+  "PasolliE_2019": [
+   0,
+   1
+  ],
+  "PehrssonE_2016": [
+   0,
+   1
+  ],
+  "QinJ_2012": [
+   1,
+   9
+  ],
+  "QinN_2014": [
+   0,
+   1
+  ],
+  "RampelliS_2015": [
+   0,
+   1
+  ],
+  "RaymondF_2016": [
+   1,
+   1
+  ],
+  "RosaBA_2018": [
+   0,
+   1
+  ],
+  "RubelMA_2020": [
+   0,
+   1
+  ],
+  "SankaranarayananK_2015": [
+   2,
+   9
+  ],
+  "TettAJ_2019_a": [
+   0,
+   1
+  ],
+  "TettAJ_2019_b": [
+   0,
+   1
+  ],
+  "TettAJ_2019_c": [
+   1,
+   1
+  ],
+  "ThomasAM_2018a": [
+   2,
+   4
+  ],
+  "ThomasAM_2018b": [
+   1,
+   6
+  ],
+  "ThomasAM_2019_c": [
+   4,
+   6
+  ],
+  "VatanenT_2016": [
+   0,
+   1
+  ],
+  "VilaAV_2018": [
+   2,
+   18
+  ],
+  "VincentC_2016": [
+   0,
+   1
+  ],
+  "VogtmannE_2016": [
+   1,
+   4
+  ],
+  "WirbelJ_2018": [
+   2,
+   6
+  ],
+  "XieH_2016": [
+   1,
+   1
+  ],
+  "YachidaS_2019": [
+   1,
+   4
+  ],
+  "YassourM_2018": [
+   0,
+   1
+  ],
+  "YuJ_2015": [
+   3,
+   13
+  ],
+  "ZeeviD_2015": [
+   0,
+   1
+  ],
+  "ZellerG_2014": [
+   3,
+   6
+  ],
+  "ZhuF_2020": [
+   0,
+   1
+  ]
+ }
+}
