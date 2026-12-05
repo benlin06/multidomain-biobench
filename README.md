@@ -8,7 +8,7 @@ data from one area. Every question is asked in a fresh conversation and graded b
 | [`epigenetics`](tasks/epigenetics/expected_behavior.md) | 85 | Reads an ENCODE chromatin table and picks the cell line with the highest expression, lowest DNA methylation or highest Pol II binding |
 | [`cancer_dependency`](tasks/cancer_dependency/expected_behavior.md) | 100 | Reads DepMap features and picks the cell line (or gene) with the strongest dependency or drug sensitivity |
 | [`microbiome`](tasks/microbiome/expected_behavior.md) | 16,802 | Classifies a stool microbiome profile as one of five health states |
-| [`bioacoustics`](tasks/bioacoustics/expected_behavior.md) | 0 | Not added yet |
+| [`bioacoustics`](tasks/bioacoustics/expected_behavior.md) | 639 | Reads insect sound spectrograms and names the caller, counts callers, or estimates temperature and region |
 
 Results so far are in [results/](results/README.md).
 
@@ -16,7 +16,7 @@ Results so far are in [results/](results/README.md).
 
     tasks/<task>/
         prompt.md               the prompt sent to the model
-        input.json              the data for each item (microbiome: profiles.jsonl.gz)
+        input.json              the data for each item (microbiome: profiles.jsonl.gz; bioacoustics: <set>/input.jsonl)
         answer_key.*            the correct answers; never sent to the model
         expected_behavior.md    what a correct answer looks like, sources, limits
     grader/                     grade.py, rubric.md, tests/
@@ -30,7 +30,9 @@ Results so far are in [results/](results/README.md).
     python3 scripts/run_tasks.py --model MODEL --base-url URL
     python3 scripts/run_grader.py
 
-`run_tasks.py` works with any OpenAI-compatible endpoint. By default it asks 50 microbiome
+`run_tasks.py` covers epigenetics, cancer dependency and microbiome, and works with any
+OpenAI-compatible endpoint. Bioacoustics needs images, so it has its own runner
+(`scripts/run_bioacoustics.py`) and graders (`grader/grade_bioacoustics_*.py`). By default it asks 50 microbiome
 profiles per class (250 total); `--microbiome-per-class 0` asks all 16,802.
 
 ## Limits

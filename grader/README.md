@@ -6,3 +6,6 @@
     python3 -m pytest -q grader/tests    # test the grader (needs pytest)
 
 The rules are in [rubric.md](rubric.md).
+
+Bioacoustics has its own graders, `grade_bioacoustics_trackb.py` and `grade_bioacoustics_pilot.py`
+(they need pandas); their rules are in `tasks/bioacoustics/methods.md`.

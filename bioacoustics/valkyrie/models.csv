@@ -1,6 +1,0 @@
-label,model,base_url,secret,enabled,reasoning_effort
-glm54,zai-org/GLM-5.4,https://garrettnlee--ep-glm-5-4-server.us-west.modal.direct,modal-model-key,1,medium
-kimi-k31-pro,moonshotai/Kimi-K3.1-Pro,https://garrettnlee--ep-kimi-k31-pro-server.us-west.modal.direct,modal-model-key,1,default
-deepseek-flash,deepseek-ai/DeepSeek-V4.1-Flash-1017,https://garrettnlee--ep-deepseek-flash-server.us-west.modal.direct,modal-model-key,1,default
-inkling-2-small,thinkingmachines/inkling-2-small,https://garrettnlee--ep-inkling-2-small-server.us-west.modal.direct,modal-model-key,1,default
-claude-opus,claude-opus-5-5,https://api.anthropic.com,anthropic-key,0,default

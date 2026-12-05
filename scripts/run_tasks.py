@@ -54,7 +54,7 @@ def load(tasks, per_class):
         elif (TASKS / name / "input.json").exists():
             items += load_table_task(name)
         else:
-            print(f"skipping {name}: no input files yet")
+            print(f"skipping {name}: it has its own runner, scripts/run_bioacoustics.py")
     return items
 
 
