@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build site/data/site.json, the data behind the GitHub Pages site in site/.
+"""Build docs/data/site.json, the data behind the GitHub Pages site in docs/.
 
   python3 scripts/build_site.py
 
@@ -200,7 +200,7 @@ def main():
                   "cancer_dependency": choice_items("cancer_dependency", raw),
                   "bioacoustics": bio_items(raw)},
     }
-    out = ROOT / "site" / "data" / "site.json"
+    out = ROOT / "docs" / "data" / "site.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(site, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"wrote {out.relative_to(ROOT)} ({out.stat().st_size / 1e6:.1f} MB)")
