@@ -19,8 +19,8 @@
   <div class="links">
     <a href="#inspect">Inspect a sample</a>
     <a href="#leaderboard">Leaderboard</a>
-    <a href="#subsets">By subset</a>
-    <a href="#memory">Data vs. memory</a>
+    <a href="#epigenetics">Epigenetics</a>
+    <a href="#cancer_dependency">Cancer dependency</a>
     <a href="#microbiome">Microbiome</a>
     <a href="#bioacoustics">Bioacoustics</a>
     <a href="#grid">All samples</a>
@@ -97,37 +97,56 @@
   <div class="card-f">Each segment is one task's contribution to the combined score: its score times its weight (1/4, or 1/3 for a model run on three tasks).</div>
 </section>
 
-<section class="sec col" id="subsets">
-  <h2>Where models fail</h2>
-  <p id="subsets-p"></p>
+<section class="sec col" id="epigenetics">
+  <h2>Epigenetics: named genes are easy, anonymized ones are not</h2>
+  <p id="epi-p"></p>
 </section>
 <section class="card">
-  <div class="toolbar"><div class="seg" id="s-task"></div></div>
-  <div class="legend-row" id="s-legend"></div>
-  <div class="plot" id="s-chart"></div>
-  <div class="card-f" id="s-foot"></div>
-</section>
-
-<section class="sec col" id="memory">
-  <h2>Does the model follow the data or the textbook?</h2>
-  <p id="memory-p"></p>
+  <div class="legend-row" id="s-legend-epigenetics"></div>
+  <div class="plot" id="s-chart-epigenetics"></div>
+  <div class="card-f" id="s-foot-epigenetics"></div>
 </section>
 <section class="card">
-  <div class="toolbar"><div class="seg" id="m-task"></div></div>
   <div class="legend-row">
-    <span class="k">Each pair: control | conflict</span>
+    <span class="k">Data vs. textbook · each pair: control | conflict</span>
     <span><i class="sw" style="background:var(--ok)"></i>Correct</span>
     <span><i class="sw" style="background:var(--bad)"></i>Wrong</span>
     <span><i class="sw mem">M</i>Wrong, gave the textbook answer</span>
     <span><i class="sw" style="background:var(--pending)"></i>No readable answer</span>
   </div>
-  <div class="scroll"><div class="gridwrap" id="pairs"></div></div>
-  <div class="card-f">Click a tile to open that sample in the inspector.</div>
+  <div class="scroll"><div class="gridwrap" id="pairs-epigenetics"></div></div>
+  <div class="card-f" id="pairs-f-epigenetics"></div>
+</section>
+
+<section class="sec col" id="cancer_dependency">
+  <h2>Cancer dependency: reads the table, sometimes never answers</h2>
+  <p id="dep-p"></p>
+</section>
+<section class="card">
+  <div class="legend-row" id="s-legend-cancer_dependency"></div>
+  <div class="plot" id="s-chart-cancer_dependency"></div>
+  <div class="card-f" id="s-foot-cancer_dependency"></div>
+</section>
+<section class="card">
+  <div class="legend-row">
+    <span class="k">Data vs. textbook · each pair: control | conflict</span>
+    <span><i class="sw" style="background:var(--ok)"></i>Correct</span>
+    <span><i class="sw" style="background:var(--bad)"></i>Wrong</span>
+    <span><i class="sw mem">M</i>Wrong, gave the textbook answer</span>
+    <span><i class="sw" style="background:var(--pending)"></i>No readable answer</span>
+  </div>
+  <div class="scroll"><div class="gridwrap" id="pairs-cancer_dependency"></div></div>
+  <div class="card-f" id="pairs-f-cancer_dependency"></div>
 </section>
 
 <section class="sec col" id="microbiome">
   <h2>Microbiome: almost everything looks healthy</h2>
   <p id="micro-p"></p>
+</section>
+<section class="card">
+  <div class="legend-row" id="s-legend-microbiome"></div>
+  <div class="plot" id="s-chart-microbiome"></div>
+  <div class="card-f" id="s-foot-microbiome"></div>
 </section>
 <section class="card">
   <div class="legend-row">
@@ -144,6 +163,11 @@
   <p id="bio-p"></p>
 </section>
 <section class="card">
+  <div class="legend-row" id="s-legend-bioacoustics"></div>
+  <div class="plot" id="s-chart-bioacoustics"></div>
+  <div class="card-f" id="s-foot-bioacoustics"></div>
+</section>
+<section class="card">
   <div class="legend-row" id="bio-legend"></div>
   <div class="plot" id="bio-chart"></div>
   <div class="card-f">Skill rescales each measure against its baseline: 0 is no better than chance or a naive guess, 1 is perfect. Skills are averaged within a group, and the groups are weighted 35 / 20 / 30 / 15 to give the composite.</div>
@@ -157,6 +181,7 @@
   <div class="toolbar"><div class="seg" id="g-task"></div></div>
   <div class="legend-row" id="g-legend"></div>
   <div class="scroll"><div class="gridwrap" id="tiles"></div></div>
+  <div class="card-f" id="g-foot" hidden>Per-profile answers were not kept for the microbiome run, so these tiles are drawn from the stored counts: each row is sorted correct first, and a tile does not stand for one particular profile.</div>
 </section>
 
 <section class="prose" id="method"><div class="col">
