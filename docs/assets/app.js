@@ -223,11 +223,9 @@
     if (t === "bioacoustics") return BIO_CHANCE[s.split("/")[0]];
     const L = ITEMS[t].filter((x) => x.group === s); return L.reduce((a, x) => a + 1 / x.choices.length, 0) / L.length;
   };
-  let sTask = "epigenetics";
-  function renderSubsets() {
-    seg($("s-task"), TASKS.map((t) => [t, TLABEL[t]]), sTask, (k) => { sTask = k; renderSubsets(); });
+  function renderSubsets(sTask) {
     const subs = subsets(sTask), ms = MODELS.filter((m) => cmp(m, sTask, subs[0]));
-    $("s-legend").innerHTML = ms.map((m) => `<span><i class="sw" style="background:${color[m]};border-radius:50%"></i>${esc(m)}</span>`).join("") +
+    $("s-legend-" + sTask).innerHTML = ms.map((m) => `<span><i class="sw" style="background:${color[m]};border-radius:50%"></i>${esc(m)}</span>`).join("") +
       `<span><svg width="14" height="11"><line x1="7" y1="0" x2="7" y2="11" class="chance"/></svg>Chance</span>`;
     const W = 1160, L = 280, R = 30, rowH = 18 + ms.length * 12, top = 26;
     const x = (v) => L + (W - L - R) * v;
@@ -248,28 +246,26 @@
           `<circle cx="${x(r.value)}" cy="${y}" r="4.5" fill="${color[m]}" stroke="var(--bg)" stroke-width="1.5"/></g>`;
       });
     });
-    $("s-chart").innerHTML = `<svg class="chart" viewBox="0 0 ${W} ${top + rowH * subs.length + 4}" role="img" aria-label="Score by subset">${s}</svg>`;
-    $("s-foot").textContent = sTask === "bioacoustics"
+    $("s-chart-" + sTask).innerHTML = `<svg class="chart" viewBox="0 0 ${W} ${top + rowH * subs.length + 4}" role="img" aria-label="Score by subset">${s}</svg>`;
+    $("s-foot-" + sTask).textContent = sTask === "bioacoustics"
       ? "Dots are each sub-task's headline measure (stepped ID score, accuracy, exact count or share within 3 °C / 2 kHz); lines are approximate 95% intervals. Sub-tasks without a chance line have no fixed chance level."
       : sTask === "microbiome" ? "Dots are per-class accuracy over 50 profiles; lines are 95% Wilson intervals." : "Dots are accuracy; lines are 95% Wilson intervals. Unreadable answers count as wrong.";
   }
   const lowest = (t) => { const subs = subsets(t); return subs.map((s) => [s, Math.max(...MODELS.map((m) => cmp(m, t, s)?.value ?? -1))]).sort((a, b) => a[1] - b[1])[0]; };
   const [wE, vE] = lowest("epigenetics"), [wC, vC] = lowest("cancer_dependency");
-  $("subsets-p").innerHTML = `Named controls are solved by every model. The misses come from anonymized samples, where the answer has to come from the numbers alone: the best model reaches only <b>${pct(vE, 0)}</b> on ${esc(GL["epigenetics/" + wE][0])} samples and <b>${pct(vC, 0)}</b> on “${esc(GL["cancer_dependency/" + wC][0])}”. In bioacoustics, models can pick a species out of reference recordings but can barely name a caller on their own.`;
-  renderSubsets();
+  TASKS.forEach(renderSubsets);
 
   /* ---------- data vs memory ---------- */
   const CONF = { epigenetics: ["conflict_control", "conflict_swapped"], cancer_dependency: ["named_control", "named_conflict"] };
-  let mTask = "cancer_dependency";
   const tileCls = (r) => (!r ? "" : typeof r.correct === "number" ? (r.correct >= 1 ? "y" : r.correct > 0 ? "part" : "n") : r.predicted === null || r.parsed === null ? "" : r.correct ? "y" : "n");
   const tile = (task, t, m, w) => { const r = t.responses[m]; const got = r ? (r.predicted ?? (r.parsed ? "answered" : "nothing")) : "not run";
     return `<button class="tile ${tileCls(r)}" data-task="${task}" data-id="${esc(t.id)}" data-model="${m}"${w ? ` style="width:${w}px"` : ""} title="${esc(m)} · ${esc(t.id)}: ${esc(got)}${t.answer ? `, correct is ${esc(t.answer)}` : ""}">${r && r.memory ? "M" : ""}</button>`; };
-  function renderMemory() {
-    seg($("m-task"), Object.keys(CONF).map((t) => [t, TLABEL[t]]), mTask, (k) => { mTask = k; renderMemory(); });
+  function renderMemory(mTask) {
+    const P = $("pairs-" + mTask);
     const [cg, fg] = CONF[mTask], ctrl = ITEMS[mTask].filter((x) => x.group === cg), conf = {};
     ITEMS[mTask].filter((x) => x.group === fg).forEach((x) => { conf[x.pair] = x; });
-    $("pairs").style.gridTemplateColumns = "max-content 1fr";
-    $("pairs").innerHTML = `<span></span><div class="pairs-head">${ctrl.map((t) => `<span>${esc(t.subject)}</span>`).join("")}</div>` +
+    P.style.gridTemplateColumns = "max-content 1fr";
+    P.innerHTML = `<span></span><div class="pairs-head">${ctrl.map((t) => `<span>${esc(t.subject)}</span>`).join("")}</div>` +
       MODELS.map((m) => `<span class="rl"><span class="mdot" style="background:${color[m]}"></span>${esc(m)}</span><div class="tiles">` +
         ctrl.map((t) => `<span class="pair">${tile(mTask, t, m, 12)}${tile(mTask, conf[t.pair], m, 12)}</span>`).join("") + `</div>`).join("");
   }
@@ -280,10 +276,15 @@
   });
   const [e, c] = memStats;
   const memC = c.per.reduce((a, p) => a + p.mem, 0), unC = c.per.reduce((a, p) => a + p.un, 0), memE = e.per.reduce((a, p) => a + p.mem, 0);
-  $("memory-p").innerHTML = `Mostly the data. Every model answers every control sample correctly. When two rows are swapped, the epigenetics conflict samples stay easy (${e.per.map((p) => `${p.m} ${p.ok}/${e.n}`).join(", ")}), ` +
-    `but the cancer dependency ones do not (${c.per.map((p) => `${p.m} ${p.ok}/${c.n}`).join(", ")}). ` +
-    `There, models gave the textbook cell line <b>${memC}</b> time${memC === 1 ? "" : "s"}${memE ? ` (and ${memE} in epigenetics)` : ""}; most other misses (${unC}) are answers that never reached a readable <code>ANSWER:</code> line.`;
-  renderMemory();
+  const okList = (x) => x.per.map((p) => `${esc(p.m)} ${p.ok}/${x.n}`).join(", ");
+  const ctrlOK = (t) => { const L = ITEMS[t].filter((x) => x.group === CONF[t][0]); return MODELS.every((m) => L.every((x) => x.responses[m]?.correct)); };
+  $("epi-p").innerHTML = `Each sample is a table of histone marks and DNase at one gene across cell lines; the model names the line with the highest expression, lowest promoter methylation or most Pol II. ` +
+    `When the gene is named, ${ctrlOK("epigenetics") ? "every model answers every control sample correctly" : "models answer nearly every control sample correctly"}, and swapping two rows barely hurts (${okList(e)}); a textbook answer was given <b>${memE}</b> time${memE === 1 ? "" : "s"}. ` +
+    `The misses come from anonymized genes, where the answer has to come from the numbers alone: the best model reaches only <b>${pct(vE, 0)}</b> on ${esc(GL["epigenetics/" + wE][0])} samples.`;
+  $("dep-p").innerHTML = `Each sample is a table of mutations, expression and copy number from DepMap; the model names the cell line most dependent on a gene, the line most sensitive to a drug, or the gene a line depends on most. ` +
+    `${ctrlOK("cancer_dependency") ? "Every model answers every named control sample correctly" : "Models answer nearly every named control sample correctly"}. When two rows are swapped the scores drop (${okList(c)}), but rarely because of memory: models gave the textbook cell line <b>${memC}</b> time${memC === 1 ? "" : "s"}, while ${unC} answers never reached a readable <code>ANSWER:</code> line. ` +
+    `The hardest subset is “${esc(GL["cancer_dependency/" + wC][0])}”, where the best model reaches <b>${pct(vC, 0)}</b>.`;
+  Object.keys(CONF).forEach((t) => { renderMemory(t); $("pairs-f-" + t).textContent = "The same well-known gene is shown twice: with its real data (control) and with two cell lines' rows swapped (conflict). Click a tile to open that sample in the inspector."; });
 
   /* ---------- microbiome ---------- */
   const MC = GROUPS.microbiome.map(([k]) => k), MS = { healthy_control: "Healthy", crohns_disease: "Crohn's", ulcerative_colitis: "UC", colorectal_cancer: "CRC", type_2_diabetes: "T2D", unparsed: "None" };
@@ -334,12 +335,21 @@
   /* ---------- every sample ---------- */
   let gTask = "epigenetics";
   function renderGrid() {
-    seg($("g-task"), [["epigenetics", "Epigenetics"], ["cancer_dependency", "Cancer dependency"], ["bioacoustics", "Bioacoustics"]], gTask, (k) => { gTask = k; renderGrid(); });
+    seg($("g-task"), TASKS.map((t) => [t, TLABEL[t]]), gTask, (k) => { gTask = k; renderGrid(); });
     $("g-legend").innerHTML = `<span><i class="sw" style="background:var(--ok)"></i>Correct</span><span><i class="sw" style="background:var(--bad)"></i>Wrong</span>` +
       (gTask === "bioacoustics" ? `<span><i class="sw" style="background:#c9a24a"></i>Some taxonomic levels right</span><span><i class="sw" style="background:var(--pending)"></i>No readable JSON</span>` :
         `<span><i class="sw mem">M</i>Textbook answer on a conflict sample</span><span><i class="sw" style="background:var(--pending)"></i>No readable answer</span>`);
-    const ms = MODELS.filter((m) => ITEMS[gTask].some((x) => x.responses[m]));
     $("tiles").style.gridTemplateColumns = "max-content 1fr";
+    $("g-foot").hidden = gTask !== "microbiome";
+    if (gTask === "microbiome") {
+      $("g-legend").innerHTML = `<span><i class="sw" style="background:var(--ok)"></i>Correct</span><span><i class="sw" style="background:var(--bad)"></i>Wrong</span><span><i class="sw" style="background:var(--pending)"></i>No readable answer</span>`;
+      $("tiles").innerHTML = GROUPS.microbiome.map(([g, l]) => `<span class="gh" style="padding-top:10px">${esc(l)} <small>50</small></span><span class="gsub" style="padding-top:10px"></span>` +
+        MODELS.map((m) => { const row = D.microbiome.models[m].confusion[g] || {}, n = Object.values(row).reduce((a, b) => a + b, 0), ok = row[g] || 0, un = row.unparsed || 0;
+          const t = (cls, k, what) => `<span class="tile ${cls}" style="cursor:default;width:11px" title="${esc(m)} · ${esc(l)}: ${k}/${n} ${what}"></span>`.repeat(k);
+          return `<span class="rl"><span class="mdot" style="background:${color[m]}"></span>${esc(m)}</span><div class="tiles wrap">${t("y", ok, "correct")}${t("n", n - ok - un, "wrong")}${t("", un, "no readable answer")}</div>`; }).join("")).join("");
+      return;
+    }
+    const ms = MODELS.filter((m) => ITEMS[gTask].some((x) => x.responses[m]));
     $("tiles").innerHTML = GROUPS[gTask].map(([g, l, sub]) => {
       const L = ITEMS[gTask].filter((x) => x.group === g); if (!L.length) return "";
       return `<span class="gh" style="padding-top:10px">${esc(l)} <small>${L.length}</small></span><span class="gsub" style="padding-top:10px">${esc(sub)}</span>` +
@@ -347,5 +357,5 @@
     }).join("");
   }
   renderGrid();
-  document.addEventListener("click", (ev) => { const b = ev.target.closest(".tile"); if (b) openSample(b.dataset.task, b.dataset.id, b.dataset.model); });
+  document.addEventListener("click", (ev) => { const b = ev.target.closest("button.tile"); if (b) openSample(b.dataset.task, b.dataset.id, b.dataset.model); });
 })();
